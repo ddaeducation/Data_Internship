@@ -1,0 +1,1501 @@
+TransactionID,CustomerID,Category,Product,Price,Quantity,TotalAmount,PaymentMethod,TransactionDate,City,EmployeeID,EmployeeName,Department,EmployeeCity
+1,1136,Books,Novel,1422.35,4,5689.4,,2023-10-31,Huye,1127,Employee 1127,Admin,Huye
+2,1135,Electronics,Smartphone,1023.65,5,5118.25,Credit Card,2023-04-03,Rubavu,861,employee 861,Sales,Musanze
+3,1030,Books,Textbook,1688.24,1,1688.24,Cash,2023-09-04,Kigali,1131,Employee 1131,Sales,Huye
+4,1084,Sports,Tennis Racket,645.21,2,1290.42,Cash,2023-01-20,Gisenyi,1096,Employee 1096,Sales,Huye
+5,1028,Clothing,Shoes,1981.15,3,5943.450000000001,Credit Card,2023-08-15,Rubavu,1045,Employee 1045,,
+6,1139,Sports,Shoes,1609.93,1,1609.93,,2023-08-18,,122,Employee 122,Sales,Kigali
+7,1051,Home & Kitchen,microwave,1476.69,2,2953.38,Cash,2023-09-21,Gisenyi,467,Employee 467,Sales,Kigali
+8,1069,Sports,Basketball,1217.06,3,3651.18,Credit Card,2023-11-19,Kigali,331,employee 331,,Kigali
+9,1132,Clothing,Jeans,910.86,1,910.86,Credit Card,2023-03-25,Kigali,88,Employee 88,,Musanze
+10,1135,Sports,Football,1483.0,4,5932.0,,2023-03-18,Kigali,1124,Employee 1124,Admin,
+11,1020,Books,Comics,1029.41,2,2058.82,Mobile Money,2023-10-02,Rwamagana,872,Employee 872,Admin,
+12,1174,Home & Kitchen,Chair,1741.56,3,5224.68,Credit Card,2023-03-27,Gisenyi,131,Employee 131,Admin,Huye
+13,1192,Books,Novel,1779.33,4,7117.32,,2023-02-06,Kigali,770,Employee 770,Inventory,Musanze
+14,1002,Sports,Shoes,1473.1,4,5892.4,Cash,2023-02-15,Huye,344,Employee 344,Inventory,Huye
+15,1018,Clothing,Jeans,1114.93,4,4459.72,,2023-09-18,Gisenyi,806,Employee 806,Inventory,
+16,1064,Books,Comics,1924.17,3,5772.51,Mobile Money,2023-09-13,Musanze,386,Employee 386,Sales,Kigali
+17,1092,Clothing,Jeans,590.72,3,1772.16,Cash,2023-10-18,Rwamagana,956,Employee 956,,Musanze
+18,1063,Electronics,Laptop,1432.84,4,5731.36,Mobile Money,2023-05-18,Rwamagana,277,Employee 277,Inventory,
+19,1172,Sports,Tennis Racket,573.98,3,1721.94,Credit Card,2023-11-27,,1185,Employee 1185,Inventory,
+20,1151,Home & Kitchen,Mixer,1562.4,1,1562.4,Mobile Money,2023-05-19,Huye,460,Employee 460,Inventory,
+21,1074,Clothing,Jeans,930.84,2,1861.68,Credit Card,2023-08-18,Kigali,22,Employee 22,,Huye
+22,1056,Books,Comics,1870.07,1,1870.07,,2023-06-10,Rubavu,253,Employee 253,Inventory,Huye
+23,1026,Clothing,Jeans,744.17,3,2232.5099999999998,Credit Card,2023-04-08,Rwamagana,748,Employee 748,Admin,Kigali
+24,1064,Sports,Basketball,705.42,5,3527.1,Mobile Money,2023-11-05,Kigali,857,Employee 857,Sales,Musanze
+25,1191,Clothing,Jacket,1611.97,1,1611.97,Credit Card,2023-07-23,,475,Employee 475,Admin,
+26,1176,Clothing,Shirt,556.59,5,2782.9500000000003,,2023-12-21,,1083,Employee 1083,Sales,Musanze
+27,1012,Home & Kitchen,Mixer,1375.47,3,4126.41,,2023-01-16,Kigali,511,Employee 511,,Musanze
+28,1145,Electronics,Headphones,1563.34,5,7816.7,Mobile Money,2023-10-14,Rubavu,700,Employee 700,Sales,Musanze
+29,1191,Books,Magazine,1104.99,5,5524.95,,2023-10-18,Huye,976,Employee 976,Admin,Huye
+30,1062,Books,Comics,897.6,1,897.6,Mobile Money,2023-11-19,Kigali,190,Employee 190,Inventory,
+31,1028,Electronics,Smartphone,1318.46,4,5273.84,Mobile Money,2023-11-10,,958,Employee 958,Sales,Kigali
+32,1096,Home & Kitchen,Mixer,1987.94,2,3975.88,Mobile Money,2023-04-28,Rwamagana,687,Employee 687,Admin,Huye
+33,1175,Books,Comics,832.17,1,832.17,Credit Card,2023-09-08,Rwamagana,958,Employee 958,Sales,Kigali
+34,1140,Sports,Football,516.55,5,2582.75,Cash,2023-06-23,Huye,563,Employee 563,Sales,
+35,1066,Sports,Basketball,1143.48,3,3430.44,Cash,2023-03-31,Musanze,832,Employee 832,Admin,Huye
+36,1056,Books,Magazine,868.05,2,1736.1,,2023-02-06,Rwamagana,1155,Employee 1155,Inventory,
+37,1120,Electronics,Tablet,1345.48,2,2690.96,Credit Card,2023-05-06,Musanze,647,employee 647,Sales,
+38,1142,Sports,Basketball,free,4,5687.36,,2023-06-27,,21,Employee 21,Admin,Kigali
+39,1081,Home & Kitchen,Mixer,708.52,1,708.52,Cash,2023-09-28,Huye,841,Employee 841,Sales,Huye
+40,1105,Clothing,Jeans,987.6,4,3950.4,,2023-04-25,Musanze,167,Employee 167,Inventory,Musanze
+41,1151,Books,magazine,1524.43,5,7622.150000000001,Credit Card,2023-02-20,Kigali,388,Employee 388,,Kigali
+42,1144,Books,Novel,1938.7,4,7754.8,Mobile Money,2023-10-08,Huye,601,Employee 601,Admin,Huye
+43,1100,Clothing,Jeans,1650.3,2,3300.6,Credit Card,2023-10-27,Rwamagana,316,Employee 316,,Huye
+44,1082,Books,Comics,free,1,1850.04,Cash,2023-12-03,Rubavu,14,Employee 14,,
+45,1108,Clothing,Jacket,1969.04,4,7876.16,Mobile Money,2023-10-10,Gisenyi,242,Employee 242,Sales,Kigali
+46,1044,Electronics,Tablet,1871.72,5,9358.6,Mobile Money,2023-02-21,,777,Employee 777,Sales,
+47,1189,Sports,Shoes,705.67,4,2822.68,Mobile Money,2023-05-14,Rwamagana,565,Employee 565,Sales,Musanze
+48,1118,Home & Kitchen,Microwave,1576.93,3,4730.79,Credit Card,2023-07-28,Musanze,898,Employee 898,Sales,Huye
+49,1024,Clothing,Shoes,919.34,2,1838.68,,2023-10-23,Musanze,92,Employee 92,Inventory,Huye
+50,1088,Electronics,Headphones,1236.87,1,1236.87,Mobile Money,2023-03-14,Musanze,956,Employee 956,,Musanze
+51,1018,Home & Kitchen,Sofa,678.77,2,1357.54,Mobile Money,2023-01-03,Rwamagana,509,Employee 509,Inventory,Kigali
+52,1033,Books,Textbook,1131.69,5,5658.450000000001,Credit Card,2023-07-08,,776,Employee 776,,
+53,1076,Clothing,Jeans,1197.58,5,5987.9,Credit Card,2023-01-02,Gisenyi,35,Employee 35,Admin,Kigali
+54,1187,Home & Kitchen,Mixer,892.74,2,1785.48,Credit Card,2023-09-27,Rwamagana,206,Employee 206,,Huye
+55,1152,Home & Kitchen,Microwave,1547.47,2,3094.94,,2023-06-26,Huye,1105,Employee 1105,Admin,Kigali
+56,1158,Clothing,Jeans,655.99,2,1311.98,Mobile Money,2023-05-19,Gisenyi,1026,Employee 1026,,Musanze
+57,1002,Books,Novel,1235.74,5,6178.7,,2023-07-10,Musanze,1022,Employee 1022,Inventory,Kigali
+58,1161,Books,Comics,1879.46,3,5638.38,Mobile Money,2023-10-03,Musanze,566,Employee 566,Sales,Huye
+59,1173,Electronics,Tablet,1668.6,5,8343.0,Credit Card,2023-11-06,,1130,employee 1130,Admin,
+60,1152,Home & Kitchen,Mixer,1258.24,5,6291.2,Cash,2023-11-01,Gisenyi,703,Employee 703,Admin,
+61,1166,Clothing,Jacket,955.77,2,1911.54,Mobile Money,2023-09-10,,402,Employee 402,Inventory,Kigali
+62,1028,Books,comics,1290.71,2,2581.42,Credit Card,2023-05-05,Kigali,730,Employee 730,Admin,Musanze
+63,1129,Books,Magazine,787.67,2,1575.34,Mobile Money,2023-12-28,,162,Employee 162,Inventory,Huye
+64,1122,Books,Textbook,1627.72,2,3255.44,Credit Card,2023-12-20,Rubavu,202,Employee 202,,
+65,1014,Home & Kitchen,Mixer,1362.65,1,1362.65,Credit Card,2023-08-19,Rubavu,996,Employee 996,Admin,Musanze
+66,1108,Sports,Football,1156.56,2,2313.12,Cash,2023-08-22,Kigali,270,Employee 270,Sales,
+67,1101,Electronics,Laptop,free,1,1334.88,,2023-03-12,Rubavu,816,Employee 816,,Musanze
+68,1195,Books,Comics,1670.0,1,1670.0,Cash,2023-06-01,Kigali,456,Employee 456,Admin,
+69,1089,Clothing,Jeans,737.6,3,2212.8,Cash,2023-11-17,Rwamagana,1017,Employee 1017,Admin,
+70,1087,Books,Novel,705.4,5,3527.0,Credit Card,2023-05-06,Kigali,296,Employee 296,,Kigali
+71,1073,Books,Textbook,802.13,2,1604.26,Credit Card,2023-05-26,Musanze,720,Employee 720,Admin,Huye
+72,1114,Clothing,Shoes,1878.75,4,7515.0,Cash,2023-11-06,Rwamagana,338,Employee 338,Admin,Huye
+73,1106,Books,Novel,925.06,1,925.06,Mobile Money,2023-02-26,Gisenyi,879,Employee 879,,
+74,1154,Home & Kitchen,Sofa,946.32,2,1892.64,,2023-11-27,Kigali,1077,Employee 1077,Inventory,Huye
+75,1015,Clothing,jeans,569.77,5,2848.85,Credit Card,2023-11-29,Kigali,792,Employee 792,Sales,
+76,1160,Books,Novel,1738.99,2,3477.98,Cash,2023-01-02,Rwamagana,217,Employee 217,,
+77,1090,Clothing,Jacket,1575.95,1,1575.95,Mobile Money,2023-07-15,Rubavu,764,Employee 764,,
+78,1007,Electronics,Laptop,1106.46,1,1106.46,Credit Card,2023-12-01,Gisenyi,188,Employee 188,Inventory,
+79,1017,Sports,Football,1535.49,5,7677.45,Mobile Money,2023-07-27,Rubavu,380,Employee 380,,Huye
+80,1165,Sports,football,1463.6,4,5854.4,Mobile Money,2023-03-11,Gisenyi,493,Employee 493,,Huye
+81,1160,Electronics,Tablet,839.42,2,1678.84,Cash,2023-10-23,Huye,1065,Employee 1065,Inventory,
+82,1126,Sports,Basketball,1964.67,1,1964.67,Cash,2023-12-22,Gisenyi,1181,Employee 1181,,Musanze
+83,1073,Clothing,jacket,1388.35,5,6941.75,Mobile Money,2023-05-08,Rubavu,15,Employee 15,Admin,
+84,1078,Books,Textbook,1922.15,2,3844.3,Mobile Money,2023-01-06,Rwamagana,65,Employee 65,Sales,Musanze
+85,1185,Clothing,Shoes,795.38,1,795.38,Mobile Money,2023-10-14,,521,Employee 521,Sales,Kigali
+86,1054,Electronics,Laptop,1649.8,5,8249.0,Cash,2023-03-08,Rwamagana,1153,Employee 1153,Admin,
+87,1000,Home & Kitchen,Chair,963.83,2,1927.66,Mobile Money,2023-03-13,Rubavu,648,Employee 648,Inventory,Kigali
+88,1134,Electronics,Tablet,1947.78,5,9738.9,,2023-07-24,,1087,Employee 1087,Sales,Huye
+89,1120,Home & Kitchen,Mixer,1547.97,2,3095.94,Cash,2023-08-21,Rwamagana,1163,Employee 1163,Sales,Musanze
+90,1067,Books,Novel,628.07,5,3140.3500000000004,Mobile Money,2023-12-20,,593,Employee 593,,Musanze
+91,1063,Electronics,Laptop,1970.69,4,7882.76,Credit Card,2023-01-27,Kigali,392,Employee 392,,Kigali
+92,1174,Clothing,Shoes,free,3,,Mobile Money,2023-01-18,Huye,419,employee 419,Inventory,Huye
+93,1192,Clothing,Shoes,512.76,5,2563.8,Credit Card,2023-02-24,Rwamagana,289,employee 289,Inventory,Kigali
+94,1081,Sports,Shoes,564.93,3,1694.79,Mobile Money,2023-10-25,,379,employee 379,Inventory,Kigali
+95,1071,Books,Magazine,1465.3,4,5861.2,Credit Card,2023-05-30,Huye,231,Employee 231,Admin,Kigali
+96,1200,Home & Kitchen,Chair,1435.73,4,5742.92,Cash,2023-04-08,Gisenyi,1018,Employee 1018,Inventory,Huye
+97,1171,Books,Textbook,1390.13,4,5560.52,,2023-12-18,Huye,41,Employee 41,Inventory,
+98,1072,Books,Textbook,890.18,4,3560.72,Credit Card,2023-04-19,Huye,1052,Employee 1052,Inventory,Kigali
+99,1101,Electronics,Headphones,1127.73,4,4510.92,,2023-11-18,Rubavu,135,Employee 135,,Huye
+100,1086,Home & Kitchen,Sofa,1489.34,4,5957.36,Credit Card,2023-05-20,Musanze,201,Employee 201,Admin,Musanze
+101,1159,Books,Comics,579.15,5,2895.75,,2023-09-22,,780,Employee 780,Inventory,Musanze
+102,1026,Clothing,Shirt,604.31,1,604.31,,2023-06-22,Musanze,930,Employee 930,Inventory,Kigali
+103,1028,Clothing,Jeans,1748.9,4,6995.6,Credit Card,2023-04-28,Rubavu,1057,Employee 1057,Admin,Musanze
+104,1094,Clothing,Jeans,1680.36,2,3360.72,,2023-07-02,Musanze,1072,Employee 1072,Sales,Kigali
+105,1024,Home & Kitchen,Sofa,1390.81,3,4172.43,Cash,2023-05-26,,503,Employee 503,Sales,Kigali
+106,1111,Home & Kitchen,Chair,1096.6,1,1096.6,Credit Card,2023-10-18,Rwamagana,407,Employee 407,Sales,Musanze
+107,1161,Home & Kitchen,Microwave,1411.88,4,5647.52,Cash,2023-06-19,Rubavu,805,Employee 805,Admin,Kigali
+108,1057,Books,Textbook,1810.2,2,3620.4,,2023-11-05,Kigali,99,Employee 99,Inventory,Musanze
+109,1032,Books,Novel,567.29,5,2836.45,Mobile Money,2023-05-25,Musanze,684,Employee 684,Admin,Musanze
+110,1142,Home & Kitchen,Microwave,1998.05,4,7992.2,Credit Card,2023-11-18,Rubavu,726,Employee 726,,Musanze
+111,1146,Sports,shoes,881.51,5,4407.55,Cash,2023-09-16,Huye,961,Employee 961,Admin,
+112,1148,Books,Textbook,1144.33,3,3432.99,,2023-11-09,Gisenyi,613,Employee 613,Inventory,
+113,1053,Books,Magazine,1771.18,1,1771.18,Mobile Money,2023-01-12,Gisenyi,643,Employee 643,Inventory,Musanze
+114,1015,Clothing,Shirt,1462.84,2,2925.68,,2023-08-21,Huye,1029,Employee 1029,Sales,Kigali
+115,1062,Clothing,Shoes,743.56,1,743.56,Mobile Money,2023-05-27,Rwamagana,503,Employee 503,Sales,Kigali
+116,1126,Sports,Football,1905.95,2,3811.9,Credit Card,2023-01-05,Rubavu,767,employee 767,,
+117,1131,Electronics,Laptop,829.86,1,829.86,Mobile Money,2023-09-13,Kigali,398,Employee 398,Inventory,Huye
+118,1003,Clothing,Jacket,1468.03,5,7340.15,Mobile Money,2023-09-07,Rwamagana,871,Employee 871,Admin,Musanze
+119,1157,Electronics,smartphone,1270.5,1,1270.5,Credit Card,2023-04-05,Huye,795,Employee 795,Sales,
+120,1160,Sports,Football,897.01,2,1794.02,,2023-11-11,Kigali,393,Employee 393,,Kigali
+121,1182,Electronics,Smartphone,767.34,4,3069.36,Mobile Money,2023-08-27,Kigali,207,Employee 207,Inventory,
+122,1175,Sports,shoes,1467.79,2,2935.58,Credit Card,2023-12-20,Musanze,1039,Employee 1039,Admin,
+123,1191,Clothing,Jacket,1331.66,5,6658.3,Mobile Money,2023-01-13,Gisenyi,892,Employee 892,Admin,
+124,1055,Clothing,Shoes,1350.23,4,5400.92,,2023-11-12,,864,Employee 864,Sales,Huye
+125,1163,Electronics,Tablet,1832.94,2,3665.88,Credit Card,2023-04-08,Musanze,743,Employee 743,Admin,Huye
+126,1163,Electronics,Smartphone,783.63,1,783.63,Credit Card,2023-04-22,Gisenyi,564,Employee 564,,Kigali
+127,1074,Sports,Football,1561.29,4,6245.16,Cash,2023-05-02,Musanze,1021,Employee 1021,Inventory,Huye
+128,1036,Sports,Tennis Racket,1228.94,5,6144.700000000001,,2023-02-17,Huye,96,Employee 96,,Musanze
+129,1167,Electronics,Laptop,free,1,684.87,Credit Card,2023-02-18,Kigali,485,Employee 485,Inventory,Huye
+130,1188,Clothing,Shirt,851.22,4,3404.88,Mobile Money,2023-10-20,Kigali,231,Employee 231,Admin,Kigali
+131,1048,Books,Magazine,734.99,5,3674.95,Mobile Money,2023-06-05,Kigali,749,Employee 749,Inventory,
+132,1003,Home & Kitchen,sofa,697.93,3,2093.79,Mobile Money,2023-08-21,Huye,1195,Employee 1195,Inventory,
+133,1010,Sports,Basketball,956.82,5,4784.1,,2023-11-04,Musanze,541,Employee 541,Sales,Huye
+134,1164,Electronics,Headphones,559.96,2,1119.92,Cash,2023-04-01,Rubavu,1060,Employee 1060,Admin,Huye
+135,1016,Electronics,Smartphone,525.32,5,2626.6000000000004,,2023-05-01,Huye,525,Employee 525,Admin,Musanze
+136,1127,Home & Kitchen,Chair,1416.16,4,5664.64,Mobile Money,2023-12-24,Musanze,1184,Employee 1184,,Kigali
+137,1177,Electronics,Tablet,1258.94,5,6294.700000000001,Mobile Money,2023-09-27,Musanze,1110,Employee 1110,,
+138,1010,Clothing,Jeans,729.02,3,2187.06,Credit Card,2023-02-07,Huye,578,Employee 578,,
+139,1080,Clothing,Shoes,589.74,1,589.74,Mobile Money,2023-05-27,Rubavu,682,Employee 682,,Kigali
+140,1111,Sports,Shoes,734.31,5,3671.5499999999997,,2023-10-29,,557,Employee 557,,Musanze
+141,1107,Books,magazine,1924.23,4,7696.92,Cash,2023-03-06,Kigali,1013,Employee 1013,,Kigali
+142,1177,Sports,Shoes,1002.89,2,2005.78,Cash,2023-03-07,Kigali,646,Employee 646,,Kigali
+143,1078,Clothing,Shoes,1002.36,4,4009.44,Mobile Money,2023-01-15,Gisenyi,796,Employee 796,Admin,Huye
+144,1006,Sports,Football,1177.48,4,4709.92,Cash,2023-01-19,Gisenyi,1052,Employee 1052,Inventory,Kigali
+145,1170,Books,Textbook,778.26,5,3891.3,,2023-12-20,,190,Employee 190,Inventory,
+146,1155,Home & Kitchen,Mixer,1008.26,5,5041.3,,2023-07-10,Gisenyi,633,Employee 633,Inventory,Musanze
+147,1130,Electronics,Tablet,927.93,3,2783.79,Mobile Money,2023-06-09,Kigali,628,Employee 628,Sales,Huye
+148,1160,Electronics,Laptop,983.7,2,1967.4,,2023-03-04,Rwamagana,973,Employee 973,,Kigali
+149,1009,Electronics,Headphones,516.11,4,2064.44,Cash,2023-10-20,Huye,710,Employee 710,Inventory,Huye
+150,1175,Home & Kitchen,Chair,1198.31,3,3594.93,,2023-09-28,Kigali,649,Employee 649,Admin,Musanze
+151,1192,Electronics,Headphones,1792.73,2,3585.46,Mobile Money,2023-02-25,Huye,318,Employee 318,Admin,
+152,1128,Books,Novel,740.23,5,3701.15,,2023-03-01,Musanze,684,Employee 684,Admin,Musanze
+153,1160,Electronics,Laptop,539.64,3,1618.92,Cash,2023-09-08,Rubavu,664,Employee 664,Inventory,Huye
+154,1175,Electronics,Laptop,929.19,4,3716.76,Credit Card,2023-06-17,,1137,Employee 1137,Inventory,Huye
+155,1173,Sports,Basketball,778.41,1,778.41,Mobile Money,2023-12-02,Huye,442,Employee 442,Sales,
+156,1053,Clothing,Shoes,1510.35,1,1510.35,Credit Card,2023-02-03,Huye,564,Employee 564,,Kigali
+157,1029,Home & Kitchen,mixer,1717.79,5,8588.95,,2023-06-24,Rwamagana,1137,Employee 1137,Inventory,Huye
+158,1092,Electronics,Smartphone,1874.26,5,9371.3,Credit Card,2023-02-26,,952,Employee 952,Sales,
+159,1035,Books,Textbook,1087.87,3,3263.6099999999997,,2023-05-03,Rwamagana,1105,Employee 1105,Admin,Kigali
+160,1151,Books,Magazine,916.83,2,1833.66,Mobile Money,2023-11-20,Huye,699,Employee 699,,Musanze
+161,1134,Electronics,Tablet,1100.95,2,2201.9,Credit Card,2023-05-17,Rwamagana,113,Employee 113,,Musanze
+162,1052,Books,Magazine,1088.42,2,2176.84,Cash,2023-01-11,Gisenyi,2,employee 2,Sales,Huye
+163,1014,Home & Kitchen,Mixer,1803.69,1,,Cash,2023-08-18,Kigali,642,Employee 642,,
+164,1117,Home & Kitchen,Sofa,1920.09,4,7680.36,Mobile Money,2023-11-15,Rubavu,220,Employee 220,Sales,
+165,1108,Clothing,Jeans,771.66,5,3858.2999999999997,Mobile Money,2023-06-26,Rwamagana,855,Employee 855,Inventory,
+166,1101,Home & Kitchen,Chair,656.59,5,3282.9500000000003,Cash,2023-05-17,Gisenyi,385,Employee 385,Admin,Kigali
+167,1180,Clothing,Jacket,584.8,4,2339.2,Mobile Money,2023-12-27,,1154,Employee 1154,Inventory,
+168,1147,Home & Kitchen,Sofa,1578.62,3,4735.86,Credit Card,2023-04-16,Rwamagana,1077,Employee 1077,Inventory,Huye
+169,1054,Books,Magazine,635.34,5,3176.7000000000003,,2023-08-08,Kigali,730,Employee 730,Admin,Musanze
+170,1103,Books,Textbook,1683.21,2,3366.42,Credit Card,2023-02-24,Kigali,247,Employee 247,Admin,Huye
+171,1158,Clothing,Jeans,803.78,3,2411.34,Mobile Money,2023-03-29,Huye,836,Employee 836,Sales,
+172,1083,Clothing,Jacket,1767.13,3,5301.39,Mobile Money,2023-03-14,Rubavu,203,Employee 203,Inventory,
+173,1110,Home & Kitchen,Mixer,1343.77,2,2687.54,Credit Card,2023-08-24,Huye,123,Employee 123,Sales,Huye
+174,1017,Sports,Football,716.91,5,3584.5499999999997,Credit Card,2023-03-01,Huye,401,Employee 401,,Kigali
+175,1140,Electronics,tablet,1334.84,2,2669.68,Credit Card,2023-11-19,Rwamagana,767,employee 767,,
+176,1182,Books,Textbook,1845.81,2,3691.62,Mobile Money,2023-07-18,,294,Employee 294,Inventory,
+177,1033,Sports,Shoes,1894.86,3,5684.58,Credit Card,2023-09-09,,280,Employee 280,Admin,Kigali
+178,1120,Home & Kitchen,Microwave,1085.34,4,4341.36,,2023-12-17,Rwamagana,884,Employee 884,,Huye
+179,1094,Sports,Football,1711.27,4,6845.08,Credit Card,2023-02-18,Huye,198,Employee 198,Inventory,Huye
+180,1029,Sports,Shoes,free,4,2945.56,Mobile Money,2023-03-22,Huye,982,Employee 982,Sales,Musanze
+181,1013,Electronics,Smartphone,free,3,5486.79,Cash,2023-06-08,Kigali,752,Employee 752,,Kigali
+182,1171,Books,Comics,1629.93,1,1629.93,Cash,2023-04-13,Huye,144,Employee 144,Sales,
+183,1068,Home & Kitchen,Chair,1492.73,1,1492.73,Credit Card,2023-04-14,Huye,609,Employee 609,Sales,
+184,1108,Sports,Tennis Racket,1753.68,5,8768.4,Mobile Money,2023-03-30,Kigali,1148,Employee 1148,,
+185,1189,Home & Kitchen,Chair,1791.14,3,5373.42,Cash,2023-08-10,Rwamagana,187,Employee 187,,Huye
+186,1100,Books,Novel,free,5,4197.25,Mobile Money,2023-01-19,,464,Employee 464,Sales,Musanze
+187,1025,Home & Kitchen,Chair,1071.0,4,4284.0,Credit Card,2023-06-10,Rwamagana,660,Employee 660,,Kigali
+188,1133,Home & Kitchen,Microwave,917.57,4,3670.28,Credit Card,2023-02-17,Musanze,764,Employee 764,,
+189,1089,Home & Kitchen,Mixer,750.73,2,1501.46,Mobile Money,2023-09-13,Kigali,955,employee 955,Inventory,Huye
+190,1085,Home & Kitchen,Mixer,1951.27,3,5853.8099999999995,Mobile Money,2023-06-30,Huye,403,Employee 403,Admin,Huye
+191,1030,Electronics,Headphones,1362.33,2,2724.66,Mobile Money,2023-09-30,Rubavu,147,Employee 147,Admin,Musanze
+192,1147,Sports,Shoes,877.09,3,2631.27,,2023-03-11,Gisenyi,1172,Employee 1172,Inventory,
+193,1043,Electronics,laptop,836.51,4,3346.04,,2023-01-24,Musanze,864,Employee 864,Sales,Huye
+194,1056,Clothing,jeans,521.9,5,2609.5,Mobile Money,2023-02-20,Huye,489,Employee 489,,Musanze
+195,1066,Home & Kitchen,Microwave,1135.61,5,5678.049999999999,Mobile Money,2023-08-20,Kigali,929,Employee 929,Inventory,Musanze
+196,1133,Clothing,Shirt,1884.88,4,7539.52,Credit Card,2023-04-14,Kigali,551,Employee 551,Sales,Musanze
+197,1024,Electronics,Tablet,1206.02,4,4824.08,,2023-06-27,Kigali,338,Employee 338,Admin,Huye
+198,1074,Electronics,Laptop,565.94,4,2263.76,Mobile Money,2023-11-12,Musanze,872,Employee 872,Admin,
+199,1184,Clothing,Shoes,660.45,1,660.45,Mobile Money,2023-10-25,Gisenyi,641,Employee 641,Admin,Kigali
+200,1192,Books,Novel,free,2,3371.72,Cash,2023-12-26,Gisenyi,473,Employee 473,Inventory,Musanze
+201,1056,Sports,Basketball,1889.18,5,,Cash,2023-05-20,Musanze,151,Employee 151,Admin,Kigali
+202,1009,Electronics,Laptop,1936.19,3,5808.57,Cash,2023-11-05,Gisenyi,263,Employee 263,Sales,Huye
+203,1009,Books,Novel,501.5,3,1504.5,Cash,2023-02-26,Musanze,144,Employee 144,Sales,
+204,1009,Electronics,Headphones,1408.47,1,1408.47,Cash,2023-03-26,Huye,346,Employee 346,Inventory,
+205,1179,Home & Kitchen,Chair,742.01,3,2226.0299999999997,Credit Card,2023-09-24,,624,Employee 624,Inventory,
+206,1112,Clothing,Jacket,525.24,5,2626.2,Mobile Money,2023-05-03,,1017,Employee 1017,Admin,
+207,1046,Home & Kitchen,Microwave,1442.82,5,7214.099999999999,,2023-02-10,Musanze,881,Employee 881,Admin,Musanze
+208,1186,Electronics,Laptop,1738.06,2,3476.12,Credit Card,2023-06-25,Kigali,2,employee 2,Sales,Huye
+209,1020,Sports,Football,895.29,1,895.29,Cash,2023-01-16,Rubavu,897,Employee 897,Sales,
+210,1078,Home & Kitchen,Chair,free,1,1683.1,Mobile Money,2023-08-04,Gisenyi,254,Employee 254,Sales,Huye
+211,1200,Electronics,Tablet,1883.99,2,3767.98,,2023-03-23,Gisenyi,453,Employee 453,,Kigali
+212,1150,Books,Comics,1465.15,3,4395.450000000001,Cash,2023-05-18,Kigali,1061,Employee 1061,,Huye
+213,1056,Sports,Basketball,928.8,1,928.8,,2023-02-18,Huye,1184,Employee 1184,,Kigali
+214,1132,Electronics,Smartphone,1992.16,4,7968.64,,2023-07-09,Gisenyi,1015,Employee 1015,,Kigali
+215,1091,Sports,Tennis Racket,941.25,4,3765.0,Cash,2023-07-16,Huye,9,Employee 9,Sales,Musanze
+216,1170,Books,textbook,1783.03,4,7132.12,Cash,2023-10-03,Rwamagana,1123,employee 1123,Inventory,Kigali
+217,1041,Clothing,Jeans,1752.07,3,5256.21,Mobile Money,2023-12-18,,816,Employee 816,,Musanze
+218,1020,Electronics,headphones,1457.43,4,5829.72,Mobile Money,2023-02-08,Huye,208,employee 208,Inventory,Musanze
+219,1111,Books,Magazine,985.6,3,2956.8,Mobile Money,2023-08-17,Rwamagana,1155,Employee 1155,Inventory,
+220,1028,Sports,Football,1160.99,4,4643.96,Credit Card,2023-09-18,,404,Employee 404,Admin,Musanze
+221,1060,Clothing,Shoes,1450.77,1,1450.77,,2023-10-10,Gisenyi,152,Employee 152,Sales,Huye
+222,1127,Home & Kitchen,Chair,1955.35,5,9776.75,Mobile Money,2023-08-31,Musanze,54,Employee 54,Inventory,
+223,1102,Home & Kitchen,Microwave,1552.45,3,4657.35,Cash,2023-03-14,Rwamagana,1144,Employee 1144,Sales,Musanze
+224,1071,Sports,Shoes,1872.94,5,9364.7,Cash,2023-03-24,Kigali,628,Employee 628,Sales,Huye
+225,1147,Electronics,Laptop,1614.14,2,3228.28,Mobile Money,2023-08-06,Kigali,587,Employee 587,,
+226,1037,Clothing,Shirt,993.29,3,2979.87,Cash,2023-03-22,Huye,104,Employee 104,,
+227,1063,Home & Kitchen,Chair,558.65,4,2234.6,,2023-07-30,Gisenyi,254,Employee 254,Sales,Huye
+228,1047,Home & Kitchen,Mixer,1869.61,2,3739.22,Cash,2023-09-20,Huye,1136,Employee 1136,Sales,Huye
+229,1047,Sports,Tennis Racket,1277.35,3,3832.0499999999997,,2023-02-17,Rwamagana,510,Employee 510,Inventory,Huye
+230,1116,Clothing,Shirt,1927.98,4,7711.92,Cash,2023-09-09,Rwamagana,99,Employee 99,Inventory,Musanze
+231,1067,Sports,Basketball,769.47,5,3847.3500000000004,Mobile Money,2023-04-23,Rubavu,153,Employee 153,Sales,Huye
+232,1025,Sports,Basketball,1898.13,5,9490.650000000001,Mobile Money,2023-09-03,Musanze,914,Employee 914,Admin,Musanze
+233,1050,Electronics,Tablet,1657.53,3,4972.59,Cash,2023-11-22,Rubavu,878,Employee 878,,Musanze
+234,1178,Clothing,Jeans,1808.49,2,3616.98,Credit Card,2023-03-19,Rubavu,338,Employee 338,Admin,Huye
+235,1179,Clothing,Shirt,1201.12,3,3603.3599999999997,Mobile Money,2023-11-16,,822,Employee 822,,
+236,1096,Electronics,Headphones,1066.34,5,5331.7,Mobile Money,2023-03-05,Musanze,1187,Employee 1187,Admin,
+237,1109,Electronics,Headphones,809.45,2,1618.9,Credit Card,2023-08-16,Kigali,957,Employee 957,Inventory,Huye
+238,1161,Books,Comics,727.39,4,2909.56,Mobile Money,2023-08-15,Kigali,161,Employee 161,Inventory,
+239,1120,Books,Magazine,1051.12,5,5255.599999999999,Cash,2023-09-13,Kigali,801,Employee 801,,
+240,1016,Clothing,Shoes,1337.85,2,2675.7,,2023-03-27,Musanze,398,Employee 398,Inventory,Huye
+241,1175,Electronics,Laptop,1550.28,5,7751.4,Mobile Money,2023-09-02,Rubavu,816,Employee 816,,Musanze
+242,1172,Books,Magazine,1789.43,3,5368.29,Mobile Money,2023-03-12,Rubavu,1159,Employee 1159,Sales,Kigali
+243,1140,Home & Kitchen,Chair,512.56,2,1025.12,Credit Card,2023-02-05,Rwamagana,401,Employee 401,,Kigali
+244,1018,Books,Comics,660.34,2,1320.68,Mobile Money,2023-09-23,Huye,640,Employee 640,,
+245,1104,Books,Textbook,1556.95,5,7784.75,Cash,2023-04-08,Huye,1057,Employee 1057,Admin,Musanze
+246,1096,Books,Textbook,542.46,5,2712.3,Mobile Money,2023-09-20,Kigali,688,Employee 688,,Musanze
+247,1132,Electronics,Laptop,1683.83,2,3367.66,Mobile Money,2023-06-07,Huye,460,Employee 460,Inventory,
+248,1032,Sports,Tennis Racket,794.07,3,2382.21,,2023-05-11,Rubavu,955,employee 955,Inventory,Huye
+249,1005,Electronics,Smartphone,1101.39,1,1101.39,Credit Card,2023-10-06,Gisenyi,470,Employee 470,Inventory,Musanze
+250,1103,Books,Comics,525.7,1,525.7,Mobile Money,2023-03-07,Gisenyi,1046,Employee 1046,Admin,Musanze
+251,1063,Books,Textbook,1033.08,1,1033.08,,2023-07-04,Kigali,750,Employee 750,Inventory,
+252,1175,Clothing,shoes,1412.57,1,1412.57,Cash,2023-09-03,,38,Employee 38,Admin,Musanze
+253,1102,Sports,Shoes,1691.65,5,8458.25,Credit Card,2023-03-01,Huye,230,Employee 230,Inventory,Musanze
+254,1029,Books,Textbook,767.95,4,3071.8,Credit Card,2023-09-23,,563,Employee 563,Sales,
+255,1007,Clothing,Jeans,1667.97,3,5003.91,Mobile Money,2023-04-07,Rubavu,438,Employee 438,Sales,Kigali
+256,1103,Electronics,Tablet,1265.48,4,5061.92,Cash,2023-07-01,Kigali,27,Employee 27,Inventory,Musanze
+257,1178,Books,Comics,643.28,4,2573.12,Mobile Money,2023-07-28,Gisenyi,226,Employee 226,Inventory,Musanze
+258,1200,Home & Kitchen,Chair,1095.8,4,4383.2,Cash,2023-01-28,,798,Employee 798,Admin,
+259,1021,Books,textbook,1236.03,4,4944.12,Cash,2023-11-20,Kigali,284,Employee 284,Sales,Huye
+260,1064,Home & Kitchen,Microwave,1957.96,2,3915.92,Mobile Money,2023-03-09,Musanze,879,Employee 879,,
+261,1021,Home & Kitchen,Chair,1847.16,4,7388.64,Cash,2023-01-30,Huye,960,employee 960,,Kigali
+262,1098,Electronics,Laptop,964.31,2,1928.62,Mobile Money,2023-06-06,Rubavu,453,Employee 453,,Kigali
+263,1132,Electronics,Tablet,1826.8,4,7307.2,Mobile Money,2023-05-29,Gisenyi,1020,Employee 1020,Inventory,
+264,1019,Clothing,Jeans,658.25,2,1316.5,Mobile Money,2023-01-20,Gisenyi,816,Employee 816,,Musanze
+265,1195,Electronics,Smartphone,1751.31,4,7005.24,Mobile Money,2023-12-19,Rubavu,659,Employee 659,Sales,Huye
+266,1056,Sports,Tennis Racket,1698.56,4,6794.24,,2023-03-11,,547,Employee 547,,Huye
+267,1003,Sports,Tennis Racket,526.63,1,526.63,,2023-05-24,Rubavu,1073,Employee 1073,,
+268,1057,Books,Textbook,756.32,4,3025.28,,2023-12-25,,17,Employee 17,Inventory,Kigali
+269,1151,Sports,Tennis Racket,1462.83,4,5851.32,Cash,2023-03-18,Rwamagana,1196,Employee 1196,Inventory,
+270,1079,Sports,Tennis Racket,788.03,2,1576.06,Cash,2023-04-24,,158,Employee 158,Inventory,
+271,1033,Sports,Football,1784.92,5,8924.6,Cash,2023-11-01,Rwamagana,477,Employee 477,Admin,
+272,1155,Clothing,Jacket,549.47,3,1648.41,,2023-11-03,Kigali,1070,Employee 1070,Sales,Musanze
+273,1150,Electronics,Laptop,1051.48,4,4205.92,Mobile Money,2023-12-29,,518,Employee 518,,
+274,1094,Clothing,Shirt,608.34,2,1216.68,Mobile Money,2023-06-03,Huye,99,Employee 99,Inventory,Musanze
+275,1041,Electronics,Smartphone,802.66,3,2407.98,Mobile Money,2023-01-25,Rwamagana,1061,Employee 1061,,Huye
+276,1093,Clothing,Shirt,1626.33,2,3252.66,Mobile Money,2023-04-18,Rubavu,280,Employee 280,Admin,Kigali
+277,1101,Electronics,Headphones,1404.2,5,7021.0,,2023-01-13,Rubavu,497,Employee 497,Admin,Kigali
+278,1100,Electronics,Smartphone,1801.93,5,9009.65,Credit Card,2023-01-24,Kigali,302,Employee 302,,Musanze
+279,1169,Books,Novel,863.52,5,4317.6,Cash,2023-08-09,Gisenyi,181,Employee 181,Inventory,Kigali
+280,1091,Electronics,Laptop,906.97,3,2720.91,Credit Card,2023-04-11,Kigali,607,Employee 607,Inventory,
+281,1106,Sports,Football,1238.75,5,6193.75,Credit Card,2023-08-19,Rwamagana,1123,employee 1123,Inventory,Kigali
+282,1020,Home & Kitchen,Mixer,1303.48,3,3910.44,Cash,2023-04-03,Kigali,700,Employee 700,Sales,Musanze
+283,1070,Books,Magazine,free,5,6309.55,Cash,2023-05-13,,993,Employee 993,Sales,
+284,1159,Clothing,Jacket,1821.22,4,7284.88,Cash,2023-02-22,,1140,Employee 1140,Inventory,Musanze
+285,1095,Sports,Football,1648.13,1,1648.13,Mobile Money,2023-10-16,,191,Employee 191,Sales,
+286,1184,Electronics,Headphones,1543.14,5,7715.700000000001,Cash,2023-08-18,Rwamagana,253,Employee 253,Inventory,Huye
+287,1041,Sports,Football,1902.25,3,5706.75,Cash,2023-12-01,,981,Employee 981,,Musanze
+288,1056,Clothing,Jeans,1905.91,1,1905.91,Credit Card,2023-01-05,,928,employee 928,Admin,Musanze
+289,1116,Clothing,Jeans,1666.24,4,6664.96,Credit Card,2023-03-30,Rwamagana,1185,Employee 1185,Inventory,
+290,1008,Home & Kitchen,Sofa,1491.48,4,5965.92,Mobile Money,2023-12-18,Musanze,128,Employee 128,,Kigali
+291,1115,Clothing,Shirt,627.47,2,1254.94,,2023-09-13,Musanze,18,Employee 18,Inventory,Huye
+292,1185,Home & Kitchen,Mixer,1747.62,3,5242.86,Credit Card,2023-03-29,Rubavu,566,Employee 566,Sales,Huye
+293,1195,Home & Kitchen,Mixer,1720.01,4,6880.04,Cash,2023-01-01,Gisenyi,570,Employee 570,Sales,Huye
+294,1029,Electronics,Laptop,723.18,5,3615.8999999999996,Mobile Money,2023-02-15,Rubavu,686,Employee 686,,Huye
+295,1178,Electronics,Tablet,588.72,3,1766.16,Credit Card,2023-02-28,Kigali,626,Employee 626,Sales,Kigali
+296,1170,Books,Magazine,926.04,2,1852.08,Cash,2023-07-26,Huye,854,Employee 854,Inventory,Musanze
+297,1030,Sports,Football,1126.77,2,2253.54,,2023-01-01,Gisenyi,962,Employee 962,Inventory,Kigali
+298,1150,Books,Magazine,1351.22,4,5404.88,,2023-03-11,Rwamagana,155,Employee 155,Admin,
+299,1124,Books,Magazine,546.46,2,1092.92,Credit Card,2023-12-23,Musanze,490,Employee 490,,Musanze
+300,1068,Clothing,shoes,1486.06,5,7430.299999999999,,2023-11-18,Rwamagana,785,Employee 785,Admin,Kigali
+301,1030,Sports,Tennis Racket,1610.97,1,1610.97,Cash,2023-11-25,Musanze,1128,Employee 1128,Admin,Huye
+302,1053,Sports,Tennis Racket,free,4,2103.32,Cash,2023-10-10,Kigali,246,Employee 246,Admin,Huye
+303,1089,Books,Magazine,1335.97,3,4007.91,Cash,2023-10-01,Musanze,1200,Employee 1200,,Huye
+304,1153,Sports,Football,922.79,3,2768.37,Credit Card,2023-03-16,Rubavu,1063,Employee 1063,,Musanze
+305,1184,Books,Comics,624.93,1,624.93,Credit Card,2023-05-28,Gisenyi,759,Employee 759,,Huye
+306,1132,Clothing,Shirt,972.03,2,1944.06,Mobile Money,2023-06-02,Huye,538,Employee 538,Inventory,Kigali
+307,1031,Books,Textbook,1446.71,5,7233.55,Mobile Money,2023-11-06,Musanze,921,Employee 921,Sales,
+308,1090,Clothing,Shirt,1780.76,4,7123.04,Cash,2023-04-26,Kigali,408,Employee 408,Inventory,Musanze
+309,1123,Home & Kitchen,Sofa,726.72,5,3633.6000000000004,Cash,2023-02-21,Musanze,525,Employee 525,Admin,Musanze
+310,1182,Sports,basketball,1312.29,1,1312.29,Credit Card,2023-06-12,Rubavu,828,Employee 828,Inventory,Kigali
+311,1175,Books,Comics,1465.1,4,5860.4,Mobile Money,2023-11-18,Gisenyi,903,Employee 903,Sales,
+312,1052,Books,Comics,1917.63,5,,Mobile Money,2023-12-23,Kigali,36,Employee 36,Admin,Huye
+313,1096,Sports,Shoes,1220.84,3,3662.5199999999995,Credit Card,2023-03-16,,685,Employee 685,Admin,Kigali
+314,1108,Books,Comics,635.3,5,3176.5,Mobile Money,2023-12-04,,20,Employee 20,Inventory,Huye
+315,1017,Electronics,Headphones,1554.13,2,3108.26,Mobile Money,2023-05-19,Gisenyi,321,Employee 321,,Musanze
+316,1038,Electronics,Laptop,570.4,3,1711.1999999999998,Cash,2023-10-29,Rubavu,512,Employee 512,Sales,Musanze
+317,1042,Home & Kitchen,Sofa,1102.98,4,4411.92,Cash,2023-02-16,Gisenyi,400,Employee 400,,Kigali
+318,1049,Clothing,Shoes,1951.37,3,5854.11,Cash,2023-03-19,Huye,654,Employee 654,Inventory,Kigali
+319,1158,Electronics,Headphones,1296.11,5,6480.549999999999,Cash,2023-04-12,Kigali,972,Employee 972,Sales,Kigali
+320,1073,Home & Kitchen,Microwave,1412.61,5,7063.049999999999,Mobile Money,2023-09-26,Rubavu,471,Employee 471,,Kigali
+321,1084,Books,Comics,1689.6,4,6758.4,Cash,2023-02-08,Kigali,1167,Employee 1167,Sales,Musanze
+322,1091,Books,Textbook,644.32,3,1932.96,Mobile Money,2023-11-17,Kigali,1116,Employee 1116,Inventory,
+323,1103,Electronics,Smartphone,1532.97,3,4598.91,Mobile Money,2023-05-12,Kigali,834,Employee 834,Sales,Kigali
+324,1077,Sports,Basketball,1435.3,1,1435.3,Credit Card,2023-06-04,Rwamagana,727,Employee 727,Inventory,Musanze
+325,1180,Clothing,Shirt,1800.14,3,5400.42,Cash,2023-08-28,Musanze,854,Employee 854,Inventory,Musanze
+326,1092,Sports,Tennis Racket,1617.03,3,4851.09,,2023-02-10,Kigali,51,Employee 51,,
+327,1057,Clothing,Jacket,860.61,5,4303.05,Credit Card,2023-11-21,Rubavu,575,Employee 575,Inventory,Huye
+328,1177,Books,Textbook,1663.08,1,1663.08,Cash,2023-09-18,Huye,1149,Employee 1149,Inventory,Huye
+329,1045,Books,Magazine,1374.25,2,2748.5,Cash,2023-09-19,Rubavu,150,Employee 150,Admin,
+330,1003,Clothing,Jacket,1412.07,5,7060.349999999999,Mobile Money,2023-10-08,Musanze,314,Employee 314,,
+331,1093,Sports,Basketball,1394.02,1,1394.02,,2023-12-06,Gisenyi,570,Employee 570,Sales,Huye
+332,1062,Books,novel,1051.71,4,4206.84,Mobile Money,2023-06-11,Musanze,305,Employee 305,Admin,Huye
+333,1016,Books,Magazine,957.31,2,1914.62,,2023-09-28,,682,Employee 682,,Kigali
+334,1182,Home & Kitchen,Microwave,689.1,5,3445.5,Credit Card,2023-12-27,Huye,838,employee 838,Sales,Musanze
+335,1012,Books,Textbook,983.79,5,4918.95,,2023-05-12,Rwamagana,1078,employee 1078,Admin,Musanze
+336,1145,Clothing,Shoes,1805.24,5,9026.2,Mobile Money,2023-04-10,Kigali,1003,Employee 1003,Admin,Musanze
+337,1070,Books,comics,1780.37,1,1780.37,Credit Card,2023-12-26,Rubavu,444,Employee 444,,Kigali
+338,1111,Home & Kitchen,Chair,941.66,2,1883.32,Cash,2023-09-20,Rubavu,613,Employee 613,Inventory,
+339,1145,Home & Kitchen,Mixer,1632.84,2,3265.68,Mobile Money,2023-01-26,Gisenyi,993,Employee 993,Sales,
+340,1153,Books,Comics,1302.15,3,,,2023-08-16,Rwamagana,264,Employee 264,Admin,Huye
+341,1032,Clothing,Jacket,1544.28,2,3088.56,Credit Card,2023-05-19,,1077,Employee 1077,Inventory,Huye
+342,1128,Sports,basketball,653.96,4,2615.84,Credit Card,2023-01-07,Rwamagana,1004,Employee 1004,Inventory,Kigali
+343,1100,Home & Kitchen,Chair,701.28,3,2103.84,Cash,2023-09-02,Kigali,5,Employee 5,Admin,
+344,1141,Books,Novel,1151.69,5,5758.450000000001,Cash,2023-09-12,,1127,Employee 1127,Admin,Huye
+345,1027,Electronics,Tablet,669.59,5,3347.9500000000003,,2023-03-18,Rwamagana,774,Employee 774,Admin,
+346,1009,Home & Kitchen,Mixer,654.43,3,1963.29,Credit Card,2023-03-16,Kigali,877,Employee 877,Inventory,
+347,1002,Home & Kitchen,Sofa,1096.56,2,2193.12,Credit Card,2023-12-30,Musanze,992,Employee 992,Admin,Musanze
+348,1184,Books,Comics,1972.67,5,9863.35,Mobile Money,2023-04-09,Rubavu,884,Employee 884,,Huye
+349,1191,Books,Magazine,1634.38,2,3268.76,Credit Card,2023-11-27,Rwamagana,47,Employee 47,Sales,
+350,1124,Books,Textbook,1875.59,1,1875.59,Credit Card,2023-07-18,Gisenyi,867,Employee 867,Inventory,Kigali
+351,1151,Home & Kitchen,Sofa,768.62,1,,Credit Card,2023-06-17,Gisenyi,823,Employee 823,Inventory,Huye
+352,1100,Clothing,Jacket,1786.57,1,1786.57,,2023-06-08,Kigali,936,Employee 936,,
+353,1047,Home & Kitchen,Sofa,938.77,4,3755.08,Cash,2023-05-06,Rwamagana,656,Employee 656,,Kigali
+354,1138,Clothing,Shirt,1511.55,4,6046.2,Cash,2023-04-29,Huye,269,Employee 269,Admin,Musanze
+355,1091,Home & Kitchen,Mixer,1018.51,2,2037.02,Cash,2023-03-23,Rwamagana,370,Employee 370,Inventory,Kigali
+356,1164,Electronics,Headphones,746.3,5,,Cash,2023-02-08,Musanze,636,Employee 636,,Musanze
+357,1079,Home & Kitchen,Microwave,748.84,2,1497.68,,2023-10-24,Huye,1130,employee 1130,Admin,
+358,1126,Sports,Tennis Racket,776.12,3,2328.36,Cash,2023-12-10,Rwamagana,657,Employee 657,Inventory,Musanze
+359,1074,Clothing,Jeans,767.87,1,767.87,Mobile Money,2023-05-21,Musanze,120,Employee 120,Sales,Huye
+360,1062,Clothing,Jacket,1591.12,4,6364.48,Cash,2023-12-03,Gisenyi,831,Employee 831,,Kigali
+361,1111,Home & Kitchen,Microwave,1065.91,5,5329.55,Mobile Money,2023-08-28,,1082,Employee 1082,Inventory,Kigali
+362,1189,Clothing,Jeans,1127.41,1,1127.41,,2023-05-22,Kigali,741,Employee 741,,Musanze
+363,1113,Electronics,Smartphone,846.18,5,4230.9,,2023-10-17,Musanze,117,Employee 117,Inventory,
+364,1102,Clothing,Shirt,1844.45,5,9222.25,,2023-12-01,Rubavu,791,Employee 791,,Musanze
+365,1135,Home & Kitchen,Sofa,1627.66,3,4882.9800000000005,Credit Card,2023-06-03,Huye,1151,Employee 1151,Sales,
+366,1108,Sports,Basketball,1212.56,3,3637.68,Mobile Money,2023-04-12,Huye,1013,Employee 1013,,Kigali
+367,1088,Home & Kitchen,Microwave,797.59,1,797.59,,2023-12-16,,1082,Employee 1082,Inventory,Kigali
+368,1125,Clothing,Jeans,1307.72,1,1307.72,,2023-04-13,Kigali,634,Employee 634,Sales,
+369,1191,Electronics,Smartphone,1088.0,3,3264.0,,2023-10-01,Musanze,513,Employee 513,Sales,Musanze
+370,1193,Books,Novel,1697.09,2,3394.18,Cash,2023-07-20,Gisenyi,802,Employee 802,Admin,
+371,1053,Sports,Tennis Racket,1926.43,3,5779.29,Mobile Money,2023-11-30,Gisenyi,1120,Employee 1120,,Musanze
+372,1047,Electronics,Smartphone,543.56,1,543.56,Cash,2023-11-25,Rwamagana,1142,Employee 1142,Inventory,Kigali
+373,1189,Clothing,Shirt,1827.41,3,5482.2300000000005,Credit Card,2023-08-24,Gisenyi,560,Employee 560,,Huye
+374,1166,Electronics,Tablet,1739.66,4,6958.64,,2023-09-17,Kigali,488,Employee 488,,
+375,1083,Electronics,Smartphone,665.73,1,665.73,Cash,2023-11-29,Huye,897,Employee 897,Sales,
+376,1043,Clothing,Jacket,1478.33,4,5913.32,Mobile Money,2023-11-07,,704,Employee 704,Admin,Huye
+377,1158,Electronics,Tablet,1390.78,1,1390.78,Mobile Money,2023-11-02,Kigali,581,Employee 581,Admin,Musanze
+378,1175,Books,Comics,1314.39,3,3943.17,,2023-07-09,Gisenyi,790,Employee 790,,Huye
+379,1043,Books,Novel,825.36,1,825.36,,2023-07-03,Huye,861,employee 861,Sales,Musanze
+380,1030,Electronics,Laptop,696.85,2,1393.7,Mobile Money,2023-03-09,Kigali,247,Employee 247,Admin,Huye
+381,1136,Home & Kitchen,Chair,1495.79,2,2991.58,Mobile Money,2023-07-06,Kigali,1100,Employee 1100,Sales,Musanze
+382,1126,Sports,Football,free,4,3454.72,Cash,2023-08-17,Kigali,154,Employee 154,,Huye
+383,1144,Electronics,Laptop,760.07,2,1520.14,Mobile Money,2023-07-08,,997,Employee 997,Inventory,
+384,1156,Clothing,Shoes,702.89,5,3514.45,Mobile Money,2023-01-25,Gisenyi,1110,Employee 1110,,
+385,1168,Electronics,laptop,1514.15,4,6056.6,Mobile Money,2023-04-21,Kigali,697,Employee 697,Inventory,Kigali
+386,1162,Sports,Tennis Racket,1001.84,4,4007.36,,2023-04-02,,1093,Employee 1093,Inventory,
+387,1007,Home & Kitchen,Sofa,1926.97,1,1926.97,,2023-12-18,,1071,Employee 1071,Inventory,Musanze
+388,1034,Clothing,Jeans,1095.13,5,5475.650000000001,Mobile Money,2023-10-30,Huye,1009,Employee 1009,Sales,Kigali
+389,1023,Clothing,Jeans,1097.81,5,5489.049999999999,,2023-08-01,,94,Employee 94,Admin,Huye
+390,1020,Sports,basketball,1761.97,3,5285.91,Mobile Money,2023-11-02,Kigali,958,Employee 958,Sales,Kigali
+391,1093,Home & Kitchen,Sofa,832.51,1,832.51,Credit Card,2023-05-14,,1012,Employee 1012,,Kigali
+392,1009,Home & Kitchen,Mixer,1847.76,1,1847.76,Mobile Money,2023-08-16,Rwamagana,453,Employee 453,,Kigali
+393,1148,Books,Novel,1534.17,5,7670.85,Cash,2023-06-08,Huye,912,Employee 912,Sales,Huye
+394,1198,Electronics,Smartphone,1141.57,5,5707.849999999999,Credit Card,2023-07-03,Rubavu,218,Employee 218,Admin,Huye
+395,1003,Home & Kitchen,Sofa,1349.97,1,1349.97,Cash,2023-02-10,Kigali,474,Employee 474,Admin,Musanze
+396,1138,Sports,Shoes,825.81,1,825.81,,2023-01-25,Rwamagana,432,Employee 432,,
+397,1153,Books,Magazine,728.04,1,728.04,Credit Card,2023-12-15,Rubavu,341,Employee 341,Inventory,Kigali
+398,1058,Home & Kitchen,Chair,1991.16,5,9955.800000000001,,2023-05-30,Huye,551,Employee 551,Sales,Musanze
+399,1092,Books,Novel,1083.58,1,1083.58,Cash,2023-03-22,Kigali,357,Employee 357,Sales,
+400,1114,Books,Textbook,1847.55,4,7390.2,Credit Card,2023-08-27,Rubavu,23,Employee 23,,Huye
+401,1074,Home & Kitchen,Mixer,1371.88,4,5487.52,Mobile Money,2023-03-04,Rubavu,522,Employee 522,Sales,
+402,1014,Clothing,Jeans,1521.12,1,1521.12,Cash,2023-10-21,Kigali,1124,Employee 1124,Admin,
+403,1190,Books,Novel,1966.74,1,1966.74,Credit Card,2023-08-26,Kigali,802,Employee 802,Admin,
+404,1163,Books,Magazine,1258.61,1,1258.61,Cash,2023-09-20,Huye,762,Employee 762,Inventory,Huye
+405,1122,Electronics,Laptop,1090.12,4,4360.48,,2023-12-13,Rwamagana,442,Employee 442,Sales,
+406,1186,Home & Kitchen,Mixer,929.89,2,1859.78,Credit Card,2023-06-03,Rubavu,769,Employee 769,Sales,
+407,1097,Electronics,Headphones,1731.36,2,3462.72,,2023-03-22,Musanze,1016,Employee 1016,Inventory,Huye
+408,1161,Home & Kitchen,Microwave,972.73,5,4863.65,Credit Card,2023-12-18,Kigali,516,Employee 516,Sales,Musanze
+409,1180,Electronics,Headphones,1003.51,1,1003.51,Credit Card,2023-04-16,,1040,Employee 1040,Sales,Huye
+410,1188,Home & Kitchen,Sofa,1110.76,3,3332.2799999999997,Credit Card,2023-08-19,Musanze,792,Employee 792,Sales,
+411,1082,Books,Novel,1907.9,3,5723.700000000001,Mobile Money,2023-09-07,,336,Employee 336,Inventory,Kigali
+412,1115,Sports,Tennis Racket,1616.86,5,8084.299999999999,Mobile Money,2023-12-30,Musanze,258,Employee 258,Inventory,Huye
+413,1057,Home & Kitchen,Sofa,664.81,2,1329.62,Mobile Money,2023-01-02,Kigali,497,Employee 497,Admin,Kigali
+414,1027,Home & Kitchen,Chair,1996.64,5,9983.2,Cash,2023-04-04,Rwamagana,896,Employee 896,,
+415,1014,Sports,Football,1913.6,1,1913.6,Credit Card,2023-10-28,Huye,160,Employee 160,Inventory,Kigali
+416,1171,Clothing,Jacket,1438.93,1,1438.93,Cash,2023-05-26,Huye,852,Employee 852,Inventory,Kigali
+417,1019,Electronics,Headphones,1880.8,4,7523.2,,2023-01-04,Rwamagana,690,Employee 690,,Musanze
+418,1189,Clothing,Jacket,1799.42,4,7197.68,Cash,2023-01-06,Gisenyi,380,Employee 380,,Huye
+419,1079,Books,Comics,1357.9,5,6789.5,,2023-10-19,Kigali,957,Employee 957,Inventory,Huye
+420,1111,Home & Kitchen,Chair,655.69,5,3278.4500000000003,,2023-05-29,Gisenyi,691,Employee 691,Inventory,Huye
+421,1115,Books,Magazine,1359.64,3,4078.92,Credit Card,2023-04-18,Musanze,1192,Employee 1192,Admin,
+422,1134,Clothing,Jacket,1793.46,4,7173.84,Cash,2023-08-13,,1067,Employee 1067,Admin,Huye
+423,1165,Clothing,Shoes,602.17,3,1806.5099999999998,,2023-04-24,Musanze,285,Employee 285,Sales,Kigali
+424,1007,Books,Novel,589.17,4,2356.68,,2023-07-27,,397,Employee 397,,Kigali
+425,1156,Books,Textbook,914.54,4,3658.16,,2023-05-23,Musanze,12,Employee 12,Admin,Musanze
+426,1056,Books,Comics,699.28,2,1398.56,Credit Card,2023-05-13,Huye,499,Employee 499,,Huye
+427,1145,Electronics,Headphones,631.1,5,3155.5,,2023-09-17,Kigali,754,Employee 754,Admin,Huye
+428,1064,Sports,Tennis Racket,1769.99,5,,Credit Card,2023-11-02,Huye,35,Employee 35,Admin,Kigali
+429,1088,Clothing,Shoes,1819.38,4,7277.52,,2023-01-29,Rwamagana,727,Employee 727,Inventory,Musanze
+430,1115,Home & Kitchen,Sofa,1229.41,1,,Mobile Money,2023-01-03,Huye,849,Employee 849,Admin,Kigali
+431,1098,Sports,Basketball,1626.37,5,8131.849999999999,Credit Card,2023-06-23,Rubavu,90,Employee 90,Admin,Huye
+432,1009,Home & Kitchen,Microwave,602.96,3,1808.88,,2023-07-26,Rwamagana,776,Employee 776,,
+433,1014,Home & Kitchen,Mixer,620.65,3,1861.9499999999998,,2023-01-22,Huye,605,Employee 605,Admin,Musanze
+434,1005,Sports,Basketball,518.26,4,2073.04,Mobile Money,2023-04-14,Musanze,970,Employee 970,Sales,Kigali
+435,1122,Clothing,Shirt,886.45,1,886.45,Credit Card,2023-01-13,Kigali,1022,Employee 1022,Inventory,Kigali
+436,1139,Clothing,Shoes,1536.85,4,6147.4,,2023-11-18,,418,Employee 418,Sales,Kigali
+437,1059,Home & Kitchen,sofa,1680.34,5,8401.699999999999,,2023-02-11,Gisenyi,115,Employee 115,Sales,
+438,1118,Electronics,Laptop,693.06,3,2079.18,Credit Card,2023-01-06,Kigali,617,Employee 617,Inventory,Musanze
+439,1187,Sports,Football,1990.25,2,,Cash,2023-06-01,Gisenyi,826,Employee 826,Sales,Kigali
+440,1076,Home & Kitchen,sofa,961.33,3,2883.9900000000002,Credit Card,2023-11-17,Huye,1099,Employee 1099,Sales,
+441,1121,Home & Kitchen,Sofa,1265.36,3,3796.08,Mobile Money,2023-07-29,Musanze,413,Employee 413,Admin,
+442,1039,Home & Kitchen,Chair,1220.96,2,2441.92,,2023-09-01,Kigali,729,Employee 729,Admin,Kigali
+443,1118,Electronics,Tablet,1857.51,2,3715.02,,2023-04-01,Gisenyi,1021,Employee 1021,Inventory,Huye
+444,1111,Sports,Basketball,614.17,3,1842.5099999999998,Mobile Money,2023-05-11,Huye,761,Employee 761,Sales,
+445,1006,Home & Kitchen,Microwave,575.05,1,575.05,Credit Card,2023-05-21,Rwamagana,676,Employee 676,,Musanze
+446,1004,Books,Textbook,1164.54,1,1164.54,Cash,2023-12-18,Rwamagana,457,Employee 457,Inventory,Huye
+447,1086,Electronics,Laptop,1424.73,5,7123.65,Credit Card,2023-10-31,Rwamagana,920,Employee 920,Sales,Huye
+448,1024,Books,Magazine,1978.66,4,7914.64,,2023-07-09,,192,Employee 192,Sales,Kigali
+449,1161,Clothing,Jeans,1521.8,5,7609.0,,2023-04-01,Kigali,739,Employee 739,Inventory,Huye
+450,1044,Home & Kitchen,Sofa,719.36,4,2877.44,,2023-06-16,Rubavu,1123,employee 1123,Inventory,Kigali
+451,1163,Sports,Tennis Racket,534.56,2,1069.12,Credit Card,2023-12-09,,978,Employee 978,Sales,Musanze
+452,1086,Sports,Football,1485.59,4,5942.36,Mobile Money,2023-12-07,Kigali,1009,Employee 1009,Sales,Kigali
+453,1053,Clothing,Shoes,647.96,1,647.96,,2023-05-18,Rubavu,96,Employee 96,,Musanze
+454,1017,Electronics,Smartphone,1656.89,5,8284.45,Cash,2023-09-21,,663,Employee 663,Sales,Kigali
+455,1073,Books,Textbook,1204.28,2,2408.56,Credit Card,2023-08-18,,37,Employee 37,,Huye
+456,1200,Electronics,Headphones,1165.36,4,4661.44,Credit Card,2023-12-21,,279,Employee 279,Admin,Kigali
+457,1198,Sports,Shoes,1133.48,2,2266.96,Mobile Money,2023-09-21,Rubavu,217,Employee 217,,
+458,1190,Books,Comics,892.33,2,1784.66,,2023-10-19,Musanze,867,Employee 867,Inventory,Kigali
+459,1062,Electronics,Tablet,801.53,4,3206.12,Credit Card,2023-10-30,Kigali,873,Employee 873,,Musanze
+460,1025,Books,comics,1724.41,2,3448.82,Mobile Money,2023-01-05,Rwamagana,62,Employee 62,Admin,Musanze
+461,1067,Books,Textbook,1872.03,2,3744.06,Credit Card,2023-06-30,Musanze,596,Employee 596,Inventory,Kigali
+462,1161,Sports,Football,669.89,1,669.89,Cash,2023-05-05,Musanze,729,Employee 729,Admin,Kigali
+463,1050,Sports,Basketball,1693.2,2,3386.4,Cash,2023-07-23,Huye,397,Employee 397,,Kigali
+464,1041,Sports,Basketball,1374.7,4,5498.8,,2023-02-15,Rubavu,699,Employee 699,,Musanze
+465,1033,Electronics,Laptop,free,4,6204.56,Credit Card,2023-04-29,,1043,Employee 1043,Admin,Huye
+466,1118,Electronics,Tablet,919.19,4,3676.76,,2023-10-12,Rwamagana,177,Employee 177,Sales,Huye
+467,1146,Home & Kitchen,Microwave,817.65,5,4088.25,,2023-05-03,Huye,396,Employee 396,,Kigali
+468,1085,Home & Kitchen,Mixer,1719.06,3,5157.18,,2023-01-03,Huye,445,Employee 445,Inventory,Musanze
+469,1173,Home & Kitchen,Mixer,1384.7,2,2769.4,Cash,2023-05-09,,76,Employee 76,,
+470,1040,Books,Comics,1766.92,4,7067.68,Cash,2023-05-20,Huye,265,Employee 265,Inventory,Musanze
+471,1137,Electronics,Laptop,1318.7,5,6593.5,Cash,2023-02-09,,455,Employee 455,,Huye
+472,1037,Books,textbook,1716.61,3,5149.83,,2023-05-26,Rubavu,718,Employee 718,Sales,
+473,1155,Books,Comics,1665.5,4,6662.0,,2023-11-24,Musanze,735,Employee 735,,Huye
+474,1016,Sports,Tennis Racket,1454.29,1,1454.29,Cash,2023-11-14,,851,Employee 851,,Kigali
+475,1064,Books,Novel,840.7,4,3362.8,Cash,2023-06-30,Huye,144,Employee 144,Sales,
+476,1149,Electronics,Tablet,1162.09,5,5810.45,Credit Card,2023-03-20,,885,Employee 885,,Kigali
+477,1168,Clothing,Shirt,1415.13,4,5660.52,Mobile Money,2023-04-24,Kigali,1093,Employee 1093,Inventory,
+478,1173,Electronics,Laptop,1542.81,3,4628.43,Cash,2023-01-31,,1123,employee 1123,Inventory,Kigali
+479,1167,Home & Kitchen,Chair,1289.12,4,5156.48,Credit Card,2023-04-05,,396,Employee 396,,Kigali
+480,1159,Electronics,Smartphone,1404.38,2,2808.76,Cash,2023-04-15,Musanze,1049,Employee 1049,Admin,Kigali
+481,1153,Home & Kitchen,Sofa,1141.11,1,1141.11,Mobile Money,2023-11-18,Kigali,948,Employee 948,Inventory,Kigali
+482,1116,Home & Kitchen,Sofa,839.02,5,4195.1,,2023-06-09,Rubavu,891,Employee 891,Inventory,Huye
+483,1068,Home & Kitchen,Chair,746.51,4,2986.04,,2023-07-05,Rubavu,1175,Employee 1175,Admin,Musanze
+484,1132,Clothing,Jacket,1812.98,1,1812.98,Mobile Money,2023-10-19,Rwamagana,1168,Employee 1168,Sales,Huye
+485,1011,Home & Kitchen,Microwave,1446.99,1,1446.99,Cash,2023-03-03,Rwamagana,569,employee 569,Inventory,Kigali
+486,1071,Sports,Basketball,1115.27,2,2230.54,Mobile Money,2023-05-18,Gisenyi,1063,Employee 1063,,Musanze
+487,1004,Sports,Football,1191.83,1,1191.83,Credit Card,2023-10-31,Rwamagana,109,Employee 109,Admin,Musanze
+488,1010,Books,Textbook,1728.47,1,1728.47,,2023-07-10,Gisenyi,1066,Employee 1066,Admin,Kigali
+489,1125,Electronics,Headphones,1929.67,3,5789.01,Mobile Money,2023-08-19,Musanze,935,Employee 935,Admin,Kigali
+490,1058,Clothing,Shoes,1337.59,3,4012.7699999999995,Credit Card,2023-12-30,Kigali,398,Employee 398,Inventory,Huye
+491,1111,Books,Textbook,free,3,3631.38,,2023-11-01,Gisenyi,634,Employee 634,Sales,
+492,1151,Books,Novel,1654.31,1,1654.31,Cash,2023-01-31,Rubavu,1157,Employee 1157,Admin,Kigali
+493,1100,Home & Kitchen,Chair,1779.96,5,8899.8,Credit Card,2023-04-24,Rwamagana,1187,Employee 1187,Admin,
+494,1135,Books,Magazine,1014.82,3,3044.46,Mobile Money,2023-03-08,Gisenyi,733,Employee 733,,Huye
+495,1029,Books,Novel,762.99,3,2288.9700000000003,Cash,2023-05-01,Huye,235,Employee 235,Inventory,Musanze
+496,1149,Sports,Shoes,1718.13,3,5154.39,Cash,2023-05-25,Rwamagana,658,Employee 658,Sales,Musanze
+497,1061,Home & Kitchen,Sofa,1113.45,1,1113.45,,2023-11-06,Rubavu,751,employee 751,Inventory,Kigali
+498,1001,Books,Magazine,749.24,3,2247.7200000000003,,2023-05-23,Rwamagana,588,Employee 588,Admin,Kigali
+499,1069,Books,Novel,909.02,1,909.02,Credit Card,2023-07-16,Gisenyi,1033,Employee 1033,,Musanze
+500,1116,Books,Textbook,660.15,1,660.15,Credit Card,2023-02-10,Rubavu,1098,Employee 1098,Admin,Kigali
+501,1121,Electronics,Tablet,879.07,2,1758.14,Cash,2023-05-20,,954,Employee 954,,Musanze
+502,1188,Home & Kitchen,Microwave,1062.03,5,5310.15,Credit Card,2023-06-12,Gisenyi,492,employee 492,,Kigali
+503,1152,Electronics,Laptop,1678.57,2,3357.14,Credit Card,2023-09-15,Huye,913,Employee 913,Inventory,Huye
+504,1009,Clothing,Shoes,602.23,1,602.23,Credit Card,2023-08-16,Huye,1198,Employee 1198,Sales,Kigali
+505,1010,Books,Textbook,794.61,3,2383.83,Credit Card,2023-02-11,Rwamagana,1192,Employee 1192,Admin,
+506,1194,Sports,Shoes,1421.72,5,7108.6,Cash,2023-07-08,Huye,170,employee 170,,Kigali
+507,1155,Sports,Tennis Racket,668.18,4,2672.72,Cash,2023-11-24,Rubavu,946,Employee 946,,Huye
+508,1124,Electronics,Tablet,1046.76,3,3140.2799999999997,Credit Card,2023-07-06,Kigali,795,Employee 795,Sales,
+509,1164,Clothing,Jacket,1296.38,5,6481.900000000001,,2023-08-15,Gisenyi,634,Employee 634,Sales,
+510,1182,Clothing,shirt,1262.19,3,3786.57,Cash,2023-01-13,,29,Employee 29,Admin,Huye
+511,1029,Electronics,Tablet,1440.96,4,5763.84,,2023-03-11,,1189,Employee 1189,,Musanze
+512,1085,Clothing,Shirt,593.78,4,2375.12,Mobile Money,2023-08-16,Kigali,339,employee 339,,Kigali
+513,1078,Sports,Football,640.98,2,1281.96,Mobile Money,2023-04-24,Gisenyi,500,Employee 500,Admin,Huye
+514,1183,Electronics,Laptop,1960.14,2,3920.28,Cash,2023-10-12,Kigali,511,Employee 511,,Musanze
+515,1056,Books,Textbook,1489.46,1,1489.46,,2023-05-20,,217,Employee 217,,
+516,1137,Books,Comics,1403.81,1,1403.81,Cash,2023-01-16,Huye,1156,Employee 1156,Inventory,Huye
+517,1004,Books,Novel,1468.93,1,1468.93,Credit Card,2023-10-30,,1094,Employee 1094,,Kigali
+518,1170,Books,Comics,1668.39,4,6673.56,Credit Card,2023-03-06,,445,Employee 445,Inventory,Musanze
+519,1032,Home & Kitchen,sofa,1823.11,3,5469.33,Cash,2023-10-30,Rubavu,876,Employee 876,,Musanze
+520,1014,Sports,Tennis Racket,645.11,2,1290.22,Cash,2023-03-12,Huye,167,Employee 167,Inventory,Musanze
+521,1132,Sports,Tennis Racket,1407.11,1,1407.11,,2023-10-31,,91,Employee 91,Sales,
+522,1032,Sports,Basketball,1702.55,5,8512.75,Mobile Money,2023-12-06,,714,Employee 714,,
+523,1009,Books,Magazine,1512.95,1,1512.95,Credit Card,2023-09-07,Rwamagana,39,Employee 39,Inventory,Musanze
+524,1043,Clothing,Shirt,1112.84,1,1112.84,,2023-06-19,Kigali,1150,Employee 1150,Inventory,Huye
+525,1028,Clothing,Jeans,1877.01,3,5631.03,Mobile Money,2023-08-10,Rwamagana,173,Employee 173,Inventory,Kigali
+526,1138,Books,Novel,1250.87,5,6254.349999999999,Cash,2023-03-15,Kigali,653,Employee 653,Inventory,Huye
+527,1105,Books,Textbook,free,3,1555.1399999999999,Cash,2023-01-02,,754,Employee 754,Admin,Huye
+528,1096,Electronics,Laptop,1289.28,2,2578.56,Mobile Money,2023-07-10,Kigali,1082,Employee 1082,Inventory,Kigali
+529,1111,Sports,Basketball,1624.77,3,4874.3099999999995,Credit Card,2023-03-14,Huye,476,employee 476,Sales,Huye
+530,1031,Electronics,Smartphone,902.02,2,1804.04,,2023-09-20,Kigali,456,Employee 456,Admin,
+531,1025,Sports,Tennis Racket,993.2,1,993.2,Cash,2023-03-26,Musanze,829,Employee 829,Admin,Musanze
+532,1016,Clothing,Jacket,1677.09,5,8385.449999999999,Cash,2023-07-28,Gisenyi,895,Employee 895,Inventory,Huye
+533,1098,Books,Textbook,1450.53,1,1450.53,Credit Card,2023-05-20,,1025,Employee 1025,Sales,Kigali
+534,1139,Clothing,Jacket,1440.31,2,2880.62,Credit Card,2023-10-11,Rwamagana,387,Employee 387,,Kigali
+535,1068,Clothing,Shirt,1635.29,4,6541.16,Credit Card,2023-12-28,Kigali,348,Employee 348,Inventory,
+536,1145,Books,Comics,1622.44,1,1622.44,Cash,2023-09-05,Musanze,190,Employee 190,Inventory,
+537,1119,Sports,Shoes,663.61,1,663.61,Credit Card,2023-09-29,Rubavu,505,Employee 505,,
+538,1144,Home & Kitchen,Chair,1251.15,3,3753.4500000000003,Cash,2023-08-29,Rubavu,824,Employee 824,Sales,
+539,1043,Books,Magazine,1359.06,5,6795.299999999999,,2023-01-26,Musanze,929,Employee 929,Inventory,Musanze
+540,1138,Clothing,Shoes,805.33,3,2415.9900000000002,Credit Card,2023-07-16,,934,Employee 934,Sales,Kigali
+541,1000,Sports,Basketball,1907.4,4,7629.6,,2023-03-04,Gisenyi,1141,Employee 1141,,Musanze
+542,1183,Books,Textbook,1278.98,1,,Credit Card,2023-02-07,Rwamagana,134,Employee 134,Admin,Huye
+543,1016,Sports,Football,740.59,4,2962.36,Credit Card,2023-09-13,Gisenyi,58,Employee 58,Admin,
+544,1021,Home & Kitchen,Microwave,1166.99,3,3500.9700000000003,Credit Card,2023-10-21,,685,Employee 685,Admin,Kigali
+545,1080,Clothing,Shirt,1787.16,3,5361.4800000000005,Mobile Money,2023-03-16,Kigali,672,Employee 672,Sales,Kigali
+546,1036,Clothing,Shirt,1037.09,1,1037.09,,2023-07-03,Gisenyi,173,Employee 173,Inventory,Kigali
+547,1185,Sports,Football,1193.17,1,1193.17,Mobile Money,2023-01-14,Musanze,815,Employee 815,Sales,Huye
+548,1017,Clothing,Shoes,942.74,1,942.74,Mobile Money,2023-12-24,Gisenyi,1173,Employee 1173,Admin,Kigali
+549,1098,Clothing,Shoes,1015.89,1,1015.89,Mobile Money,2023-03-25,,80,Employee 80,,
+550,1055,Sports,Tennis Racket,1825.43,5,9127.15,,2023-10-12,Kigali,886,Employee 886,,
+551,1034,Home & Kitchen,Sofa,1156.24,1,1156.24,Cash,2023-05-24,Rwamagana,203,Employee 203,Inventory,
+552,1093,Books,Textbook,807.69,3,2423.07,Mobile Money,2023-04-24,Rubavu,764,Employee 764,,
+553,1159,Electronics,Headphones,1420.69,5,7103.450000000001,Credit Card,2023-08-22,Rwamagana,47,Employee 47,Sales,
+554,1054,Home & Kitchen,Mixer,1880.76,1,1880.76,,2023-07-24,Gisenyi,1167,Employee 1167,Sales,Musanze
+555,1146,Sports,Basketball,1666.44,3,4999.32,Mobile Money,2023-08-09,Gisenyi,656,Employee 656,,Kigali
+556,1022,Books,Textbook,1983.48,4,7933.92,,2023-04-03,Rwamagana,471,Employee 471,,Kigali
+557,1175,Home & Kitchen,Microwave,1516.99,1,1516.99,Credit Card,2023-01-21,Gisenyi,971,Employee 971,Inventory,Musanze
+558,1090,Books,Novel,1556.58,3,4669.74,Credit Card,2023-02-27,Rwamagana,1036,Employee 1036,Sales,Huye
+559,1050,Electronics,Tablet,808.81,1,808.81,,2023-12-12,Gisenyi,736,employee 736,Inventory,
+560,1148,Books,Textbook,1940.99,2,3881.98,Credit Card,2023-07-04,Huye,784,Employee 784,,Kigali
+561,1105,Electronics,Headphones,955.7,3,2867.1000000000004,Cash,2023-11-21,,968,Employee 968,Inventory,Musanze
+562,1059,Sports,Football,1811.17,2,3622.34,,2023-09-13,Huye,358,Employee 358,Inventory,Huye
+563,1056,Sports,Football,737.04,5,3685.2,Cash,2023-03-07,Kigali,972,Employee 972,Sales,Kigali
+564,1112,Home & Kitchen,Microwave,980.65,1,980.65,Cash,2023-02-22,,668,Employee 668,Admin,Musanze
+565,1135,Clothing,Shirt,1394.64,4,5578.56,Mobile Money,2023-11-13,,373,Employee 373,Admin,Huye
+566,1136,Sports,Shoes,1592.46,2,3184.92,,2023-03-14,Huye,1032,Employee 1032,,Huye
+567,1011,Sports,Basketball,850.56,4,3402.24,Cash,2023-03-01,Musanze,1146,Employee 1146,,Musanze
+568,1063,Books,Comics,1474.06,4,5896.24,,2023-03-29,Huye,676,Employee 676,,Musanze
+569,1100,Books,Comics,1576.6,5,7883.0,Cash,2023-12-25,,90,Employee 90,Admin,Huye
+570,1135,Sports,Tennis Racket,1938.0,4,7752.0,Mobile Money,2023-04-14,Musanze,698,Employee 698,,Kigali
+571,1010,Sports,Basketball,1785.0,5,8925.0,,2023-10-24,Gisenyi,540,Employee 540,Inventory,
+572,1012,Home & Kitchen,Sofa,707.53,2,1415.06,Credit Card,2023-05-21,Huye,732,Employee 732,Admin,
+573,1199,Books,Magazine,1209.03,5,6045.15,,2023-06-27,,869,Employee 869,,Huye
+574,1020,Books,Novel,742.11,1,742.11,,2023-12-23,Huye,41,Employee 41,Inventory,
+575,1193,Sports,Tennis Racket,1256.61,5,6283.049999999999,Mobile Money,2023-10-19,Huye,740,Employee 740,Inventory,Huye
+576,1054,Books,Novel,1050.45,3,3151.3500000000004,Credit Card,2023-11-24,,502,Employee 502,Admin,Kigali
+577,1196,Home & Kitchen,Sofa,1672.45,4,6689.8,Cash,2023-08-24,Rubavu,959,employee 959,Sales,Huye
+578,1132,Clothing,Shirt,1009.94,3,3029.82,,2023-07-05,Huye,1169,Employee 1169,Admin,Musanze
+579,1158,Home & Kitchen,Microwave,511.22,3,1533.66,Mobile Money,2023-01-11,Kigali,929,Employee 929,Inventory,Musanze
+580,1122,Sports,Football,603.55,3,,Cash,2023-07-03,Rwamagana,461,Employee 461,Sales,Musanze
+581,1127,Sports,Tennis Racket,1998.92,1,1998.92,Credit Card,2023-08-15,Musanze,732,Employee 732,Admin,
+582,1185,Sports,Shoes,1276.6,3,3829.7999999999997,Credit Card,2023-10-14,Rubavu,752,Employee 752,,Kigali
+583,1106,Clothing,Jacket,1353.1,1,1353.1,Mobile Money,2023-01-19,Rubavu,925,Employee 925,Admin,Kigali
+584,1138,Books,Comics,1559.5,4,6238.0,Cash,2023-07-02,,909,Employee 909,Sales,Musanze
+585,1096,Sports,Football,636.28,3,1908.84,,2023-04-26,Huye,390,Employee 390,,
+586,1122,Sports,Basketball,1017.54,3,3052.62,Cash,2023-09-12,Musanze,883,Employee 883,Admin,Musanze
+587,1030,Electronics,Smartphone,1548.22,4,6192.88,,2023-11-30,Gisenyi,256,Employee 256,,Kigali
+588,1040,Books,Novel,1268.91,5,6344.55,Mobile Money,2023-05-27,Musanze,709,Employee 709,,Musanze
+589,1051,Home & Kitchen,Sofa,1926.68,5,9633.4,Credit Card,2023-02-01,Huye,450,Employee 450,Inventory,Kigali
+590,1034,Clothing,Jacket,826.87,4,3307.48,Credit Card,2023-01-18,Rubavu,10,Employee 10,Sales,Kigali
+591,1026,Home & Kitchen,Sofa,1779.77,3,5339.3099999999995,,2023-10-09,,824,Employee 824,Sales,
+592,1184,Books,Novel,1864.27,1,1864.27,,2023-04-19,,798,Employee 798,Admin,
+593,1052,Home & Kitchen,Microwave,1739.93,3,5219.79,Cash,2023-11-11,Rwamagana,877,Employee 877,Inventory,
+594,1136,Home & Kitchen,Mixer,1555.61,4,6222.44,Credit Card,2023-06-09,Musanze,1029,Employee 1029,Sales,Kigali
+595,1190,Home & Kitchen,Chair,712.37,5,3561.85,Credit Card,2023-11-30,Musanze,1143,Employee 1143,Sales,
+596,1093,Electronics,Smartphone,1175.23,3,3525.69,,2023-01-29,Rwamagana,1016,Employee 1016,Inventory,Huye
+597,1022,Books,Comics,1213.49,1,1213.49,,2023-01-20,Kigali,374,Employee 374,,Huye
+598,1155,Sports,Football,909.52,4,3638.08,Credit Card,2023-04-22,Rwamagana,1089,Employee 1089,Sales,Huye
+599,1095,Electronics,Tablet,1397.65,2,2795.3,,2023-11-18,Kigali,146,Employee 146,Inventory,Musanze
+600,1095,Home & Kitchen,Mixer,1652.29,4,6609.16,,2023-12-14,Huye,224,Employee 224,Sales,Musanze
+601,1115,Sports,Basketball,573.45,2,1146.9,Mobile Money,2023-10-15,Rwamagana,177,Employee 177,Sales,Huye
+602,1037,Sports,Tennis Racket,1757.46,5,8787.3,Cash,2023-12-17,Rubavu,853,Employee 853,Inventory,Kigali
+603,1165,Books,Novel,1155.46,3,3466.38,,2023-01-04,Kigali,63,Employee 63,Inventory,Kigali
+604,1089,Clothing,Jacket,1759.62,3,5278.86,Credit Card,2023-01-20,,827,Employee 827,Sales,Huye
+605,1022,Sports,Football,971.24,5,4856.2,Cash,2023-04-16,Kigali,795,Employee 795,Sales,
+606,1105,Clothing,Shirt,1039.63,4,,Cash,2023-11-09,Gisenyi,689,Employee 689,Admin,Musanze
+607,1080,Electronics,Headphones,1811.74,3,5435.22,,2023-01-18,Rubavu,105,Employee 105,Inventory,Huye
+608,1049,Electronics,Headphones,1341.18,1,1341.18,Mobile Money,2023-11-07,Musanze,1123,employee 1123,Inventory,Kigali
+609,1050,Home & Kitchen,mixer,1457.65,1,1457.65,Cash,2023-12-16,Gisenyi,511,Employee 511,,Musanze
+610,1198,Clothing,Shirt,1311.0,5,6555.0,,2023-12-15,Gisenyi,385,Employee 385,Admin,Kigali
+611,1009,Clothing,Jacket,781.72,2,1563.44,Mobile Money,2023-04-04,,405,Employee 405,Sales,Musanze
+612,1181,Sports,Tennis Racket,516.84,5,2584.2000000000003,,2023-09-14,Kigali,823,Employee 823,Inventory,Huye
+613,1086,Books,Textbook,free,1,1809.25,Credit Card,2023-06-29,Huye,518,Employee 518,,
+614,1162,Clothing,Shirt,829.45,4,3317.8,Mobile Money,2023-05-07,Kigali,476,employee 476,Sales,Huye
+615,1190,Home & Kitchen,mixer,1703.86,4,6815.44,,2023-10-29,Rwamagana,709,Employee 709,,Musanze
+616,1136,Sports,Football,1063.78,4,4255.12,Mobile Money,2023-04-27,Huye,771,Employee 771,,
+617,1186,Home & Kitchen,Sofa,1677.7,2,3355.4,Cash,2023-12-18,Huye,1047,Employee 1047,Sales,Kigali
+618,1189,Sports,Shoes,530.92,2,1061.84,,2023-05-26,Gisenyi,997,Employee 997,Inventory,
+619,1034,Home & Kitchen,Chair,829.59,1,829.59,Credit Card,2023-05-02,Gisenyi,677,Employee 677,Sales,Musanze
+620,1053,Electronics,Tablet,835.38,5,4176.9,,2023-08-14,Huye,714,Employee 714,,
+621,1165,Sports,Basketball,657.43,5,3287.1499999999996,Cash,2023-12-02,,83,Employee 83,Admin,
+622,1030,Home & Kitchen,Microwave,free,1,1248.57,Credit Card,2023-11-15,,1169,Employee 1169,Admin,Musanze
+623,1093,Clothing,Jeans,1281.98,3,3845.94,Cash,2023-06-15,Musanze,1109,Employee 1109,Inventory,Kigali
+624,1194,Clothing,Jeans,1830.42,2,3660.84,Cash,2023-04-22,,1102,Employee 1102,Inventory,
+625,1079,Home & Kitchen,Chair,538.13,2,1076.26,Mobile Money,2023-10-30,Rubavu,457,Employee 457,Inventory,Huye
+626,1026,Books,Textbook,free,3,5544.09,,2023-09-18,Huye,1,Employee 1,Admin,Musanze
+627,1079,Electronics,Laptop,1174.55,3,3523.6499999999996,Cash,2023-07-13,Kigali,51,Employee 51,,
+628,1111,Electronics,Headphones,1352.36,4,5409.44,Credit Card,2023-09-03,Musanze,685,Employee 685,Admin,Kigali
+629,1193,Books,Magazine,981.23,2,1962.46,,2023-03-29,Rubavu,717,Employee 717,,Huye
+630,1073,Sports,Shoes,1577.72,1,1577.72,Credit Card,2023-04-20,Huye,449,Employee 449,Sales,Huye
+631,1148,Home & Kitchen,Chair,891.9,5,4459.5,Mobile Money,2023-12-02,,881,Employee 881,Admin,Musanze
+632,1069,Electronics,Headphones,1532.86,3,4598.58,Cash,2023-12-23,,488,Employee 488,,
+633,1099,Books,Magazine,1323.13,2,2646.26,,2023-01-19,Rwamagana,34,Employee 34,Inventory,Kigali
+634,1054,Clothing,Shoes,959.56,4,3838.24,Credit Card,2023-03-20,Rwamagana,95,Employee 95,Admin,Kigali
+635,1123,Home & Kitchen,Sofa,1017.52,5,5087.6,Cash,2023-08-20,Rubavu,1096,Employee 1096,Sales,Huye
+636,1002,Home & Kitchen,Mixer,1227.92,4,4911.68,,2023-11-13,Huye,154,Employee 154,,Huye
+637,1085,Books,Textbook,858.53,4,3434.12,Cash,2023-06-30,Kigali,250,Employee 250,Admin,Kigali
+638,1024,Sports,Football,1347.83,5,6739.15,Cash,2023-12-05,Rubavu,674,Employee 674,Admin,Huye
+639,1105,Sports,Football,1302.92,4,5211.68,Cash,2023-06-13,Kigali,438,Employee 438,Sales,Kigali
+640,1073,Books,Comics,1480.48,4,5921.92,,2023-09-01,Rubavu,118,Employee 118,,
+641,1013,Sports,Shoes,1479.13,4,5916.52,Mobile Money,2023-04-19,Kigali,771,Employee 771,,
+642,1167,Home & Kitchen,Mixer,1758.98,2,3517.96,,2023-12-06,Gisenyi,268,Employee 268,Inventory,Huye
+643,1012,Clothing,Jacket,877.08,2,1754.16,Cash,2023-08-14,Rwamagana,1078,employee 1078,Admin,Musanze
+644,1186,Clothing,Shoes,571.36,1,571.36,Mobile Money,2023-05-23,Kigali,236,Employee 236,Sales,Musanze
+645,1180,Clothing,shoes,619.81,2,1239.62,Credit Card,2023-11-09,,389,Employee 389,Admin,Huye
+646,1008,Electronics,Headphones,702.3,3,2106.8999999999996,Credit Card,2023-08-12,Gisenyi,990,Employee 990,Sales,Kigali
+647,1106,Books,Comics,638.14,2,1276.28,Mobile Money,2023-05-29,Gisenyi,763,employee 763,Inventory,
+648,1151,Sports,Football,909.24,5,4546.2,Mobile Money,2023-10-08,Musanze,401,Employee 401,,Kigali
+649,1087,Books,Novel,1563.69,5,7818.450000000001,Mobile Money,2023-08-30,,624,Employee 624,Inventory,
+650,1056,Clothing,Shirt,1916.82,1,1916.82,Cash,2023-10-27,Rwamagana,767,employee 767,,
+651,1149,Home & Kitchen,Sofa,570.85,2,1141.7,Mobile Money,2023-09-16,Gisenyi,919,Employee 919,,Huye
+652,1157,Electronics,headphones,1297.99,4,5191.96,,2023-07-22,Gisenyi,853,Employee 853,Inventory,Kigali
+653,1158,Books,Comics,741.9,2,1483.8,Mobile Money,2023-09-24,Rubavu,578,Employee 578,,
+654,1037,Home & Kitchen,Mixer,1866.68,1,1866.68,Mobile Money,2023-05-29,Rubavu,75,Employee 75,Sales,
+655,1014,Sports,basketball,1989.14,1,1989.14,,2023-11-19,Musanze,435,Employee 435,Sales,Kigali
+656,1040,Books,Comics,1387.13,2,2774.26,Credit Card,2023-03-02,Gisenyi,103,Employee 103,Inventory,Kigali
+657,1138,Books,Novel,1666.63,3,4999.89,Mobile Money,2023-11-05,Gisenyi,764,Employee 764,,
+658,1125,Home & Kitchen,Chair,961.29,2,1922.58,Credit Card,2023-01-03,Gisenyi,738,Employee 738,,
+659,1012,Books,Comics,1134.05,5,5670.25,Mobile Money,2023-08-31,,806,Employee 806,Inventory,
+660,1029,Sports,Football,1956.78,1,1956.78,Mobile Money,2023-02-24,Huye,98,Employee 98,Admin,Kigali
+661,1114,Sports,Football,1927.96,2,3855.92,Cash,2023-11-08,Huye,798,Employee 798,Admin,
+662,1145,Sports,Tennis Racket,1523.01,5,7615.05,,2023-01-27,Huye,859,Employee 859,Sales,
+663,1002,Clothing,Shoes,1472.75,5,7363.75,Credit Card,2023-05-04,Rubavu,435,Employee 435,Sales,Kigali
+664,1060,Clothing,Jeans,1572.24,5,7861.2,Credit Card,2023-04-26,Musanze,447,Employee 447,Inventory,
+665,1124,Electronics,Tablet,1791.44,4,7165.76,Mobile Money,2023-03-26,Rwamagana,249,Employee 249,Admin,Kigali
+666,1126,Electronics,Headphones,1519.96,1,1519.96,,2023-04-10,Musanze,166,Employee 166,,Huye
+667,1135,Clothing,Jeans,986.14,3,2958.42,Cash,2023-04-04,Gisenyi,984,Employee 984,Admin,
+668,1087,Clothing,Jacket,1217.14,3,3651.42,,2023-12-11,Rwamagana,1020,Employee 1020,Inventory,
+669,1179,Home & Kitchen,Chair,508.93,2,1017.86,Cash,2023-08-06,Gisenyi,542,Employee 542,Sales,Huye
+670,1163,Clothing,Jacket,1238.21,4,4952.84,Credit Card,2023-08-13,Rubavu,759,Employee 759,,Huye
+671,1038,Books,Magazine,905.56,4,3622.24,Mobile Money,2023-08-22,Rwamagana,1130,employee 1130,Admin,
+672,1103,Books,Comics,1660.48,3,4981.4400000000005,Cash,2023-11-27,,81,Employee 81,Sales,
+673,1180,Electronics,Smartphone,809.71,3,2429.13,,2023-10-20,Huye,133,Employee 133,Sales,
+674,1078,Electronics,Tablet,1622.94,1,1622.94,Cash,2023-07-12,Rwamagana,797,Employee 797,Sales,Huye
+675,1164,Home & Kitchen,Microwave,1305.35,4,5221.4,Credit Card,2023-08-31,Rwamagana,900,Employee 900,Inventory,Huye
+676,1013,Books,Novel,814.71,5,4073.55,Credit Card,2023-01-05,Rwamagana,138,Employee 138,Admin,Kigali
+677,1154,Home & Kitchen,Sofa,771.27,1,771.27,Credit Card,2023-04-22,Gisenyi,184,Employee 184,,Huye
+678,1000,Clothing,Jacket,1903.81,3,5711.43,Cash,2023-09-28,Rwamagana,785,Employee 785,Admin,Kigali
+679,1031,Electronics,Tablet,1727.7,2,3455.4,,2023-01-12,Huye,984,Employee 984,Admin,
+680,1017,Home & Kitchen,Chair,814.3,1,814.3,Cash,2023-10-15,,69,Employee 69,Sales,Huye
+681,1093,Sports,Basketball,929.18,4,3716.72,Mobile Money,2023-05-20,Huye,546,Employee 546,Sales,Huye
+682,1006,Home & Kitchen,Sofa,1239.83,3,3719.49,Mobile Money,2023-07-20,Rwamagana,53,Employee 53,Sales,
+683,1199,Home & Kitchen,Microwave,1331.09,4,5324.36,Credit Card,2023-05-04,Rubavu,205,Employee 205,Sales,Kigali
+684,1120,Electronics,Headphones,1365.05,3,4095.1499999999996,Credit Card,2023-04-24,Gisenyi,126,Employee 126,Inventory,
+685,1129,Clothing,Jacket,889.82,4,3559.28,Credit Card,2023-02-22,Huye,43,Employee 43,Sales,Huye
+686,1120,Books,Textbook,837.28,3,2511.84,Cash,2023-10-30,Musanze,111,Employee 111,,
+687,1132,Clothing,Shoes,1455.19,3,4365.57,Cash,2023-06-17,Musanze,761,Employee 761,Sales,
+688,1000,Home & Kitchen,Sofa,1937.26,4,7749.04,Cash,2023-05-14,Kigali,848,employee 848,Admin,Kigali
+689,1190,Electronics,Laptop,1231.05,1,1231.05,Mobile Money,2023-09-30,Kigali,95,Employee 95,Admin,Kigali
+690,1044,Home & Kitchen,Sofa,675.51,3,2026.53,Credit Card,2023-07-21,,900,Employee 900,Inventory,Huye
+691,1068,Sports,Basketball,655.3,2,1310.6,,2023-10-18,Huye,360,Employee 360,Inventory,
+692,1120,Sports,Tennis Racket,1934.35,2,3868.7,Mobile Money,2023-08-08,Kigali,900,Employee 900,Inventory,Huye
+693,1174,Sports,Football,645.51,5,3227.55,,2023-02-16,Rubavu,281,Employee 281,,Musanze
+694,1084,Books,novel,1387.37,4,5549.48,Mobile Money,2023-08-13,,667,Employee 667,Sales,
+695,1033,Books,Magazine,free,3,4400.34,,2023-07-29,Gisenyi,93,Employee 93,,
+696,1084,Sports,Basketball,1729.14,2,3458.28,Credit Card,2023-04-03,Rubavu,672,Employee 672,Sales,Kigali
+697,1077,Sports,Basketball,787.17,4,3148.68,Cash,2023-11-19,Musanze,61,Employee 61,Inventory,Kigali
+698,1116,Electronics,Laptop,1854.39,1,1854.39,,2023-11-23,Huye,634,Employee 634,Sales,
+699,1173,Books,Magazine,666.88,2,1333.76,Mobile Money,2023-05-04,Kigali,1075,Employee 1075,Sales,
+700,1039,Clothing,Shoes,1197.38,1,,,2023-07-10,Huye,1029,Employee 1029,Sales,Kigali
+701,1163,Books,Magazine,1956.25,3,5868.75,Cash,2023-03-28,Gisenyi,604,Employee 604,,Kigali
+702,1107,Electronics,Tablet,1047.81,3,3143.43,Credit Card,2023-03-20,Gisenyi,682,Employee 682,,Kigali
+703,1053,Electronics,smartphone,1373.19,1,1373.19,Credit Card,2023-10-19,Rubavu,534,Employee 534,Admin,
+704,1108,Home & Kitchen,Microwave,1197.02,4,4788.08,Cash,2023-12-23,,838,employee 838,Sales,Musanze
+705,1041,Books,Magazine,1597.18,1,1597.18,Cash,2023-04-15,Rubavu,645,Employee 645,Sales,
+706,1071,Books,Comics,716.37,3,2149.11,Mobile Money,2023-11-27,Rwamagana,233,Employee 233,Inventory,Huye
+707,1054,Electronics,Headphones,free,5,5133.55,Credit Card,2023-07-07,Musanze,524,Employee 524,Inventory,
+708,1071,Clothing,shoes,1047.19,4,4188.76,Mobile Money,2023-04-27,Musanze,346,Employee 346,Inventory,
+709,1072,Clothing,Jeans,1376.78,5,6883.9,Credit Card,2023-11-09,Rubavu,1070,Employee 1070,Sales,Musanze
+710,1006,Home & Kitchen,Sofa,1422.66,5,7113.3,Cash,2023-06-16,Gisenyi,546,Employee 546,Sales,Huye
+711,1156,Electronics,Tablet,1333.78,1,1333.78,Credit Card,2023-02-22,Huye,1102,Employee 1102,Inventory,
+712,1122,Clothing,Shirt,520.39,1,520.39,Credit Card,2023-05-10,Musanze,1097,Employee 1097,Sales,Musanze
+713,1110,Books,Comics,528.88,5,2644.4,Cash,2023-02-10,Rwamagana,794,Employee 794,,
+714,1101,Sports,Shoes,1965.03,4,7860.12,Cash,2023-01-16,Rwamagana,249,Employee 249,Admin,Kigali
+715,1151,Home & Kitchen,Microwave,1478.32,3,4434.96,Mobile Money,2023-11-02,Kigali,47,Employee 47,Sales,
+716,1188,Clothing,Shoes,1824.99,4,7299.96,Cash,2023-12-07,Rubavu,1145,Employee 1145,,Kigali
+717,1111,Electronics,Smartphone,1976.84,5,9884.199999999999,Mobile Money,2023-07-11,Gisenyi,214,Employee 214,Inventory,Kigali
+718,1140,Sports,Football,1403.49,4,5613.96,,2023-05-23,Kigali,239,Employee 239,Sales,
+719,1036,Books,Magazine,free,1,534.33,Credit Card,2023-08-04,Kigali,1080,Employee 1080,Admin,Musanze
+720,1099,Home & Kitchen,Sofa,1796.83,5,8984.15,,2023-10-30,Gisenyi,350,Employee 350,Admin,
+721,1031,Sports,Tennis Racket,1807.91,5,9039.550000000001,Cash,2023-02-27,Musanze,107,Employee 107,Inventory,Musanze
+722,1046,Books,Magazine,1357.3,5,6786.5,Credit Card,2023-05-02,Musanze,831,Employee 831,,Kigali
+723,1059,Electronics,Laptop,674.01,5,3370.05,,2023-03-08,Kigali,48,Employee 48,Sales,Kigali
+724,1049,Electronics,Smartphone,1630.81,2,3261.62,Cash,2023-08-22,Musanze,337,Employee 337,Sales,Musanze
+725,1125,Books,Magazine,1647.82,2,3295.64,Mobile Money,2023-08-15,Gisenyi,1050,Employee 1050,Inventory,
+726,1104,Home & Kitchen,Sofa,1805.34,2,3610.68,Cash,2023-12-03,Gisenyi,804,Employee 804,Admin,Huye
+727,1186,Clothing,Shirt,604.02,2,1208.04,,2023-05-10,Musanze,8,Employee 8,Admin,Kigali
+728,1163,Electronics,Tablet,1725.51,5,8627.55,Cash,2023-07-18,Musanze,625,Employee 625,Sales,
+729,1058,Sports,Tennis Racket,718.51,4,2874.04,,2023-11-08,Musanze,719,Employee 719,Sales,Musanze
+730,1160,Books,Novel,1319.6,4,5278.4,Credit Card,2023-04-26,Rubavu,303,Employee 303,Inventory,
+731,1010,Sports,Football,566.24,5,2831.2,,2023-08-31,Huye,639,Employee 639,Admin,Musanze
+732,1083,Books,Comics,678.32,2,1356.64,Mobile Money,2023-07-02,Musanze,56,Employee 56,,
+733,1035,Clothing,Shoes,630.33,4,2521.32,Cash,2023-12-29,Rwamagana,726,Employee 726,,Musanze
+734,1099,Books,magazine,1608.15,3,4824.450000000001,Cash,2023-01-10,Rwamagana,526,Employee 526,Inventory,Huye
+735,1082,Electronics,Headphones,1078.33,2,2156.66,Cash,2023-06-20,Rubavu,474,Employee 474,Admin,Musanze
+736,1019,Clothing,shoes,1689.22,4,6756.88,Mobile Money,2023-07-11,Rubavu,28,Employee 28,,
+737,1123,Books,Magazine,free,1,,Mobile Money,2023-05-25,Musanze,78,Employee 78,Admin,
+738,1152,Books,Novel,693.68,1,693.68,Cash,2023-11-16,,365,Employee 365,Admin,
+739,1150,Books,Novel,1784.45,1,1784.45,,2023-10-31,Rubavu,666,Employee 666,Inventory,Huye
+740,1179,Home & Kitchen,Sofa,1075.94,3,3227.82,Credit Card,2023-09-11,Kigali,526,Employee 526,Inventory,Huye
+741,1148,Books,Magazine,1302.03,4,5208.12,Cash,2023-06-25,Huye,699,Employee 699,,Musanze
+742,1054,Home & Kitchen,Chair,1121.2,3,3363.6000000000004,Mobile Money,2023-02-25,Rwamagana,883,Employee 883,Admin,Musanze
+743,1050,Home & Kitchen,Chair,1819.06,1,1819.06,Cash,2023-11-09,Gisenyi,1031,Employee 1031,,Musanze
+744,1147,Home & Kitchen,Microwave,602.51,4,2410.04,Mobile Money,2023-12-09,Gisenyi,1027,Employee 1027,,Musanze
+745,1090,Sports,Basketball,1036.36,2,2072.72,Cash,2023-02-27,Rwamagana,919,Employee 919,,Huye
+746,1055,Clothing,Shoes,1841.44,3,5524.32,Cash,2023-09-17,Rwamagana,750,Employee 750,Inventory,
+747,1013,Books,Textbook,658.04,1,658.04,Mobile Money,2023-08-12,,363,Employee 363,,Musanze
+748,1042,Sports,Shoes,1010.66,3,3031.98,Mobile Money,2023-07-23,,806,Employee 806,Inventory,
+749,1146,Sports,Tennis Racket,998.1,1,998.1,Cash,2023-06-03,Rubavu,739,Employee 739,Inventory,Huye
+750,1111,Home & Kitchen,Chair,983.59,3,2950.77,Credit Card,2023-04-04,Rubavu,1039,Employee 1039,Admin,
+751,1176,Electronics,laptop,827.72,2,1655.44,Mobile Money,2023-12-07,,485,Employee 485,Inventory,Huye
+752,1143,Clothing,Shoes,1896.46,2,3792.92,,2023-10-18,,28,Employee 28,,
+753,1002,Home & Kitchen,Microwave,979.92,3,2939.7599999999998,,2023-08-13,,714,Employee 714,,
+754,1171,Clothing,Shoes,1783.61,4,7134.44,Credit Card,2023-08-17,Gisenyi,1063,Employee 1063,,Musanze
+755,1119,Electronics,Headphones,1675.08,5,8375.4,Mobile Money,2023-04-28,Rubavu,86,Employee 86,Admin,Kigali
+756,1088,Electronics,Headphones,1473.45,2,2946.9,Mobile Money,2023-11-24,Kigali,126,Employee 126,Inventory,
+757,1073,Electronics,Laptop,750.69,2,1501.38,Mobile Money,2023-08-12,Rwamagana,812,Employee 812,Inventory,Musanze
+758,1039,Clothing,Shoes,1029.67,3,3089.01,Cash,2023-12-02,Huye,537,Employee 537,,Huye
+759,1043,Clothing,Shirt,860.37,5,4301.85,,2023-04-15,Rwamagana,145,Employee 145,Sales,
+760,1170,Home & Kitchen,Chair,1651.07,3,4953.21,,2023-05-29,Gisenyi,25,Employee 25,,Kigali
+761,1021,Clothing,Shoes,821.17,1,821.17,Cash,2023-12-02,Musanze,67,Employee 67,Inventory,
+762,1071,Books,Comics,1537.38,3,4612.14,Cash,2023-11-21,Kigali,233,Employee 233,Inventory,Huye
+763,1134,Clothing,Jeans,1318.44,1,1318.44,Mobile Money,2023-03-14,Kigali,109,Employee 109,Admin,Musanze
+764,1080,Clothing,Jacket,1667.9,4,6671.6,Cash,2023-03-12,Kigali,1170,Employee 1170,Admin,Huye
+765,1187,Electronics,Tablet,free,4,6993.4,Credit Card,2023-08-12,,111,Employee 111,,
+766,1192,Home & Kitchen,sofa,1461.98,1,1461.98,Credit Card,2023-05-09,Gisenyi,228,Employee 228,Admin,
+767,1059,Home & Kitchen,Mixer,1159.84,5,5799.2,,2023-08-19,Huye,111,Employee 111,,
+768,1143,Home & Kitchen,Mixer,1986.72,3,5960.16,Mobile Money,2023-03-15,Kigali,34,Employee 34,Inventory,Kigali
+769,1164,Electronics,Laptop,791.28,1,791.28,Cash,2023-07-08,Rubavu,623,Employee 623,,
+770,1074,Home & Kitchen,Chair,877.25,5,4386.25,Mobile Money,2023-07-10,Rwamagana,748,Employee 748,Admin,Kigali
+771,1021,Sports,Football,1559.31,5,7796.549999999999,Credit Card,2023-02-18,,595,Employee 595,Sales,Musanze
+772,1160,Books,Magazine,1138.4,5,5692.0,,2023-07-20,Rwamagana,425,Employee 425,Inventory,Musanze
+773,1017,Electronics,tablet,1570.84,2,3141.68,Cash,2023-12-21,Musanze,613,Employee 613,Inventory,
+774,1183,Books,Novel,free,5,2782.6,Credit Card,2023-09-05,Musanze,692,Employee 692,,Musanze
+775,1077,Electronics,Tablet,856.22,3,2568.66,,2023-08-20,Rubavu,315,Employee 315,Admin,Musanze
+776,1162,Sports,Shoes,1304.31,5,6521.549999999999,Cash,2023-09-12,,877,Employee 877,Inventory,
+777,1189,Home & Kitchen,Mixer,1460.63,4,5842.52,,2023-05-07,Huye,662,Employee 662,Admin,Huye
+778,1047,Electronics,Laptop,693.4,3,2080.2,Mobile Money,2023-06-22,Kigali,277,Employee 277,Inventory,
+779,1019,Clothing,Shoes,894.43,5,4472.15,,2023-09-05,Musanze,624,Employee 624,Inventory,
+780,1034,Clothing,Jeans,806.45,2,1612.9,,2023-07-10,Kigali,516,Employee 516,Sales,Musanze
+781,1093,Sports,Tennis Racket,1257.73,3,3773.19,Cash,2023-01-28,Rubavu,843,Employee 843,Inventory,Huye
+782,1192,Electronics,Smartphone,1875.36,1,1875.36,Mobile Money,2023-12-22,Rubavu,350,Employee 350,Admin,
+783,1166,Sports,Shoes,571.59,4,2286.36,,2023-01-22,,823,Employee 823,Inventory,Huye
+784,1020,Sports,Football,1030.63,3,3091.8900000000003,Mobile Money,2023-09-24,,1161,Employee 1161,Inventory,
+785,1070,Clothing,Jeans,996.79,2,1993.58,,2023-03-08,Rwamagana,759,Employee 759,,Huye
+786,1103,Clothing,Jacket,free,2,1339.28,Cash,2023-09-05,Gisenyi,899,Employee 899,Sales,Musanze
+787,1124,Home & Kitchen,Chair,1009.29,1,1009.29,,2023-06-08,Huye,243,Employee 243,,Kigali
+788,1010,Clothing,Shoes,930.81,3,2792.43,Mobile Money,2023-01-11,Rubavu,543,Employee 543,,Musanze
+789,1105,Books,Magazine,1878.68,2,3757.36,Credit Card,2023-12-04,Huye,1064,Employee 1064,Admin,Musanze
+790,1126,Electronics,Smartphone,1397.04,1,1397.04,,2023-02-04,Gisenyi,229,Employee 229,,Kigali
+791,1163,Electronics,Smartphone,1162.45,4,4649.8,Cash,2023-03-29,Rubavu,548,Employee 548,Inventory,Huye
+792,1088,Clothing,Jacket,1613.67,3,4841.01,Mobile Money,2023-04-12,Gisenyi,920,Employee 920,Sales,Huye
+793,1052,Books,Textbook,1046.24,2,2092.48,,2023-12-15,Gisenyi,6,Employee 6,Admin,Huye
+794,1163,Electronics,Smartphone,1967.72,3,5903.16,Cash,2023-06-19,Rwamagana,468,Employee 468,Admin,Huye
+795,1120,Books,Novel,1335.2,2,2670.4,Mobile Money,2023-11-02,,75,Employee 75,Sales,
+796,1111,Sports,Football,1328.87,2,2657.74,Cash,2023-09-20,Musanze,4,Employee 4,Admin,
+797,1113,Home & Kitchen,Sofa,1539.13,3,4617.39,Cash,2023-08-18,,646,Employee 646,,Kigali
+798,1194,Electronics,Laptop,955.61,3,2866.83,Mobile Money,2023-07-25,Rubavu,118,Employee 118,,
+799,1189,Books,Comics,1728.23,1,1728.23,Credit Card,2023-06-22,,881,Employee 881,Admin,Musanze
+800,1018,Home & Kitchen,Sofa,1481.6,4,5926.4,Cash,2023-04-06,Gisenyi,504,Employee 504,,Kigali
+801,1079,Sports,Shoes,831.37,4,3325.48,Mobile Money,2023-02-28,,947,Employee 947,Inventory,
+802,1116,Clothing,Shirt,866.56,5,4332.799999999999,,2023-03-16,Rubavu,574,Employee 574,Inventory,Kigali
+803,1136,Electronics,Headphones,1536.92,1,1536.92,Mobile Money,2023-10-04,Gisenyi,194,Employee 194,Admin,Kigali
+804,1080,Home & Kitchen,Chair,1554.79,5,7773.95,,2023-11-21,Kigali,847,Employee 847,Sales,
+805,1024,Sports,Football,678.9,4,2715.6,Credit Card,2023-05-06,Rwamagana,715,Employee 715,Admin,
+806,1086,Books,Comics,541.39,1,541.39,Mobile Money,2023-01-11,Gisenyi,1050,Employee 1050,Inventory,
+807,1117,Clothing,Shirt,505.54,5,2527.7000000000003,Credit Card,2023-05-01,Rubavu,173,Employee 173,Inventory,Kigali
+808,1150,Home & Kitchen,Sofa,1248.51,2,2497.02,Cash,2023-08-05,,326,Employee 326,Admin,
+809,1057,Sports,Tennis Racket,1890.59,2,3781.18,Mobile Money,2023-08-25,Musanze,1142,Employee 1142,Inventory,Kigali
+810,1081,Books,Novel,1023.59,5,5117.95,Mobile Money,2023-03-06,Kigali,836,Employee 836,Sales,
+811,1023,Sports,Football,1931.93,1,1931.93,Cash,2023-07-09,Rwamagana,724,Employee 724,Inventory,Kigali
+812,1021,Books,Comics,532.23,2,1064.46,Mobile Money,2023-10-20,Huye,225,Employee 225,,Huye
+813,1100,Clothing,Jacket,711.23,4,2844.92,Cash,2023-02-01,Musanze,532,Employee 532,Sales,Kigali
+814,1070,Home & Kitchen,Sofa,1350.78,2,2701.56,Cash,2023-09-29,,113,Employee 113,,Musanze
+815,1034,Electronics,Laptop,1060.08,3,3180.24,Credit Card,2023-04-29,Musanze,140,Employee 140,Admin,
+816,1029,Clothing,Jeans,1209.48,1,1209.48,Mobile Money,2023-12-04,Huye,559,Employee 559,Sales,
+817,1087,Sports,Tennis Racket,1196.49,1,1196.49,Cash,2023-04-06,Rwamagana,1,Employee 1,Admin,Musanze
+818,1185,Sports,Football,1626.92,5,8134.6,,2023-11-12,Rwamagana,90,Employee 90,Admin,Huye
+819,1188,Sports,Tennis Racket,free,5,7524.15,,2023-07-14,Rwamagana,654,Employee 654,Inventory,Kigali
+820,1105,Home & Kitchen,Sofa,601.73,4,2406.92,Credit Card,2023-10-07,Musanze,320,Employee 320,Admin,Huye
+821,1133,Sports,Basketball,502.3,4,2009.2,Mobile Money,2023-04-02,Rubavu,139,Employee 139,Inventory,Huye
+822,1014,Clothing,Shirt,1405.14,2,2810.28,,2023-01-09,,845,Employee 845,Sales,Kigali
+823,1138,Clothing,Jacket,1505.86,3,4517.58,Mobile Money,2023-01-13,Musanze,259,Employee 259,,
+824,1018,Home & Kitchen,Mixer,1936.3,2,3872.6,,2023-11-04,Rwamagana,902,Employee 902,Sales,Kigali
+825,1173,Books,Novel,1847.46,2,3694.92,Credit Card,2023-09-21,Huye,690,Employee 690,,Musanze
+826,1148,Books,comics,1344.92,3,4034.76,Credit Card,2023-01-07,Rubavu,10,Employee 10,Sales,Kigali
+827,1196,Home & Kitchen,Mixer,676.53,3,2029.59,,2023-03-05,,261,Employee 261,Admin,Musanze
+828,1150,Clothing,Jeans,1348.45,4,5393.8,,2023-10-03,Rwamagana,172,Employee 172,Admin,Musanze
+829,1030,Books,Magazine,1217.62,3,3652.8599999999997,Credit Card,2023-07-07,Musanze,898,Employee 898,Sales,Huye
+830,1043,Books,Comics,855.77,4,3423.08,Cash,2023-10-26,Gisenyi,13,Employee 13,Sales,
+831,1167,Clothing,Jeans,751.49,2,1502.98,Credit Card,2023-06-11,Gisenyi,1192,Employee 1192,Admin,
+832,1166,Clothing,Shoes,601.16,2,1202.32,,2023-08-18,Huye,321,Employee 321,,Musanze
+833,1039,Home & Kitchen,Chair,784.17,3,2352.5099999999998,Cash,2023-12-24,Rubavu,329,Employee 329,Inventory,
+834,1047,Home & Kitchen,Microwave,962.0,5,4810.0,Credit Card,2023-07-10,Musanze,785,Employee 785,Admin,Kigali
+835,1153,Sports,Tennis Racket,741.95,5,3709.75,Cash,2023-01-15,Kigali,777,Employee 777,Sales,
+836,1034,Home & Kitchen,Microwave,1540.07,4,6160.28,,2023-03-19,Gisenyi,911,Employee 911,Admin,Huye
+837,1051,Books,Comics,free,3,5972.91,,2023-04-03,Rubavu,1119,Employee 1119,,Musanze
+838,1156,Electronics,headphones,1496.14,4,5984.56,Cash,2023-11-13,Rubavu,318,Employee 318,Admin,
+839,1120,Electronics,Tablet,1330.57,1,1330.57,,2023-08-25,Rwamagana,236,Employee 236,Sales,Musanze
+840,1170,Clothing,Jeans,1442.81,4,5771.24,Mobile Money,2023-05-03,Gisenyi,334,Employee 334,Admin,Musanze
+841,1062,Books,Textbook,1209.11,5,6045.549999999999,Credit Card,2023-08-15,Kigali,376,Employee 376,,Kigali
+842,1159,Electronics,Tablet,1564.32,2,3128.64,Credit Card,2023-01-16,Gisenyi,1161,Employee 1161,Inventory,
+843,1185,Sports,Football,813.07,2,1626.14,Credit Card,2023-08-19,Rubavu,588,Employee 588,Admin,Kigali
+844,1084,Books,Comics,1215.47,1,1215.47,Cash,2023-05-17,Huye,513,Employee 513,Sales,Musanze
+845,1159,Books,Comics,1018.53,2,2037.06,Cash,2023-09-28,Rubavu,918,Employee 918,Admin,
+846,1070,Home & Kitchen,Mixer,548.72,4,2194.88,,2023-12-29,Musanze,873,Employee 873,,Musanze
+847,1089,Books,Comics,1731.01,1,1731.01,Cash,2023-05-18,Rubavu,270,Employee 270,Sales,
+848,1097,Books,Novel,632.42,5,3162.1,,2023-05-15,Rubavu,798,Employee 798,Admin,
+849,1016,Home & Kitchen,Mixer,1267.73,3,3803.19,Mobile Money,2023-10-28,Gisenyi,725,Employee 725,Sales,
+850,1060,Books,Textbook,704.21,1,704.21,Mobile Money,2023-06-15,Gisenyi,1189,Employee 1189,,Musanze
+851,1090,Electronics,Smartphone,1786.56,5,8932.8,Cash,2023-11-13,Huye,5,Employee 5,Admin,
+852,1133,Books,Comics,992.81,4,3971.24,,2023-07-22,Kigali,851,Employee 851,,Kigali
+853,1032,Home & Kitchen,Microwave,866.89,5,4334.45,Cash,2023-06-09,Gisenyi,78,Employee 78,Admin,
+854,1018,Home & Kitchen,Sofa,1980.54,5,,,2023-07-31,Musanze,574,Employee 574,Inventory,Kigali
+855,1195,Clothing,Shoes,1465.57,3,4396.71,Mobile Money,2023-06-01,Huye,132,Employee 132,,
+856,1096,Books,Textbook,909.84,3,2729.52,Cash,2023-10-29,Huye,601,Employee 601,Admin,Huye
+857,1088,Home & Kitchen,Chair,678.37,4,2713.48,Credit Card,2023-08-15,Huye,1066,Employee 1066,Admin,Kigali
+858,1036,Electronics,Headphones,913.24,4,3652.96,Mobile Money,2023-03-23,Musanze,89,Employee 89,,Kigali
+859,1031,Home & Kitchen,Mixer,1333.41,2,2666.82,Credit Card,2023-11-16,Huye,402,Employee 402,Inventory,Kigali
+860,1041,Electronics,Tablet,822.61,1,822.61,Credit Card,2023-03-21,Rwamagana,296,Employee 296,,Kigali
+861,1075,Sports,Tennis Racket,1869.35,4,7477.4,Credit Card,2023-12-28,,616,Employee 616,,Huye
+862,1000,Books,Textbook,1200.92,2,2401.84,Cash,2023-11-16,Rwamagana,800,Employee 800,Sales,Huye
+863,1056,Clothing,Jacket,559.77,1,559.77,Mobile Money,2023-06-28,Huye,422,Employee 422,Admin,Huye
+864,1149,Home & Kitchen,Microwave,1020.27,2,2040.54,,2023-11-02,Gisenyi,1047,Employee 1047,Sales,Kigali
+865,1001,Clothing,Shoes,761.94,2,1523.88,Cash,2023-07-25,Gisenyi,575,Employee 575,Inventory,Huye
+866,1180,Books,Comics,742.18,5,3710.8999999999996,Cash,2023-05-11,,143,Employee 143,,Kigali
+867,1174,Home & Kitchen,Sofa,1964.4,2,3928.8,,2023-08-01,,993,Employee 993,Sales,
+868,1170,Sports,Football,1583.92,4,6335.68,,2023-12-31,Musanze,665,Employee 665,,Musanze
+869,1065,Electronics,Laptop,756.65,1,756.65,,2023-07-11,Kigali,145,Employee 145,Sales,
+870,1122,Clothing,Shoes,831.13,1,831.13,Credit Card,2023-02-20,,1007,Employee 1007,Inventory,
+871,1025,Electronics,Tablet,1827.38,2,3654.76,Mobile Money,2023-12-11,Musanze,503,Employee 503,Sales,Kigali
+872,1129,Books,Novel,1367.62,2,2735.24,,2023-08-20,Rwamagana,821,Employee 821,Inventory,
+873,1118,Home & Kitchen,Mixer,589.16,5,2945.7999999999997,Mobile Money,2023-05-18,Rwamagana,104,Employee 104,,
+874,1090,Sports,Tennis Racket,883.6,1,883.6,Credit Card,2023-05-02,,1063,Employee 1063,,Musanze
+875,1020,Clothing,shoes,992.33,4,3969.32,Cash,2023-02-09,Huye,198,Employee 198,Inventory,Huye
+876,1089,Electronics,Laptop,1337.49,3,4012.4700000000003,Mobile Money,2023-10-03,Kigali,579,Employee 579,Admin,Musanze
+877,1037,Sports,Football,1129.65,3,3388.9500000000003,,2023-06-30,Kigali,391,Employee 391,Admin,Musanze
+878,1099,Electronics,Smartphone,1572.68,2,3145.36,Credit Card,2023-08-31,Kigali,554,employee 554,Inventory,Musanze
+879,1028,Sports,Basketball,1927.49,2,3854.98,Credit Card,2023-07-20,Rubavu,1039,Employee 1039,Admin,
+880,1176,Home & Kitchen,Chair,1753.19,1,1753.19,,2023-02-11,Rwamagana,478,Employee 478,Inventory,Huye
+881,1068,Books,Novel,628.42,2,1256.84,,2023-08-27,Musanze,923,Employee 923,Inventory,Kigali
+882,1121,Home & Kitchen,Mixer,1101.49,2,2202.98,Credit Card,2023-05-06,Huye,420,Employee 420,Inventory,Kigali
+883,1032,Clothing,Shoes,1618.58,4,6474.32,Credit Card,2023-09-09,Huye,157,Employee 157,Inventory,Kigali
+884,1190,Electronics,Smartphone,1949.39,2,,Credit Card,2023-03-29,Kigali,550,Employee 550,Sales,Musanze
+885,1152,Clothing,Jeans,731.09,1,731.09,Cash,2023-01-28,Huye,1121,Employee 1121,Sales,Musanze
+886,1088,Sports,Basketball,1057.38,2,2114.76,,2023-06-03,Kigali,1021,Employee 1021,Inventory,Huye
+887,1191,Books,Comics,619.79,1,619.79,Cash,2023-02-08,,997,Employee 997,Inventory,
+888,1149,Sports,Basketball,1402.56,5,7012.799999999999,,2023-04-01,Gisenyi,951,Employee 951,Admin,Musanze
+889,1005,Sports,Football,739.81,2,1479.62,,2023-07-07,Gisenyi,289,employee 289,Inventory,Kigali
+890,1200,Sports,basketball,1383.3,5,6916.5,Cash,2023-12-06,Gisenyi,196,Employee 196,,Kigali
+891,1088,Clothing,Jeans,1243.59,3,3730.7699999999995,,2023-05-29,Gisenyi,598,Employee 598,Sales,Musanze
+892,1179,Clothing,Shoes,1674.5,4,6698.0,Credit Card,2023-12-31,,517,Employee 517,Sales,Musanze
+893,1030,Sports,Basketball,1260.55,1,1260.55,Credit Card,2023-01-06,Huye,865,Employee 865,Admin,Musanze
+894,1104,Books,Novel,1193.31,3,3579.93,Cash,2023-02-20,Musanze,1142,Employee 1142,Inventory,Kigali
+895,1162,Books,comics,1966.01,3,5898.03,Credit Card,2023-12-12,Huye,806,Employee 806,Inventory,
+896,1142,Sports,football,1949.93,3,5849.79,Cash,2023-02-10,Musanze,1183,Employee 1183,Inventory,Musanze
+897,1136,Sports,Shoes,1382.0,5,6910.0,Credit Card,2023-04-26,Gisenyi,815,Employee 815,Sales,Huye
+898,1089,Home & Kitchen,Microwave,1635.38,5,8176.900000000001,Cash,2023-04-20,Kigali,228,Employee 228,Admin,
+899,1046,Home & Kitchen,Microwave,704.65,5,3523.25,,2023-09-13,Rubavu,216,Employee 216,Sales,Musanze
+900,1080,Books,Magazine,free,1,1434.01,Mobile Money,2023-05-08,,948,Employee 948,Inventory,Kigali
+901,1176,Books,Comics,1448.29,4,5793.16,,2023-08-06,Musanze,15,Employee 15,Admin,
+902,1120,Home & Kitchen,Mixer,785.99,5,3929.95,Credit Card,2023-05-09,Musanze,1181,Employee 1181,,Musanze
+903,1189,Books,Comics,1687.44,3,5062.32,Credit Card,2023-11-28,Kigali,1181,Employee 1181,,Musanze
+904,1037,Sports,Shoes,1938.55,5,9692.75,Cash,2023-01-10,Rubavu,47,Employee 47,Sales,
+905,1018,Home & Kitchen,Microwave,1507.43,3,4522.29,Mobile Money,2023-06-03,Musanze,324,Employee 324,Inventory,Huye
+906,1045,Home & Kitchen,Microwave,517.42,4,2069.68,Cash,2023-11-01,Rubavu,844,Employee 844,Admin,
+907,1100,Electronics,Tablet,1913.45,5,9567.25,Mobile Money,2023-09-09,Kigali,130,Employee 130,,
+908,1168,Home & Kitchen,Microwave,1881.11,4,7524.44,Cash,2023-02-07,,95,Employee 95,Admin,Kigali
+909,1046,Clothing,Shirt,1569.7,1,1569.7,Mobile Money,2023-05-20,Rubavu,627,Employee 627,Sales,
+910,1019,Home & Kitchen,Microwave,1712.31,2,3424.62,Cash,2023-09-15,Huye,755,Employee 755,Inventory,Huye
+911,1178,Electronics,Tablet,1823.7,4,7294.8,Credit Card,2023-02-25,Rubavu,794,Employee 794,,
+912,1075,Electronics,Tablet,1754.21,1,1754.21,Mobile Money,2023-11-22,Kigali,69,Employee 69,Sales,Huye
+913,1147,Electronics,Laptop,1308.12,2,2616.24,Credit Card,2023-03-18,Kigali,11,Employee 11,Inventory,Musanze
+914,1047,Books,Comics,897.06,1,897.06,,2023-11-22,Rwamagana,872,Employee 872,Admin,
+915,1019,Sports,Tennis Racket,685.39,3,2056.17,,2023-12-30,Rwamagana,550,Employee 550,Sales,Musanze
+916,1022,Electronics,Smartphone,1324.03,4,5296.12,Credit Card,2023-09-08,Musanze,1158,Employee 1158,Sales,
+917,1014,Books,Novel,1798.09,4,7192.36,Cash,2023-01-03,,712,Employee 712,Sales,Kigali
+918,1074,Clothing,Jeans,939.18,2,1878.36,Cash,2023-02-21,Huye,23,Employee 23,,Huye
+919,1168,Electronics,Laptop,553.79,3,1661.37,Mobile Money,2023-02-02,Rubavu,815,Employee 815,Sales,Huye
+920,1138,Books,Textbook,1563.46,1,1563.46,Mobile Money,2023-09-30,,346,Employee 346,Inventory,
+921,1016,Home & Kitchen,Mixer,1236.49,2,2472.98,Mobile Money,2023-08-15,Rwamagana,302,Employee 302,,Musanze
+922,1134,Electronics,Smartphone,1851.95,2,3703.9,,2023-05-18,Gisenyi,363,Employee 363,,Musanze
+923,1137,Home & Kitchen,Sofa,721.16,1,721.16,,2023-08-11,Rwamagana,396,Employee 396,,Kigali
+924,1194,Clothing,Jacket,1528.96,5,7644.8,Credit Card,2023-03-04,Huye,218,Employee 218,Admin,Huye
+925,1130,Clothing,Jacket,928.72,2,1857.44,Cash,2023-11-22,Gisenyi,141,Employee 141,Sales,Musanze
+926,1133,Books,Novel,1450.69,1,1450.69,Mobile Money,2023-12-05,,958,Employee 958,Sales,Kigali
+927,1073,Books,Textbook,898.78,1,898.78,Mobile Money,2023-10-29,,985,Employee 985,Sales,Musanze
+928,1075,Clothing,shoes,1402.91,3,4208.7300000000005,Mobile Money,2023-05-26,Rubavu,993,Employee 993,Sales,
+929,1064,Home & Kitchen,chair,1214.95,2,2429.9,,2023-07-05,Rubavu,828,Employee 828,Inventory,Kigali
+930,1022,Books,Novel,1009.0,5,5045.0,Cash,2023-10-02,,683,Employee 683,Admin,
+931,1121,Books,Comics,1498.18,4,5992.72,Mobile Money,2023-12-28,Kigali,1004,Employee 1004,Inventory,Kigali
+932,1137,Home & Kitchen,Sofa,1779.05,1,1779.05,,2023-08-28,Musanze,356,Employee 356,Sales,
+933,1101,Electronics,Laptop,1672.0,5,8360.0,Credit Card,2023-11-20,Huye,1008,Employee 1008,,
+934,1064,Books,Novel,free,5,8649.15,,2023-08-14,Gisenyi,1157,Employee 1157,Admin,Kigali
+935,1199,Home & Kitchen,Microwave,1242.88,1,1242.88,,2023-01-13,Musanze,888,Employee 888,,Kigali
+936,1187,Books,Novel,1139.75,4,4559.0,Cash,2023-04-12,Gisenyi,127,Employee 127,Sales,Kigali
+937,1093,Books,Novel,506.49,1,506.49,Mobile Money,2023-07-24,Musanze,1130,employee 1130,Admin,
+938,1161,Clothing,Shirt,1596.51,2,3193.02,Credit Card,2023-02-24,,1009,Employee 1009,Sales,Kigali
+939,1048,Home & Kitchen,Microwave,1688.14,5,8440.7,,2023-12-05,Huye,604,Employee 604,,Kigali
+940,1177,Home & Kitchen,Microwave,547.94,4,2191.76,Mobile Money,2023-02-20,,1014,Employee 1014,Admin,Kigali
+941,1135,Electronics,Laptop,1751.78,1,1751.78,Mobile Money,2023-12-16,Rwamagana,51,Employee 51,,
+942,1038,Clothing,Jeans,1269.11,3,3807.33,Mobile Money,2023-06-15,Gisenyi,1053,employee 1053,,Huye
+943,1133,Sports,Basketball,1228.57,3,3685.71,Cash,2023-09-28,,779,Employee 779,,
+944,1192,Home & Kitchen,Chair,1685.75,2,3371.5,Credit Card,2023-11-13,,814,Employee 814,,Huye
+945,1033,Books,Comics,1376.94,2,2753.88,Credit Card,2023-01-05,Musanze,420,Employee 420,Inventory,Kigali
+946,1151,Electronics,Tablet,1076.7,2,2153.4,Mobile Money,2023-09-14,Huye,983,Employee 983,Inventory,Huye
+947,1124,Home & Kitchen,Chair,1805.29,2,3610.58,Cash,2023-02-16,Rubavu,825,Employee 825,Admin,Kigali
+948,1186,Electronics,Tablet,1802.59,1,1802.59,Mobile Money,2023-10-30,Rwamagana,1025,Employee 1025,Sales,Kigali
+949,1140,Clothing,Jeans,1304.89,4,5219.56,Mobile Money,2023-08-28,,567,Employee 567,,Kigali
+950,1064,Clothing,Shoes,1742.55,2,3485.1,Mobile Money,2023-06-30,Kigali,371,Employee 371,,
+951,1122,Books,Textbook,1729.29,3,5187.87,,2023-10-25,,936,Employee 936,,
+952,1022,Clothing,Shoes,1880.74,5,9403.7,,2023-04-14,Kigali,661,Employee 661,Admin,Kigali
+953,1118,Clothing,Shoes,1060.17,5,5300.85,,2023-03-30,Gisenyi,969,Employee 969,Inventory,Kigali
+954,1089,Sports,Shoes,1566.4,1,1566.4,Mobile Money,2023-10-21,Rwamagana,1161,Employee 1161,Inventory,
+955,1193,Books,Comics,1325.12,3,3975.3599999999997,Credit Card,2023-06-19,Rubavu,202,Employee 202,,
+956,1178,Home & Kitchen,Sofa,1361.23,2,2722.46,Cash,2023-06-17,Musanze,313,Employee 313,Sales,Kigali
+957,1103,Sports,Tennis Racket,631.14,2,1262.28,Cash,2023-05-15,,117,Employee 117,Inventory,
+958,1016,Books,Magazine,1306.42,5,6532.1,Cash,2023-11-28,Huye,937,Employee 937,,Musanze
+959,1180,Books,Magazine,1136.74,3,3410.2200000000003,,2023-12-06,,575,Employee 575,Inventory,Huye
+960,1148,Electronics,Laptop,866.16,1,866.16,Cash,2023-06-13,,244,Employee 244,Inventory,Musanze
+961,1191,Clothing,Shoes,1163.62,5,5818.099999999999,Credit Card,2023-03-26,Huye,537,Employee 537,,Huye
+962,1105,Sports,football,1348.35,1,1348.35,,2023-03-05,Rwamagana,75,Employee 75,Sales,
+963,1173,Electronics,headphones,1024.26,3,3072.7799999999997,Mobile Money,2023-05-09,Rubavu,386,Employee 386,Sales,Kigali
+964,1109,Electronics,Headphones,1386.07,3,4158.21,,2023-07-18,Rwamagana,475,Employee 475,Admin,
+965,1020,Sports,Shoes,1475.27,3,4425.8099999999995,Mobile Money,2023-09-15,Gisenyi,418,Employee 418,Sales,Kigali
+966,1003,Books,Magazine,1100.76,3,3302.2799999999997,Mobile Money,2023-08-06,Kigali,347,Employee 347,,Kigali
+967,1068,Books,textbook,766.7,3,2300.1000000000004,Cash,2023-05-28,Huye,640,Employee 640,,
+968,1046,Home & Kitchen,Sofa,961.12,2,1922.24,Mobile Money,2023-11-14,Gisenyi,939,Employee 939,Admin,Musanze
+969,1197,Electronics,Smartphone,free,4,3426.16,Cash,2023-10-01,,955,employee 955,Inventory,Huye
+970,1082,Books,Comics,993.23,1,993.23,Mobile Money,2023-04-27,Gisenyi,876,Employee 876,,Musanze
+971,1008,Books,Comics,1366.2,4,5464.8,Credit Card,2023-08-04,Kigali,763,employee 763,Inventory,
+972,1072,Electronics,Smartphone,1516.56,1,1516.56,,2023-08-22,Kigali,664,Employee 664,Inventory,Huye
+973,1085,Clothing,Shoes,1553.65,1,1553.65,Credit Card,2023-05-09,Huye,25,Employee 25,,Kigali
+974,1191,Clothing,Shirt,607.74,1,607.74,Credit Card,2023-11-28,Huye,710,Employee 710,Inventory,Huye
+975,1034,Home & Kitchen,Chair,1197.45,2,2394.9,Cash,2023-03-29,Huye,1185,Employee 1185,Inventory,
+976,1133,Sports,Football,1040.33,2,2080.66,,2023-08-30,Gisenyi,177,Employee 177,Sales,Huye
+977,1019,Electronics,Smartphone,796.05,3,2388.1499999999996,Cash,2023-01-29,Huye,285,Employee 285,Sales,Kigali
+978,1100,Books,Novel,992.22,4,3968.88,,2023-04-20,Huye,63,Employee 63,Inventory,Kigali
+979,1045,Books,Comics,1999.97,2,3999.94,,2023-01-29,Kigali,1003,Employee 1003,Admin,Musanze
+980,1162,Electronics,Headphones,1730.34,1,1730.34,Mobile Money,2023-05-01,Gisenyi,662,Employee 662,Admin,Huye
+981,1140,Electronics,Headphones,1233.82,5,6169.099999999999,Mobile Money,2023-02-25,,666,Employee 666,Inventory,Huye
+982,1169,Home & Kitchen,Mixer,1822.2,5,9111.0,Mobile Money,2023-01-15,Musanze,156,Employee 156,Sales,
+983,1029,Home & Kitchen,Microwave,1064.75,3,3194.25,Cash,2023-03-24,Rwamagana,1073,Employee 1073,,
+984,1079,Electronics,Laptop,646.39,4,2585.56,Credit Card,2023-07-20,Gisenyi,967,Employee 967,,Huye
+985,1045,Electronics,Tablet,free,1,690.67,Cash,2023-01-14,Gisenyi,849,Employee 849,Admin,Kigali
+986,1051,Books,Comics,801.44,3,2404.32,,2023-10-22,Rubavu,1108,Employee 1108,Sales,Kigali
+987,1058,Clothing,Shirt,1067.29,5,5336.45,,2023-01-27,Huye,689,Employee 689,Admin,Musanze
+988,1057,Clothing,Shirt,512.81,5,2564.0499999999997,Mobile Money,2023-08-05,Musanze,148,Employee 148,Inventory,
+989,1177,Electronics,Smartphone,847.02,4,3388.08,Cash,2023-05-26,Huye,342,Employee 342,Inventory,
+990,1157,Clothing,Shoes,685.35,1,685.35,,2023-06-01,,476,employee 476,Sales,Huye
+991,1091,Clothing,Shirt,1059.24,1,1059.24,Cash,2023-05-02,Huye,1087,Employee 1087,Sales,Huye
+992,1154,Sports,Shoes,1029.6,4,4118.4,,2023-06-03,Huye,561,Employee 561,,Musanze
+993,1118,Books,Magazine,1475.12,3,4425.36,Cash,2023-10-17,Musanze,327,Employee 327,,Huye
+994,1118,Electronics,Smartphone,free,4,3512.72,,2023-05-10,Musanze,1165,Employee 1165,Inventory,Huye
+995,1035,Electronics,Smartphone,1060.91,5,5304.55,Mobile Money,2023-03-28,Rubavu,990,Employee 990,Sales,Kigali
+996,1117,Clothing,Jeans,1274.83,4,5099.32,Credit Card,2023-04-23,Gisenyi,215,Employee 215,Inventory,
+997,1008,Books,Magazine,1465.94,3,4397.82,Mobile Money,2023-10-25,Musanze,435,Employee 435,Sales,Kigali
+998,1059,Home & Kitchen,Microwave,565.88,2,1131.76,Credit Card,2023-03-18,Gisenyi,952,Employee 952,Sales,
+999,1046,Sports,Shoes,870.82,4,3483.28,Mobile Money,2023-05-07,,723,Employee 723,Admin,Huye
+1000,1138,Home & Kitchen,Microwave,1333.9,1,1333.9,,2023-01-14,Rwamagana,32,employee 32,Sales,
+1001,1194,Sports,Tennis Racket,1815.92,3,5447.76,,2023-03-29,Huye,670,Employee 670,Sales,Kigali
+1002,1135,Clothing,Jeans,1030.08,4,4120.32,Credit Card,2023-03-08,,285,Employee 285,Sales,Kigali
+1003,1160,Electronics,Tablet,507.0,5,2535.0,Cash,2023-06-06,Rubavu,429,Employee 429,Admin,
+1004,1080,Electronics,Headphones,844.33,2,1688.66,Cash,2023-06-13,,286,Employee 286,Sales,Huye
+1005,1132,Electronics,smartphone,1056.07,2,2112.14,Credit Card,2023-06-05,Kigali,1168,Employee 1168,Sales,Huye
+1006,1057,Sports,Football,1565.28,3,4695.84,,2023-12-17,Kigali,1043,Employee 1043,Admin,Huye
+1007,1008,Books,Novel,1641.02,5,8205.1,,2023-09-07,Kigali,18,Employee 18,Inventory,Huye
+1008,1043,Sports,Tennis Racket,1655.56,4,6622.24,,2023-01-08,Musanze,769,Employee 769,Sales,
+1009,1110,Home & Kitchen,Mixer,1782.76,4,7131.04,,2023-10-23,Musanze,590,Employee 590,Sales,Kigali
+1010,1091,Books,Comics,1787.78,2,3575.56,Cash,2023-05-10,,1199,Employee 1199,Sales,
+1011,1096,Sports,Football,947.8,3,2843.3999999999996,,2023-01-30,Musanze,1010,Employee 1010,Inventory,
+1012,1071,Clothing,Shirt,1843.41,2,3686.82,Mobile Money,2023-06-08,Musanze,194,Employee 194,Admin,Kigali
+1013,1052,Electronics,Laptop,1777.07,5,8885.35,Mobile Money,2023-03-10,Huye,502,Employee 502,Admin,Kigali
+1014,1014,Books,Magazine,936.9,2,1873.8,Mobile Money,2023-07-27,Gisenyi,988,Employee 988,Admin,Huye
+1015,1102,Sports,Basketball,996.58,3,2989.7400000000002,Mobile Money,2023-09-02,,1137,Employee 1137,Inventory,Huye
+1016,1054,Electronics,Laptop,1617.93,1,1617.93,Credit Card,2023-02-03,,114,Employee 114,Sales,Kigali
+1017,1085,Sports,Basketball,732.5,2,1465.0,Credit Card,2023-03-22,,947,Employee 947,Inventory,
+1018,1123,Electronics,Headphones,1939.7,5,9698.5,Cash,2023-03-13,Rwamagana,831,Employee 831,,Kigali
+1019,1120,Sports,Tennis Racket,787.17,4,3148.68,Credit Card,2023-01-15,Rwamagana,925,Employee 925,Admin,Kigali
+1020,1136,Clothing,Jeans,1422.09,4,5688.36,Cash,2023-04-19,Kigali,55,Employee 55,Admin,Kigali
+1021,1137,Books,Magazine,1895.14,2,3790.28,,2023-11-04,Gisenyi,800,Employee 800,Sales,Huye
+1022,1029,Books,Magazine,1805.62,2,3611.24,Mobile Money,2023-10-20,Huye,778,Employee 778,Sales,
+1023,1111,Home & Kitchen,Chair,1658.35,2,3316.7,Cash,2023-06-09,Rubavu,162,Employee 162,Inventory,Huye
+1024,1196,Books,Textbook,959.73,4,3838.92,Mobile Money,2023-04-18,Rubavu,87,employee 87,Admin,Huye
+1025,1057,Electronics,Smartphone,1005.09,2,2010.18,Cash,2023-12-09,,55,Employee 55,Admin,Kigali
+1026,1081,Sports,Shoes,1424.2,2,2848.4,Mobile Money,2023-01-09,Huye,1032,Employee 1032,,Huye
+1027,1128,Sports,Shoes,794.61,5,3973.05,,2023-09-10,Huye,833,Employee 833,,
+1028,1145,Books,Novel,1711.62,1,1711.62,Credit Card,2023-09-24,Rubavu,313,Employee 313,Sales,Kigali
+1029,1146,Clothing,Jeans,1410.7,1,1410.7,Credit Card,2023-10-24,Gisenyi,759,Employee 759,,Huye
+1030,1182,Books,Textbook,1936.9,5,9684.5,Credit Card,2023-09-10,Rwamagana,443,Employee 443,Admin,
+1031,1120,Electronics,Tablet,1830.88,2,3661.76,,2023-05-29,Gisenyi,328,Employee 328,Inventory,Kigali
+1032,1086,Home & Kitchen,Mixer,1415.56,3,4246.68,Cash,2023-03-03,Kigali,1078,employee 1078,Admin,Musanze
+1033,1185,Sports,Football,1134.46,3,3403.38,Mobile Money,2023-12-10,Huye,761,Employee 761,Sales,
+1034,1092,Clothing,Jeans,1427.47,4,5709.88,,2023-07-27,Kigali,579,Employee 579,Admin,Musanze
+1035,1186,Electronics,Headphones,660.25,3,1980.75,Credit Card,2023-03-28,Kigali,1075,Employee 1075,Sales,
+1036,1186,Home & Kitchen,Mixer,742.54,4,2970.16,Credit Card,2023-04-18,Huye,1007,Employee 1007,Inventory,
+1037,1040,Home & Kitchen,Chair,922.03,1,922.03,Mobile Money,2023-01-24,,96,Employee 96,,Musanze
+1038,1154,Books,Magazine,1943.08,2,3886.16,,2023-12-11,Rubavu,1112,Employee 1112,Admin,Huye
+1039,1173,Clothing,Shirt,951.25,1,951.25,Cash,2023-10-06,Kigali,1102,Employee 1102,Inventory,
+1040,1041,Home & Kitchen,Mixer,1218.38,2,2436.76,Mobile Money,2023-07-07,Kigali,1144,Employee 1144,Sales,Musanze
+1041,1098,Home & Kitchen,Sofa,1367.34,3,4102.0199999999995,Credit Card,2023-05-13,Kigali,814,Employee 814,,Huye
+1042,1060,Clothing,Shirt,626.02,4,2504.08,,2023-06-25,Musanze,491,Employee 491,Admin,Kigali
+1043,1184,Clothing,Jeans,1176.56,3,3529.68,Credit Card,2023-03-02,,452,Employee 452,,Huye
+1044,1074,Clothing,Jeans,906.75,2,,,2023-05-30,Rwamagana,165,Employee 165,Admin,Kigali
+1045,1008,Clothing,Shirt,629.83,1,629.83,Cash,2023-09-19,Gisenyi,182,Employee 182,Admin,Kigali
+1046,1124,Home & Kitchen,Mixer,1310.89,4,5243.56,Credit Card,2023-03-15,Rubavu,469,Employee 469,Sales,Kigali
+1047,1013,Sports,Shoes,free,4,2077.88,,2023-02-16,Huye,910,Employee 910,Admin,Kigali
+1048,1141,Clothing,Jacket,724.32,5,3621.6000000000004,Mobile Money,2023-12-23,Musanze,735,Employee 735,,Huye
+1049,1090,Home & Kitchen,Sofa,1716.16,1,1716.16,Mobile Money,2023-09-01,Huye,823,Employee 823,Inventory,Huye
+1050,1186,Books,comics,1303.16,3,3909.4800000000005,,2023-03-09,Rwamagana,944,Employee 944,Admin,Kigali
+1051,1074,Home & Kitchen,Mixer,1614.97,3,4844.91,Credit Card,2023-10-11,Gisenyi,7,Employee 7,Sales,Huye
+1052,1192,Books,Magazine,1220.52,3,3661.56,Cash,2023-11-03,Huye,330,Employee 330,,
+1053,1017,Clothing,Jacket,615.51,4,2462.04,,2023-07-28,Kigali,775,Employee 775,,Huye
+1054,1090,Home & Kitchen,Microwave,1936.78,3,5810.34,Mobile Money,2023-03-04,Rubavu,151,Employee 151,Admin,Kigali
+1055,1035,Clothing,Shoes,1868.46,1,1868.46,,2023-11-17,Rubavu,1109,Employee 1109,Inventory,Kigali
+1056,1138,Sports,Football,1395.44,3,4186.32,,2023-07-06,Rubavu,147,Employee 147,Admin,Musanze
+1057,1198,Sports,Tennis Racket,1043.21,2,2086.42,Cash,2023-02-15,,915,Employee 915,Inventory,Kigali
+1058,1063,Sports,shoes,1111.36,1,1111.36,Cash,2023-04-23,Rubavu,700,Employee 700,Sales,Musanze
+1059,1132,Sports,Football,818.05,5,4090.25,Cash,2023-11-20,Huye,82,Employee 82,Inventory,Kigali
+1060,1024,Electronics,Headphones,640.05,5,3200.25,Mobile Money,2023-12-01,Rubavu,514,Employee 514,Sales,Musanze
+1061,1160,Electronics,Headphones,841.27,3,2523.81,Cash,2023-05-29,,815,Employee 815,Sales,Huye
+1062,1063,Sports,Tennis Racket,1974.06,1,1974.06,Credit Card,2023-03-03,Huye,709,Employee 709,,Musanze
+1063,1024,Sports,Tennis Racket,1430.24,2,2860.48,Mobile Money,2023-11-10,Kigali,746,employee 746,Admin,Musanze
+1064,1085,Electronics,Laptop,1427.71,3,4283.13,Credit Card,2023-02-17,Gisenyi,1023,Employee 1023,Sales,Musanze
+1065,1135,Sports,Tennis Racket,1210.49,3,3631.4700000000003,Credit Card,2023-03-09,Gisenyi,707,Employee 707,Sales,Musanze
+1066,1182,Electronics,Laptop,1706.0,4,6824.0,,2023-09-07,Kigali,471,Employee 471,,Kigali
+1067,1128,Electronics,Headphones,1031.14,5,5155.700000000001,Mobile Money,2023-03-05,Huye,1143,Employee 1143,Sales,
+1068,1079,Home & Kitchen,Microwave,1816.1,1,1816.1,Mobile Money,2023-07-06,Musanze,396,Employee 396,,Kigali
+1069,1193,Clothing,Jacket,549.61,5,2748.05,Credit Card,2023-09-10,,261,Employee 261,Admin,Musanze
+1070,1146,Electronics,Laptop,free,3,2731.38,,2023-10-09,Musanze,805,Employee 805,Admin,Kigali
+1071,1127,Electronics,Headphones,994.39,4,3977.56,Cash,2023-04-24,Rubavu,934,Employee 934,Sales,Kigali
+1072,1021,Clothing,Jacket,1560.38,4,6241.52,Credit Card,2023-04-18,Kigali,905,Employee 905,Admin,Huye
+1073,1176,Books,comics,690.66,3,2071.98,Mobile Money,2023-03-19,Kigali,1077,Employee 1077,Inventory,Huye
+1074,1034,Sports,Shoes,980.97,3,2942.91,,2023-05-18,Huye,940,Employee 940,Admin,Musanze
+1075,1130,Books,Magazine,1368.05,3,4104.15,Mobile Money,2023-04-22,Rubavu,854,Employee 854,Inventory,Musanze
+1076,1069,Home & Kitchen,Chair,1503.55,4,6014.2,Mobile Money,2023-03-07,Kigali,593,Employee 593,,Musanze
+1077,1169,Books,Novel,1840.61,5,9203.05,Cash,2023-06-05,Kigali,714,Employee 714,,
+1078,1199,Home & Kitchen,Sofa,936.03,2,1872.06,Mobile Money,2023-12-01,Kigali,1182,Employee 1182,,Musanze
+1079,1018,Books,Textbook,free,3,2231.79,Credit Card,2023-06-08,Kigali,632,Employee 632,Admin,
+1080,1191,Clothing,Shirt,1688.45,3,5065.35,Mobile Money,2023-03-28,Kigali,59,Employee 59,Sales,Musanze
+1081,1148,Sports,Shoes,575.33,3,1725.9900000000002,Mobile Money,2023-03-27,Gisenyi,128,Employee 128,,Kigali
+1082,1054,Clothing,Jeans,1774.69,4,7098.76,,2023-12-15,Rwamagana,736,employee 736,Inventory,
+1083,1030,Sports,Shoes,1612.43,3,4837.29,Credit Card,2023-07-30,Huye,721,Employee 721,Admin,Kigali
+1084,1081,Sports,Shoes,1800.56,3,5401.68,Cash,2023-12-19,Huye,1139,Employee 1139,,Huye
+1085,1107,Books,Magazine,1852.03,2,3704.06,Cash,2023-03-08,Rwamagana,526,Employee 526,Inventory,Huye
+1086,1010,Home & Kitchen,Chair,1501.26,2,3002.52,,2023-05-23,Rwamagana,521,Employee 521,Sales,Kigali
+1087,1122,Books,novel,1679.43,2,3358.86,Mobile Money,2023-05-30,Huye,552,Employee 552,,Kigali
+1088,1040,Home & Kitchen,Chair,1122.99,4,4491.96,Cash,2023-07-11,Kigali,237,Employee 237,Sales,
+1089,1027,Clothing,Shirt,1093.75,2,2187.5,Mobile Money,2023-10-03,Rwamagana,494,Employee 494,Inventory,Huye
+1090,1135,Electronics,Laptop,1936.56,4,7746.24,,2023-05-21,Rwamagana,4,Employee 4,Admin,
+1091,1036,Books,Magazine,710.51,4,2842.04,Credit Card,2023-10-24,Musanze,666,Employee 666,Inventory,Huye
+1092,1019,Books,Textbook,999.36,5,4996.8,Credit Card,2023-09-15,Rubavu,442,Employee 442,Sales,
+1093,1089,Home & Kitchen,Chair,1075.53,1,1075.53,Credit Card,2023-08-11,,29,Employee 29,Admin,Huye
+1094,1089,Sports,Football,1614.19,2,3228.38,Cash,2023-04-11,Huye,1133,employee 1133,Sales,Kigali
+1095,1198,Home & Kitchen,Microwave,711.64,2,1423.28,Credit Card,2023-07-14,,610,Employee 610,Admin,Huye
+1096,1035,Sports,Football,1439.14,3,4317.42,Credit Card,2023-04-12,,805,Employee 805,Admin,Kigali
+1097,1189,Home & Kitchen,Sofa,1902.43,1,1902.43,Credit Card,2023-08-14,Kigali,75,Employee 75,Sales,
+1098,1075,Books,Magazine,897.48,3,2692.44,Cash,2023-11-01,,838,employee 838,Sales,Musanze
+1099,1089,Sports,Shoes,794.3,3,2382.8999999999996,Credit Card,2023-11-30,Kigali,1170,Employee 1170,Admin,Huye
+1100,1048,Books,Magazine,1837.89,2,3675.78,Mobile Money,2023-08-05,Kigali,128,Employee 128,,Kigali
+1101,1143,Electronics,Laptop,1629.48,3,4888.4400000000005,,2023-07-14,Musanze,42,Employee 42,Inventory,
+1102,1088,Clothing,Shirt,1611.19,1,1611.19,,2023-02-15,Huye,41,Employee 41,Inventory,
+1103,1145,Clothing,Shoes,692.61,3,2077.83,,2023-04-16,Kigali,934,Employee 934,Sales,Kigali
+1104,1186,Electronics,Smartphone,1942.98,3,5828.9400000000005,,2023-11-04,Kigali,34,Employee 34,Inventory,Kigali
+1105,1094,Sports,Basketball,1377.81,5,6889.049999999999,Credit Card,2023-10-13,Huye,1041,Employee 1041,Admin,
+1106,1050,Home & Kitchen,Chair,855.8,4,3423.2,,2023-08-11,Kigali,1177,Employee 1177,Sales,Kigali
+1107,1121,Electronics,Tablet,1093.71,1,1093.71,Cash,2023-12-26,Rubavu,998,Employee 998,,
+1108,1009,Books,Textbook,1320.56,1,1320.56,Credit Card,2023-09-15,Gisenyi,588,Employee 588,Admin,Kigali
+1109,1068,Electronics,Smartphone,897.53,1,897.53,Cash,2023-12-23,Rwamagana,342,Employee 342,Inventory,
+1110,1011,Electronics,Smartphone,1838.22,2,3676.44,Cash,2023-04-27,Gisenyi,27,Employee 27,Inventory,Musanze
+1111,1193,Sports,Football,1483.63,1,1483.63,Cash,2023-12-17,Musanze,646,Employee 646,,Kigali
+1112,1142,Sports,Shoes,1490.6,1,1490.6,Mobile Money,2023-08-29,Kigali,731,Employee 731,Sales,Kigali
+1113,1126,Clothing,Shirt,1460.01,3,4380.03,,2023-06-04,Kigali,168,Employee 168,Admin,Musanze
+1114,1185,Home & Kitchen,mixer,1564.14,5,7820.700000000001,Cash,2023-08-15,Musanze,610,Employee 610,Admin,Huye
+1115,1139,Books,Novel,742.68,3,2228.04,Credit Card,2023-07-09,Rwamagana,268,Employee 268,Inventory,Huye
+1116,1140,Electronics,Tablet,1296.62,2,2593.24,Cash,2023-01-15,Rwamagana,821,Employee 821,Inventory,
+1117,1114,Electronics,Smartphone,1630.86,5,8154.299999999999,,2023-09-15,Gisenyi,455,Employee 455,,Huye
+1118,1021,Clothing,Jeans,566.56,1,566.56,,2023-08-19,Gisenyi,906,Employee 906,Admin,Huye
+1119,1018,Books,Comics,1951.0,5,9755.0,Mobile Money,2023-07-01,Huye,922,Employee 922,,Musanze
+1120,1038,Books,Magazine,1057.48,4,4229.92,Mobile Money,2023-09-03,Rwamagana,981,Employee 981,,Musanze
+1121,1175,Sports,Shoes,771.5,3,2314.5,Mobile Money,2023-06-06,,702,Employee 702,Admin,Musanze
+1122,1125,Sports,Football,1701.58,1,1701.58,Cash,2023-08-27,Huye,634,Employee 634,Sales,
+1123,1042,Books,Comics,1538.77,2,3077.54,Mobile Money,2023-04-24,Kigali,130,Employee 130,,
+1124,1050,Home & Kitchen,Microwave,1324.45,5,6622.25,Mobile Money,2023-06-18,Rubavu,1020,Employee 1020,Inventory,
+1125,1200,Clothing,Shirt,1080.26,5,5401.3,Cash,2023-04-27,Musanze,819,Employee 819,Inventory,Kigali
+1126,1005,Sports,Basketball,1180.56,4,4722.24,Credit Card,2023-11-13,Huye,693,Employee 693,Sales,Huye
+1127,1186,Home & Kitchen,Chair,1992.96,2,3985.92,Credit Card,2023-03-24,,794,Employee 794,,
+1128,1087,Sports,Basketball,860.31,5,4301.549999999999,Credit Card,2023-06-25,Rubavu,29,Employee 29,Admin,Huye
+1129,1105,Sports,Tennis Racket,1605.91,5,8029.55,,2023-08-17,Rubavu,149,Employee 149,Sales,Kigali
+1130,1199,Electronics,Headphones,1092.43,3,3277.29,Credit Card,2023-12-13,Rubavu,11,Employee 11,Inventory,Musanze
+1131,1144,Home & Kitchen,Sofa,free,2,1064.1,,2023-09-18,Rubavu,676,Employee 676,,Musanze
+1132,1177,Sports,shoes,913.83,2,1827.66,Credit Card,2023-03-12,Huye,1137,Employee 1137,Inventory,Huye
+1133,1044,Home & Kitchen,Chair,1832.26,2,3664.52,Cash,2023-11-30,,187,Employee 187,,Huye
+1134,1096,Books,Novel,1861.96,2,3723.92,Mobile Money,2023-09-10,Huye,807,employee 807,,Huye
+1135,1004,Clothing,Jeans,1178.69,5,5893.450000000001,,2023-08-13,Musanze,744,Employee 744,Inventory,Kigali
+1136,1059,Books,Novel,1475.81,1,1475.81,Credit Card,2023-02-18,Rwamagana,98,Employee 98,Admin,Kigali
+1137,1154,Electronics,Laptop,1408.23,2,2816.46,Credit Card,2023-04-16,Rwamagana,55,Employee 55,Admin,Kigali
+1138,1005,Electronics,Tablet,980.77,2,1961.54,Cash,2023-05-14,Gisenyi,623,Employee 623,,
+1139,1080,Electronics,Tablet,1914.5,5,9572.5,,2023-06-18,Musanze,664,Employee 664,Inventory,Huye
+1140,1010,Sports,Shoes,587.36,2,1174.72,Mobile Money,2023-01-18,Rwamagana,758,Employee 758,Inventory,Musanze
+1141,1028,Home & Kitchen,Microwave,free,2,1314.5,Credit Card,2023-11-22,Rubavu,406,Employee 406,Inventory,Kigali
+1142,1073,Home & Kitchen,Microwave,free,3,5358.87,Credit Card,2023-06-17,Huye,69,Employee 69,Sales,Huye
+1143,1172,Clothing,Shoes,1575.51,3,4726.53,Credit Card,2023-08-23,Musanze,751,employee 751,Inventory,Kigali
+1144,1083,Books,Textbook,1692.4,1,1692.4,Cash,2023-04-05,Musanze,1172,Employee 1172,Inventory,
+1145,1172,Books,Novel,1400.56,2,2801.12,,2023-10-13,Huye,958,Employee 958,Sales,Kigali
+1146,1166,Sports,Football,free,2,1812.76,Mobile Money,2023-04-06,Huye,365,Employee 365,Admin,
+1147,1110,Books,Textbook,1475.03,2,2950.06,,2023-01-30,Huye,482,Employee 482,Sales,Huye
+1148,1143,Clothing,Jacket,1480.66,3,4441.9800000000005,Cash,2023-07-19,Gisenyi,201,Employee 201,Admin,Musanze
+1149,1059,Sports,Tennis Racket,1261.18,4,5044.72,,2023-09-11,Rubavu,154,Employee 154,,Huye
+1150,1038,Electronics,Smartphone,1461.24,2,2922.48,Mobile Money,2023-04-16,Kigali,73,Employee 73,Admin,Musanze
+1151,1181,Sports,Shoes,779.0,1,779.0,Cash,2023-12-31,Kigali,713,Employee 713,Inventory,Kigali
+1152,1009,Electronics,Headphones,1323.23,4,5292.92,Cash,2023-01-19,Rubavu,296,Employee 296,,Kigali
+1153,1170,Clothing,Jeans,1458.25,4,5833.0,Cash,2023-07-30,Kigali,1041,Employee 1041,Admin,
+1154,1097,Electronics,Headphones,1475.17,3,4425.51,Cash,2023-01-18,Rubavu,61,Employee 61,Inventory,Kigali
+1155,1087,Electronics,Tablet,607.42,2,1214.84,Cash,2023-12-27,Gisenyi,939,Employee 939,Admin,Musanze
+1156,1161,Home & Kitchen,Chair,1401.54,4,5606.16,,2023-07-23,Kigali,42,Employee 42,Inventory,
+1157,1128,Home & Kitchen,Chair,801.9,1,801.9,,2023-11-19,Rubavu,25,Employee 25,,Kigali
+1158,1104,Electronics,Tablet,free,3,4802.01,Credit Card,2023-11-28,,1063,Employee 1063,,Musanze
+1159,1165,Home & Kitchen,Chair,1267.53,5,6337.65,Credit Card,2023-05-19,Rubavu,131,Employee 131,Admin,Huye
+1160,1156,Sports,Tennis Racket,650.38,5,3251.9,Credit Card,2023-05-28,Rubavu,108,Employee 108,Inventory,
+1161,1053,Books,Comics,815.85,4,3263.4,Credit Card,2023-12-24,Gisenyi,172,Employee 172,Admin,Musanze
+1162,1015,Electronics,Laptop,1059.09,4,4236.36,,2023-02-09,Musanze,102,Employee 102,Inventory,Musanze
+1163,1008,Electronics,Smartphone,636.98,2,1273.96,Cash,2023-12-18,Musanze,866,Employee 866,,Huye
+1164,1103,Home & Kitchen,Mixer,1315.06,3,3945.18,Credit Card,2023-02-14,Rubavu,524,Employee 524,Inventory,
+1165,1051,Electronics,Laptop,855.93,1,855.93,,2023-11-02,Rubavu,275,Employee 275,Inventory,
+1166,1117,Clothing,Jeans,1675.31,4,6701.24,Cash,2023-10-16,Gisenyi,1068,Employee 1068,Inventory,Kigali
+1167,1060,Clothing,Shirt,1796.59,2,3593.18,Credit Card,2023-08-03,Musanze,817,Employee 817,Sales,Huye
+1168,1136,Clothing,Jeans,626.66,1,626.66,Mobile Money,2023-05-24,Musanze,957,Employee 957,Inventory,Huye
+1169,1033,Electronics,Headphones,1957.56,4,7830.24,Credit Card,2023-06-13,Kigali,1041,Employee 1041,Admin,
+1170,1198,Clothing,Jacket,1178.21,5,5891.05,Credit Card,2023-11-10,Rubavu,330,Employee 330,,
+1171,1047,Electronics,Tablet,958.3,5,4791.5,Mobile Money,2023-03-03,Rwamagana,12,Employee 12,Admin,Musanze
+1172,1049,Home & Kitchen,Mixer,1130.9,5,5654.5,,2023-06-28,Rwamagana,216,Employee 216,Sales,Musanze
+1173,1190,Home & Kitchen,Mixer,free,4,7852.92,,2023-03-31,Gisenyi,339,employee 339,,Kigali
+1174,1052,Books,Comics,1036.13,1,1036.13,Mobile Money,2023-08-12,Gisenyi,661,Employee 661,Admin,Kigali
+1175,1104,Books,Magazine,1553.63,3,4660.89,Cash,2023-12-07,Rwamagana,1105,Employee 1105,Admin,Kigali
+1176,1175,Electronics,Headphones,1257.3,3,3771.8999999999996,Mobile Money,2023-01-09,Gisenyi,374,Employee 374,,Huye
+1177,1113,Sports,Basketball,1847.87,3,5543.61,Credit Card,2023-07-09,Rubavu,976,Employee 976,Admin,Huye
+1178,1141,Sports,Shoes,522.65,4,2090.6,,2023-07-19,Rwamagana,710,Employee 710,Inventory,Huye
+1179,1191,Clothing,Jeans,634.76,2,1269.52,Cash,2023-05-16,Musanze,466,Employee 466,,Kigali
+1180,1133,Electronics,Laptop,1971.17,4,7884.68,Mobile Money,2023-08-26,Gisenyi,1113,Employee 1113,Sales,Huye
+1181,1105,Sports,Shoes,free,3,5041.26,Credit Card,2023-11-28,Rubavu,489,Employee 489,,Musanze
+1182,1144,Books,Novel,1734.55,3,5203.65,Credit Card,2023-12-14,Gisenyi,47,Employee 47,Sales,
+1183,1113,Home & Kitchen,Chair,845.05,1,845.05,Mobile Money,2023-09-09,Huye,778,Employee 778,Sales,
+1184,1115,Home & Kitchen,Mixer,1839.83,5,9199.15,,2023-09-20,Musanze,1040,Employee 1040,Sales,Huye
+1185,1101,Books,Comics,1951.31,3,5853.93,,2023-06-24,Gisenyi,711,Employee 711,Admin,
+1186,1156,Clothing,Shoes,1840.53,3,5521.59,Credit Card,2023-06-12,Huye,401,Employee 401,,Kigali
+1187,1010,Books,Comics,570.12,5,2850.6,Credit Card,2023-09-19,Musanze,981,Employee 981,,Musanze
+1188,1067,Books,Textbook,1541.42,4,6165.68,Credit Card,2023-08-07,,1110,Employee 1110,,
+1189,1199,Home & Kitchen,Sofa,990.02,1,990.02,Credit Card,2023-02-28,Gisenyi,250,Employee 250,Admin,Kigali
+1190,1097,Home & Kitchen,Sofa,929.99,2,1859.98,,2023-05-02,Musanze,391,Employee 391,Admin,Musanze
+1191,1079,Home & Kitchen,Chair,free,2,3983.1,Mobile Money,2023-02-22,Rwamagana,335,Employee 335,Admin,
+1192,1087,Books,Comics,1605.75,1,1605.75,Credit Card,2023-06-12,Musanze,629,Employee 629,,Kigali
+1193,1175,Electronics,Headphones,1665.94,4,6663.76,Credit Card,2023-10-08,Kigali,137,Employee 137,Inventory,Huye
+1194,1121,Books,Textbook,535.39,2,1070.78,,2023-12-26,Rwamagana,883,Employee 883,Admin,Musanze
+1195,1111,Sports,Tennis Racket,1525.13,1,1525.13,Credit Card,2023-04-13,Rubavu,688,Employee 688,,Musanze
+1196,1177,Electronics,Smartphone,884.96,5,4424.8,,2023-04-20,Musanze,827,Employee 827,Sales,Huye
+1197,1103,Clothing,shoes,1091.78,3,3275.34,,2023-04-04,Kigali,727,Employee 727,Inventory,Musanze
+1198,1097,Sports,Tennis Racket,1655.14,4,6620.56,Mobile Money,2023-09-28,Gisenyi,594,Employee 594,Inventory,Kigali
+1199,1064,Sports,Basketball,1347.73,5,6738.65,Mobile Money,2023-01-03,,990,Employee 990,Sales,Kigali
+1200,1104,Sports,Tennis Racket,1188.11,4,4752.44,Credit Card,2023-07-02,Rwamagana,372,Employee 372,Sales,Huye
+1201,1136,Sports,Football,1002.47,3,3007.41,Credit Card,2023-03-03,Musanze,935,Employee 935,Admin,Kigali
+1202,1194,Home & Kitchen,Mixer,1239.39,3,3718.17,Credit Card,2023-05-06,Gisenyi,995,Employee 995,Sales,Kigali
+1203,1033,Sports,Football,1490.83,4,5963.32,,2023-08-15,Kigali,402,Employee 402,Inventory,Kigali
+1204,1039,Electronics,Tablet,1088.24,3,3264.7200000000003,Cash,2023-05-16,Musanze,615,Employee 615,Inventory,Kigali
+1205,1097,Sports,Basketball,877.19,2,1754.38,Cash,2023-05-02,Kigali,1183,Employee 1183,Inventory,Musanze
+1206,1003,Books,Textbook,829.4,5,,,2023-06-15,,1176,Employee 1176,,Huye
+1207,1042,Clothing,Jacket,1840.16,3,5520.4800000000005,Credit Card,2023-12-07,,995,Employee 995,Sales,Kigali
+1208,1003,Books,Magazine,1197.87,4,4791.48,Credit Card,2023-12-13,Kigali,620,Employee 620,Inventory,Musanze
+1209,1065,Sports,Football,684.97,4,2739.88,Cash,2023-03-07,Gisenyi,188,Employee 188,Inventory,
+1210,1162,Home & Kitchen,Sofa,918.45,3,2755.3500000000004,Credit Card,2023-02-27,Kigali,1122,Employee 1122,Sales,Musanze
+1211,1079,Home & Kitchen,Microwave,1940.6,4,7762.4,Mobile Money,2023-10-08,Rwamagana,131,Employee 131,Admin,Huye
+1212,1015,Sports,tennis racket,1723.17,2,3446.34,Mobile Money,2023-03-05,Kigali,805,Employee 805,Admin,Kigali
+1213,1116,Sports,Shoes,1537.8,1,1537.8,Mobile Money,2023-05-16,Musanze,1195,Employee 1195,Inventory,
+1214,1119,Home & Kitchen,Microwave,1957.82,2,3915.64,Mobile Money,2023-05-29,,936,Employee 936,,
+1215,1128,Home & Kitchen,Sofa,556.86,3,1670.58,Cash,2023-07-19,Musanze,986,Employee 986,,Musanze
+1216,1033,Home & Kitchen,Mixer,1674.28,2,3348.56,,2023-08-17,Huye,183,Employee 183,Inventory,Huye
+1217,1083,Electronics,smartphone,1960.41,5,9802.050000000001,Cash,2023-05-18,Musanze,983,Employee 983,Inventory,Huye
+1218,1193,Books,Novel,737.75,1,737.75,Credit Card,2023-10-11,Gisenyi,364,Employee 364,,Huye
+1219,1008,Books,Textbook,758.63,1,758.63,Credit Card,2023-10-09,Musanze,39,Employee 39,Inventory,Musanze
+1220,1008,Electronics,Laptop,1837.16,5,9185.800000000001,Cash,2023-06-29,Huye,497,Employee 497,Admin,Kigali
+1221,1106,Electronics,Laptop,1697.19,1,1697.19,Mobile Money,2023-09-17,,982,Employee 982,Sales,Musanze
+1222,1048,Clothing,Jacket,1853.78,3,5561.34,Cash,2023-07-10,Gisenyi,921,Employee 921,Sales,
+1223,1131,Books,Magazine,1811.23,3,,Mobile Money,2023-09-06,Musanze,722,Employee 722,Admin,
+1224,1072,Sports,Shoes,1348.43,1,1348.43,Cash,2023-05-27,Kigali,1185,Employee 1185,Inventory,
+1225,1030,Home & Kitchen,Chair,530.64,3,1591.92,,2023-11-25,Musanze,16,Employee 16,,Kigali
+1226,1199,Electronics,Laptop,762.61,5,3813.05,Cash,2023-07-18,Rubavu,493,Employee 493,,Huye
+1227,1170,Home & Kitchen,Microwave,731.19,4,2924.76,Credit Card,2023-08-14,Musanze,1132,Employee 1132,Sales,Kigali
+1228,1155,Books,Comics,1695.23,1,1695.23,,2023-08-01,Musanze,894,Employee 894,Sales,
+1229,1068,Sports,Basketball,932.45,3,2797.3500000000004,Cash,2023-01-17,Rubavu,311,Employee 311,Inventory,Kigali
+1230,1068,Electronics,Tablet,774.0,1,774.0,,2023-09-22,Musanze,739,Employee 739,Inventory,Huye
+1231,1013,Electronics,Smartphone,1515.39,3,4546.17,Credit Card,2023-07-23,Gisenyi,1194,Employee 1194,,Huye
+1232,1044,Books,Magazine,612.61,1,612.61,Cash,2023-07-11,Huye,546,Employee 546,Sales,Huye
+1233,1029,Electronics,Tablet,630.98,2,1261.96,,2023-02-25,Musanze,414,Employee 414,Admin,
+1234,1188,Books,Comics,free,4,5477.76,Mobile Money,2023-07-02,Rubavu,251,Employee 251,,Kigali
+1235,1099,Sports,Tennis Racket,1739.7,3,5219.1,Mobile Money,2023-02-02,Huye,759,Employee 759,,Huye
+1236,1134,Clothing,Jeans,614.53,3,1843.59,,2023-03-16,,1165,Employee 1165,Inventory,Huye
+1237,1162,Electronics,Smartphone,947.26,4,3789.04,Credit Card,2023-05-08,Huye,1063,Employee 1063,,Musanze
+1238,1140,Electronics,Tablet,527.05,4,2108.2,Mobile Money,2023-10-10,Huye,814,Employee 814,,Huye
+1239,1036,Home & Kitchen,Chair,1690.56,2,3381.12,,2023-05-17,Rwamagana,29,Employee 29,Admin,Huye
+1240,1017,Home & Kitchen,Chair,1767.38,2,3534.76,,2023-05-13,Kigali,958,Employee 958,Sales,Kigali
+1241,1043,Home & Kitchen,Chair,772.45,2,1544.9,,2023-06-22,,477,Employee 477,Admin,
+1242,1061,Books,Magazine,933.66,3,2800.98,Mobile Money,2023-08-24,Kigali,318,Employee 318,Admin,
+1243,1084,Home & Kitchen,Chair,1978.72,2,3957.44,Cash,2023-04-04,Kigali,245,Employee 245,,
+1244,1067,Books,Textbook,1388.49,2,2776.98,Credit Card,2023-07-08,Rubavu,748,Employee 748,Admin,Kigali
+1245,1063,Clothing,Shirt,1801.4,2,3602.8,,2023-11-17,Kigali,697,Employee 697,Inventory,Kigali
+1246,1001,Electronics,Laptop,1532.27,5,7661.35,Credit Card,2023-09-24,,272,Employee 272,Sales,Musanze
+1247,1016,Clothing,Shirt,793.28,1,793.28,Mobile Money,2023-01-26,,377,Employee 377,,Kigali
+1248,1169,Home & Kitchen,Microwave,707.7,5,3538.5,Mobile Money,2023-12-15,,266,Employee 266,,
+1249,1074,Electronics,Headphones,794.24,3,2382.7200000000003,Credit Card,2023-11-11,Rwamagana,926,Employee 926,Inventory,Musanze
+1250,1112,Books,Magazine,1013.57,2,2027.14,Credit Card,2023-02-25,Rwamagana,921,Employee 921,Sales,
+1251,1159,Electronics,Headphones,695.0,2,1390.0,,2023-01-06,Rubavu,340,Employee 340,Inventory,Kigali
+1252,1015,Sports,Basketball,1584.63,1,1584.63,Mobile Money,2023-02-05,Rubavu,389,Employee 389,Admin,Huye
+1253,1199,Books,Comics,962.12,5,4810.6,Mobile Money,2023-07-20,Huye,577,Employee 577,Sales,Huye
+1254,1005,Sports,Tennis Racket,604.16,4,2416.64,,2023-02-09,Musanze,3,Employee 3,,Huye
+1255,1086,Electronics,Headphones,1211.11,1,1211.11,Credit Card,2023-07-14,Gisenyi,1166,Employee 1166,Sales,Kigali
+1256,1190,Electronics,Tablet,1898.27,3,5694.8099999999995,Credit Card,2023-01-24,Rwamagana,376,Employee 376,,Kigali
+1257,1064,Sports,Tennis Racket,1410.95,1,,Credit Card,2023-01-02,Rwamagana,324,Employee 324,Inventory,Huye
+1258,1198,Home & Kitchen,Microwave,1192.72,1,1192.72,Credit Card,2023-03-10,Gisenyi,146,Employee 146,Inventory,Musanze
+1259,1021,Home & Kitchen,Sofa,1833.83,4,7335.32,,2023-05-17,Gisenyi,293,Employee 293,Inventory,
+1260,1004,Electronics,tablet,1530.13,2,3060.26,,2023-03-06,Huye,432,Employee 432,,
+1261,1071,Electronics,Smartphone,1613.45,1,1613.45,Credit Card,2023-01-16,Musanze,705,Employee 705,Admin,Kigali
+1262,1006,Sports,Shoes,1380.63,5,6903.150000000001,Mobile Money,2023-07-29,Musanze,949,Employee 949,Admin,Musanze
+1263,1042,Clothing,Shoes,1955.6,3,5866.799999999999,Credit Card,2023-07-28,Huye,585,Employee 585,,Musanze
+1264,1079,Electronics,Tablet,1124.83,4,4499.32,,2023-11-26,Musanze,399,Employee 399,Admin,Huye
+1265,1175,Clothing,Jeans,1780.03,5,8900.15,Credit Card,2023-04-24,Kigali,817,Employee 817,Sales,Huye
+1266,1178,Electronics,Headphones,700.83,5,3504.15,Mobile Money,2023-04-24,Huye,964,Employee 964,Sales,Huye
+1267,1075,Books,Comics,1484.15,2,2968.3,,2023-08-23,Rwamagana,1164,Employee 1164,Sales,
+1268,1117,Sports,Football,954.86,1,954.86,,2023-01-25,Kigali,187,Employee 187,,Huye
+1269,1140,Books,Comics,826.37,1,826.37,Mobile Money,2023-08-12,Gisenyi,61,Employee 61,Inventory,Kigali
+1270,1166,Sports,Tennis Racket,1449.79,1,1449.79,Credit Card,2023-06-14,Huye,939,Employee 939,Admin,Musanze
+1271,1040,Home & Kitchen,Sofa,free,2,1922.48,Cash,2023-01-17,Kigali,710,Employee 710,Inventory,Huye
+1272,1178,Sports,Tennis Racket,994.14,5,4970.7,Credit Card,2023-07-03,Rubavu,807,employee 807,,Huye
+1273,1154,Clothing,Shirt,638.37,1,638.37,Credit Card,2023-11-14,Huye,11,Employee 11,Inventory,Musanze
+1274,1157,Sports,Basketball,1912.32,3,5736.96,,2023-12-20,Rubavu,1086,employee 1086,Inventory,Musanze
+1275,1018,Sports,Tennis Racket,1547.33,2,3094.66,Credit Card,2023-03-17,Rwamagana,226,Employee 226,Inventory,Musanze
+1276,1017,Electronics,Headphones,596.99,5,2984.95,Mobile Money,2023-12-08,Huye,1177,Employee 1177,Sales,Kigali
+1277,1132,Home & Kitchen,Chair,1753.02,5,8765.1,Credit Card,2023-03-23,Rwamagana,564,Employee 564,,Kigali
+1278,1154,Sports,Football,857.4,5,4287.0,Credit Card,2023-06-23,Huye,772,Employee 772,Inventory,
+1279,1150,Books,Comics,1733.73,5,8668.65,Mobile Money,2023-05-06,Musanze,885,Employee 885,,Kigali
+1280,1061,Sports,Tennis Racket,1890.04,2,3780.08,Cash,2023-09-26,Rubavu,1131,Employee 1131,Sales,Huye
+1281,1080,Sports,Basketball,1571.88,3,4715.64,Credit Card,2023-07-03,Rwamagana,226,Employee 226,Inventory,Musanze
+1282,1158,Home & Kitchen,Sofa,571.43,4,2285.72,Mobile Money,2023-08-02,Musanze,825,Employee 825,Admin,Kigali
+1283,1120,Home & Kitchen,Microwave,705.11,5,3525.55,Mobile Money,2023-07-18,Kigali,218,Employee 218,Admin,Huye
+1284,1016,Electronics,Tablet,1909.31,3,5727.93,,2023-10-30,Huye,937,Employee 937,,Musanze
+1285,1028,Sports,Tennis Racket,1857.87,1,1857.87,Credit Card,2023-09-03,Huye,753,Employee 753,,
+1286,1014,Books,Comics,815.69,2,1631.38,,2023-01-16,Rubavu,506,Employee 506,,Kigali
+1287,1119,Home & Kitchen,Sofa,1209.88,5,6049.400000000001,,2023-10-18,Rwamagana,259,Employee 259,,
+1288,1157,Books,Novel,1984.19,2,3968.38,Mobile Money,2023-09-19,Rwamagana,54,Employee 54,Inventory,
+1289,1055,Books,Comics,1131.55,2,2263.1,Mobile Money,2023-06-06,Rubavu,1071,Employee 1071,Inventory,Musanze
+1290,1175,Electronics,Laptop,1346.46,2,2692.92,Credit Card,2023-07-07,Rwamagana,727,Employee 727,Inventory,Musanze
+1291,1039,Books,Textbook,524.92,3,1574.7599999999998,,2023-07-10,Musanze,689,Employee 689,Admin,Musanze
+1292,1179,Clothing,Jeans,1010.64,2,2021.28,Credit Card,2023-05-31,Musanze,1123,employee 1123,Inventory,Kigali
+1293,1176,Home & Kitchen,Microwave,741.81,5,3709.0499999999997,Credit Card,2023-01-18,Kigali,1044,Employee 1044,Inventory,
+1294,1064,Electronics,Headphones,1537.51,3,4612.53,Cash,2023-04-05,Rubavu,419,employee 419,Inventory,Huye
+1295,1003,Books,Magazine,1748.34,4,6993.36,Mobile Money,2023-11-25,Huye,690,Employee 690,,Musanze
+1296,1026,Sports,Basketball,1519.34,2,3038.68,,2023-07-17,Musanze,850,Employee 850,Admin,
+1297,1121,Home & Kitchen,Microwave,564.54,5,2822.7,Credit Card,2023-08-31,Rwamagana,62,Employee 62,Admin,Musanze
+1298,1011,Clothing,Jeans,1065.21,2,2130.42,,2023-12-06,Rwamagana,1169,Employee 1169,Admin,Musanze
+1299,1180,Home & Kitchen,Sofa,1140.29,4,4561.16,Cash,2023-05-10,,216,Employee 216,Sales,Musanze
+1300,1165,Sports,Football,1315.3,3,3945.8999999999996,Cash,2023-02-11,Rwamagana,3,Employee 3,,Huye
+1301,1012,Sports,Football,897.5,3,2692.5,Mobile Money,2023-09-27,Huye,160,Employee 160,Inventory,Kigali
+1302,1009,Books,Novel,1059.14,4,4236.56,Credit Card,2023-03-03,Musanze,781,Employee 781,Sales,Huye
+1303,1021,Sports,Shoes,1376.5,4,5506.0,,2023-05-08,,1144,Employee 1144,Sales,Musanze
+1304,1159,Electronics,Tablet,898.53,5,4492.65,,2023-05-15,Rwamagana,893,Employee 893,Admin,Huye
+1305,1007,Clothing,Shoes,835.17,5,4175.849999999999,,2023-08-13,Kigali,1113,Employee 1113,Sales,Huye
+1306,1167,Clothing,Shoes,682.04,4,2728.16,Cash,2023-05-20,Rwamagana,329,Employee 329,Inventory,
+1307,1028,Clothing,Jacket,1446.26,4,5785.04,Mobile Money,2023-12-16,,580,Employee 580,Admin,Huye
+1308,1139,Clothing,Shirt,1174.05,4,4696.2,Credit Card,2023-03-10,Rubavu,952,Employee 952,Sales,
+1309,1178,Home & Kitchen,Microwave,1404.99,5,7024.95,Mobile Money,2023-09-25,Rwamagana,635,Employee 635,,
+1310,1033,Electronics,Smartphone,1017.07,5,5085.35,Mobile Money,2023-01-13,Kigali,988,Employee 988,Admin,Huye
+1311,1053,Home & Kitchen,Chair,701.63,4,2806.52,,2023-07-06,Gisenyi,921,Employee 921,Sales,
+1312,1163,Electronics,Smartphone,1113.64,1,1113.64,Mobile Money,2023-04-03,Kigali,738,Employee 738,,
+1313,1071,Sports,Shoes,644.59,2,1289.18,Credit Card,2023-02-10,,170,employee 170,,Kigali
+1314,1067,Sports,Basketball,1460.74,2,2921.48,Cash,2023-08-16,Huye,521,Employee 521,Sales,Kigali
+1315,1199,Books,Novel,1765.87,4,7063.48,Mobile Money,2023-02-06,Kigali,40,Employee 40,,Musanze
+1316,1056,Books,Novel,593.16,4,2372.64,Cash,2023-07-24,Huye,955,employee 955,Inventory,Huye
+1317,1120,Sports,Shoes,1331.58,2,2663.16,Credit Card,2023-01-10,Rwamagana,984,Employee 984,Admin,
+1318,1054,Sports,Tennis Racket,free,5,4865.1,Cash,2023-02-11,Huye,1148,Employee 1148,,
+1319,1006,Books,Magazine,1018.13,3,3054.39,,2023-08-10,Gisenyi,975,Employee 975,Sales,Musanze
+1320,1191,Clothing,Shoes,1667.24,3,5001.72,Credit Card,2023-09-14,Huye,38,Employee 38,Admin,Musanze
+1321,1191,Clothing,Jacket,800.14,3,2400.42,Cash,2023-05-30,Musanze,328,Employee 328,Inventory,Kigali
+1322,1184,Home & Kitchen,Sofa,579.58,3,1738.7400000000002,Cash,2023-03-08,Rubavu,1200,Employee 1200,,Huye
+1323,1159,Books,Novel,1520.57,5,7602.849999999999,,2023-05-10,,914,Employee 914,Admin,Musanze
+1324,1157,Electronics,laptop,1033.85,2,2067.7,Mobile Money,2023-11-17,Gisenyi,454,Employee 454,Inventory,Huye
+1325,1094,Electronics,Smartphone,779.9,1,779.9,,2023-06-08,,37,Employee 37,,Huye
+1326,1024,Electronics,Laptop,1594.07,4,6376.28,Cash,2023-05-02,Rubavu,973,Employee 973,,Kigali
+1327,1024,Clothing,Jeans,free,2,3328.12,Cash,2023-10-24,Gisenyi,796,Employee 796,Admin,Huye
+1328,1082,Books,Novel,764.37,5,3821.85,,2023-10-19,Kigali,973,Employee 973,,Kigali
+1329,1085,Clothing,Jeans,937.83,4,3751.32,Cash,2023-10-31,Musanze,593,Employee 593,,Musanze
+1330,1108,Home & Kitchen,mixer,1848.07,4,7392.28,Mobile Money,2023-10-19,Rubavu,1138,Employee 1138,Inventory,Kigali
+1331,1082,Books,Textbook,836.21,3,2508.63,Mobile Money,2023-10-21,,1064,Employee 1064,Admin,Musanze
+1332,1015,Clothing,Jacket,576.98,3,1730.94,,2023-04-28,Rubavu,224,Employee 224,Sales,Musanze
+1333,1063,Books,Textbook,1249.55,5,6247.75,Mobile Money,2023-03-28,Musanze,318,Employee 318,Admin,
+1334,1083,Clothing,shirt,free,2,2769.62,Credit Card,2023-02-09,Gisenyi,349,Employee 349,Inventory,Kigali
+1335,1108,Sports,Basketball,1337.19,2,2674.38,Credit Card,2023-11-02,Huye,115,Employee 115,Sales,
+1336,1063,Sports,Shoes,1099.58,4,4398.32,Mobile Money,2023-06-16,Rwamagana,698,Employee 698,,Kigali
+1337,1019,Home & Kitchen,Sofa,979.39,3,2938.17,Mobile Money,2023-11-11,Gisenyi,1064,Employee 1064,Admin,Musanze
+1338,1062,Clothing,Jacket,1497.6,3,4492.799999999999,,2023-03-22,Kigali,40,Employee 40,,Musanze
+1339,1139,Home & Kitchen,Microwave,1291.07,2,2582.14,Cash,2023-12-23,Huye,216,Employee 216,Sales,Musanze
+1340,1016,Sports,Football,1493.79,3,4481.37,Mobile Money,2023-01-31,Rubavu,1171,Employee 1171,Sales,Huye
+1341,1185,Clothing,Jeans,638.03,2,1276.06,Mobile Money,2023-09-08,Musanze,336,Employee 336,Inventory,Kigali
+1342,1181,Electronics,Laptop,1573.81,3,4721.43,,2023-05-17,,1192,Employee 1192,Admin,
+1343,1111,Sports,Football,1163.48,3,3490.44,Cash,2023-09-11,,92,Employee 92,Inventory,Huye
+1344,1118,Sports,Basketball,673.49,4,2693.96,,2023-03-02,Kigali,353,Employee 353,Inventory,Musanze
+1345,1111,Sports,Football,1511.3,1,1511.3,,2023-05-16,Musanze,571,Employee 571,Sales,Kigali
+1346,1187,Home & Kitchen,Chair,1202.53,3,3607.59,Mobile Money,2023-11-10,Gisenyi,816,Employee 816,,Musanze
+1347,1060,Electronics,Headphones,1015.47,2,2030.94,Cash,2023-09-07,Rwamagana,781,Employee 781,Sales,Huye
+1348,1017,Electronics,Headphones,1039.03,2,2078.06,Mobile Money,2023-05-06,,363,Employee 363,,Musanze
+1349,1051,Electronics,Headphones,1544.07,2,3088.14,,2023-05-07,,557,Employee 557,,Musanze
+1350,1034,Books,Novel,1628.73,2,3257.46,,2023-04-24,Huye,1194,Employee 1194,,Huye
+1351,1095,Home & Kitchen,Microwave,547.37,5,2736.85,Mobile Money,2023-02-03,Gisenyi,356,Employee 356,Sales,
+1352,1047,Electronics,Tablet,537.11,1,537.11,,2023-07-31,Kigali,191,Employee 191,Sales,
+1353,1127,Books,Textbook,928.43,5,4642.15,Cash,2023-09-14,,422,Employee 422,Admin,Huye
+1354,1192,Books,Comics,1695.4,3,5086.200000000001,,2023-07-02,,700,Employee 700,Sales,Musanze
+1355,1175,Electronics,Smartphone,971.27,2,1942.54,Mobile Money,2023-04-29,Kigali,7,Employee 7,Sales,Huye
+1356,1045,Books,Textbook,1447.65,1,1447.65,Cash,2023-11-12,,133,Employee 133,Sales,
+1357,1072,Books,Comics,free,4,3807.28,Mobile Money,2023-08-12,Musanze,557,Employee 557,,Musanze
+1358,1152,Electronics,Tablet,1877.01,2,3754.02,,2023-02-24,Kigali,826,Employee 826,Sales,Kigali
+1359,1058,Books,Comics,1210.1,4,4840.4,Credit Card,2023-05-05,,761,Employee 761,Sales,
+1360,1090,Electronics,Tablet,1274.47,3,3823.41,Cash,2023-08-16,,1055,Employee 1055,Inventory,Kigali
+1361,1014,Books,Textbook,563.74,1,563.74,,2023-08-22,Musanze,535,Employee 535,Admin,Huye
+1362,1012,Home & Kitchen,Microwave,1998.05,5,9990.25,,2023-01-31,Gisenyi,426,Employee 426,Inventory,Musanze
+1363,1197,Home & Kitchen,sofa,1434.05,3,4302.15,Credit Card,2023-12-07,Huye,672,Employee 672,Sales,Kigali
+1364,1083,Home & Kitchen,Chair,1804.66,1,1804.66,Credit Card,2023-01-18,,363,Employee 363,,Musanze
+1365,1106,Home & Kitchen,Sofa,1538.97,1,1538.97,,2023-10-10,,82,Employee 82,Inventory,Kigali
+1366,1188,Electronics,Laptop,580.26,2,1160.52,Credit Card,2023-02-17,Rwamagana,356,Employee 356,Sales,
+1367,1176,Home & Kitchen,Chair,1366.13,3,4098.39,Mobile Money,2023-10-03,Kigali,589,Employee 589,Inventory,
+1368,1111,Clothing,Shoes,610.0,3,1830.0,Cash,2023-04-09,Rwamagana,295,Employee 295,Inventory,Musanze
+1369,1096,Electronics,Laptop,783.62,3,2350.86,Mobile Money,2023-05-23,,1070,Employee 1070,Sales,Musanze
+1370,1154,Home & Kitchen,Chair,1481.85,2,2963.7,Cash,2023-06-03,Huye,1137,Employee 1137,Inventory,Huye
+1371,1054,Sports,shoes,1067.57,2,2135.14,Mobile Money,2023-08-21,Musanze,17,Employee 17,Inventory,Kigali
+1372,1046,Clothing,Jacket,608.05,3,1824.1499999999999,,2023-09-04,Kigali,360,Employee 360,Inventory,
+1373,1082,Home & Kitchen,Microwave,792.61,2,1585.22,,2023-07-23,Huye,866,Employee 866,,Huye
+1374,1131,Home & Kitchen,Microwave,1674.31,3,5022.93,Cash,2023-05-18,Gisenyi,700,Employee 700,Sales,Musanze
+1375,1107,Electronics,Tablet,1255.77,1,1255.77,Mobile Money,2023-11-10,Kigali,448,Employee 448,Sales,Kigali
+1376,1111,Clothing,Jeans,1180.1,5,5900.5,Mobile Money,2023-08-01,Kigali,856,Employee 856,Inventory,Kigali
+1377,1025,Home & Kitchen,Microwave,1061.35,1,1061.35,Mobile Money,2023-11-05,,365,Employee 365,Admin,
+1378,1177,Electronics,Tablet,745.58,5,3727.9,Credit Card,2023-08-20,,675,Employee 675,Inventory,
+1379,1089,Sports,Tennis Racket,1551.17,1,1551.17,Cash,2023-12-17,Rwamagana,1008,Employee 1008,,
+1380,1185,Electronics,Tablet,688.52,1,688.52,Credit Card,2023-02-23,,467,Employee 467,Sales,Kigali
+1381,1051,Books,Textbook,1124.11,2,2248.22,,2023-10-14,Gisenyi,414,Employee 414,Admin,
+1382,1190,Electronics,Tablet,1010.68,3,3032.04,Credit Card,2023-09-18,Kigali,586,Employee 586,Admin,
+1383,1164,Home & Kitchen,Chair,1073.06,4,4292.24,,2023-10-10,Musanze,994,Employee 994,Admin,
+1384,1103,Electronics,Tablet,760.92,4,3043.68,,2023-04-04,Huye,572,Employee 572,Sales,Kigali
+1385,1003,Sports,Shoes,1897.8,2,3795.6,Mobile Money,2023-02-24,Rubavu,335,Employee 335,Admin,
+1386,1053,Clothing,Shirt,free,5,2771.95,Mobile Money,2023-01-13,Rubavu,37,Employee 37,,Huye
+1387,1012,Electronics,Laptop,1334.66,3,4003.9800000000005,Mobile Money,2023-09-30,Gisenyi,989,Employee 989,Inventory,Kigali
+1388,1101,Electronics,Headphones,1703.1,3,5109.299999999999,Mobile Money,2023-07-02,Kigali,278,Employee 278,Admin,Huye
+1389,1168,Books,Textbook,1501.2,1,1501.2,Credit Card,2023-01-27,Kigali,916,Employee 916,,Musanze
+1390,1126,Clothing,Jeans,889.72,4,3558.88,,2023-05-12,Rwamagana,484,Employee 484,,Kigali
+1391,1092,Books,Textbook,1210.03,3,3630.09,,2023-06-19,Musanze,731,Employee 731,Sales,Kigali
+1392,1017,Sports,Football,909.59,3,2728.77,Mobile Money,2023-09-06,Gisenyi,192,Employee 192,Sales,Kigali
+1393,1083,Home & Kitchen,Sofa,1440.58,4,5762.32,,2023-02-24,Rubavu,1041,Employee 1041,Admin,
+1394,1185,Home & Kitchen,Mixer,942.55,2,1885.1,,2023-05-10,Huye,524,Employee 524,Inventory,
+1395,1022,Home & Kitchen,Mixer,546.24,3,1638.72,Mobile Money,2023-03-08,Kigali,918,Employee 918,Admin,
+1396,1119,Books,textbook,1202.49,2,2404.98,Cash,2023-11-22,Gisenyi,401,Employee 401,,Kigali
+1397,1000,Clothing,Jacket,free,3,4284.57,Credit Card,2023-10-27,,886,Employee 886,,
+1398,1155,Sports,Basketball,667.9,1,667.9,Credit Card,2023-06-24,Rwamagana,705,Employee 705,Admin,Kigali
+1399,1156,Electronics,Laptop,946.21,4,3784.84,Credit Card,2023-02-07,Kigali,22,Employee 22,,Huye
+1400,1009,Clothing,Shirt,1778.82,1,1778.82,,2023-06-05,Gisenyi,474,Employee 474,Admin,Musanze
+1401,1136,Books,Novel,1245.13,3,3735.3900000000003,Cash,2023-03-14,Gisenyi,1144,Employee 1144,Sales,Musanze
+1402,1061,Electronics,Smartphone,free,4,4228.68,Cash,2023-02-09,Rubavu,210,Employee 210,Inventory,
+1403,1148,Home & Kitchen,Chair,1006.11,4,4024.44,Mobile Money,2023-02-08,Huye,306,Employee 306,Sales,
+1404,1095,Sports,Shoes,1072.03,5,5360.15,Credit Card,2023-10-06,Musanze,704,Employee 704,Admin,Huye
+1405,1122,Electronics,Tablet,827.65,4,3310.6,Cash,2023-04-25,Rubavu,687,Employee 687,Admin,Huye
+1406,1054,Books,Textbook,1186.34,5,5931.7,Mobile Money,2023-02-10,,285,Employee 285,Sales,Kigali
+1407,1180,Books,Comics,1014.93,3,3044.79,Mobile Money,2023-09-01,Rubavu,716,Employee 716,Inventory,Huye
+1408,1084,Books,Textbook,1228.59,1,1228.59,Mobile Money,2023-08-19,Huye,763,employee 763,Inventory,
+1409,1173,Books,Comics,683.05,3,2049.1499999999996,Credit Card,2023-12-16,Rubavu,948,Employee 948,Inventory,Kigali
+1410,1034,Sports,Tennis Racket,796.84,2,1593.68,,2023-01-21,,381,Employee 381,Sales,Kigali
+1411,1142,Sports,Shoes,1458.17,2,2916.34,,2023-01-13,Gisenyi,460,Employee 460,Inventory,
+1412,1100,Books,Magazine,1514.26,5,7571.3,Credit Card,2023-03-26,Rwamagana,1031,Employee 1031,,Musanze
+1413,1098,Sports,Basketball,1625.04,3,4875.12,Cash,2023-01-04,Gisenyi,29,Employee 29,Admin,Huye
+1414,1191,Electronics,Laptop,1955.05,5,9775.25,,2023-03-23,Huye,907,Employee 907,Sales,
+1415,1021,Clothing,Shirt,1361.84,5,6809.2,Cash,2023-08-20,Gisenyi,1057,Employee 1057,Admin,Musanze
+1416,1009,Electronics,Laptop,1056.05,4,4224.2,Cash,2023-02-24,,879,Employee 879,,
+1417,1121,Books,Magazine,1717.51,1,1717.51,,2023-06-24,Musanze,79,employee 79,Sales,Musanze
+1418,1118,Books,Novel,1579.92,5,7899.6,,2023-08-02,Rubavu,947,Employee 947,Inventory,
+1419,1144,Home & Kitchen,Sofa,1731.48,2,3462.96,,2023-03-26,Musanze,459,Employee 459,Admin,Huye
+1420,1087,Sports,Tennis Racket,1928.26,4,7713.04,,2023-10-21,Rwamagana,570,Employee 570,Sales,Huye
+1421,1199,Sports,Football,806.43,4,3225.72,,2023-03-02,Huye,738,Employee 738,,
+1422,1055,Electronics,Headphones,1193.04,1,1193.04,Mobile Money,2023-01-26,Musanze,516,Employee 516,Sales,Musanze
+1423,1037,Electronics,Headphones,1986.96,4,7947.84,Cash,2023-04-10,,1123,employee 1123,Inventory,Kigali
+1424,1166,Clothing,Jeans,1215.71,1,1215.71,Credit Card,2023-04-19,Rwamagana,397,Employee 397,,Kigali
+1425,1068,Clothing,Shirt,1112.12,2,2224.24,Cash,2023-02-22,Rubavu,39,Employee 39,Inventory,Musanze
+1426,1114,Clothing,Shoes,1835.92,3,5507.76,,2023-01-08,Gisenyi,887,Employee 887,Inventory,Kigali
+1427,1026,Electronics,Smartphone,1577.03,3,4731.09,Mobile Money,2023-12-16,Huye,797,Employee 797,Sales,Huye
+1428,1158,Clothing,Shoes,1549.18,2,3098.36,Credit Card,2023-10-16,Rubavu,157,Employee 157,Inventory,Kigali
+1429,1158,Home & Kitchen,Mixer,938.97,3,2816.91,Credit Card,2023-12-02,Rubavu,1099,Employee 1099,Sales,
+1430,1184,Electronics,Tablet,567.15,3,1701.4499999999998,,2023-01-11,Rubavu,884,Employee 884,,Huye
+1431,1101,Electronics,Smartphone,841.07,3,2523.21,Credit Card,2023-02-07,,1154,Employee 1154,Inventory,
+1432,1032,Sports,Basketball,1118.95,1,1118.95,Cash,2023-01-22,Rwamagana,974,Employee 974,Inventory,Kigali
+1433,1083,Clothing,Shoes,1838.75,3,5516.25,,2023-10-06,Gisenyi,1108,Employee 1108,Sales,Kigali
+1434,1069,Books,Textbook,1299.51,4,5198.04,Cash,2023-05-10,Rwamagana,1046,Employee 1046,Admin,Musanze
+1435,1055,Home & Kitchen,Mixer,1706.28,1,1706.28,,2023-12-19,Musanze,849,Employee 849,Admin,Kigali
+1436,1166,Clothing,Shoes,1343.11,5,6715.549999999999,Cash,2023-09-17,Huye,748,Employee 748,Admin,Kigali
+1437,1081,Home & Kitchen,Microwave,907.18,3,2721.54,Mobile Money,2023-02-16,Huye,989,Employee 989,Inventory,Kigali
+1438,1113,Sports,Basketball,1868.23,2,3736.46,Credit Card,2023-02-24,Musanze,21,Employee 21,Admin,Kigali
+1439,1091,Home & Kitchen,Sofa,1733.78,3,5201.34,Credit Card,2023-04-22,,303,Employee 303,Inventory,
+1440,1141,Clothing,Jeans,1807.52,2,3615.04,Mobile Money,2023-08-03,Musanze,869,Employee 869,,Huye
+1441,1163,Clothing,Jeans,1387.98,4,5551.92,Credit Card,2023-05-09,Musanze,84,Employee 84,Admin,Kigali
+1442,1026,Electronics,Smartphone,930.02,3,2790.06,Cash,2023-09-29,,570,Employee 570,Sales,Huye
+1443,1156,Electronics,Headphones,1809.19,2,3618.38,Credit Card,2023-09-01,Rubavu,934,Employee 934,Sales,Kigali
+1444,1023,Home & Kitchen,Sofa,881.08,2,1762.16,Cash,2023-09-15,Huye,1186,Employee 1186,Admin,Musanze
+1445,1084,Books,Magazine,1818.5,3,5455.5,,2023-07-29,Rubavu,1187,Employee 1187,Admin,
+1446,1050,Books,Textbook,1990.17,1,1990.17,Cash,2023-09-26,Gisenyi,1009,Employee 1009,Sales,Kigali
+1447,1003,Electronics,Tablet,687.66,4,2750.64,Mobile Money,2023-03-21,Gisenyi,793,Employee 793,Inventory,Kigali
+1448,1080,Sports,Football,1916.23,2,3832.46,,2023-12-01,Rubavu,792,Employee 792,Sales,
+1449,1052,Home & Kitchen,Mixer,872.32,2,1744.64,Cash,2023-04-22,Kigali,492,employee 492,,Kigali
+1450,1143,Clothing,Shirt,1482.87,5,7414.349999999999,,2023-03-26,Rubavu,208,employee 208,Inventory,Musanze
+1451,1109,Sports,Shoes,861.65,3,,Cash,2023-01-20,Rwamagana,1084,employee 1084,Inventory,Musanze
+1452,1125,Electronics,Tablet,1022.08,4,4088.32,Credit Card,2023-09-16,Gisenyi,430,Employee 430,Inventory,Huye
+1453,1146,Books,Novel,1678.58,1,1678.58,Credit Card,2023-01-31,Musanze,985,Employee 985,Sales,Musanze
+1454,1032,Books,Textbook,965.49,3,2896.4700000000003,Credit Card,2023-06-16,Musanze,520,Employee 520,Admin,Huye
+1455,1129,Books,Textbook,1747.07,3,5241.21,Mobile Money,2023-08-10,Musanze,591,Employee 591,Inventory,Musanze
+1456,1008,Home & Kitchen,Sofa,1338.74,2,2677.48,Cash,2023-03-26,Kigali,1051,Employee 1051,Inventory,Huye
+1457,1147,Electronics,Headphones,1158.81,5,5794.049999999999,,2023-10-28,Musanze,199,Employee 199,Sales,Kigali
+1458,1184,Electronics,Laptop,1520.96,3,4562.88,Cash,2023-10-26,Gisenyi,387,Employee 387,,Kigali
+1459,1163,Clothing,Jacket,1540.32,4,6161.28,Mobile Money,2023-03-29,Huye,349,Employee 349,Inventory,Kigali
+1460,1125,Clothing,Shoes,530.83,1,530.83,Credit Card,2023-03-16,Gisenyi,960,employee 960,,Kigali
+1461,1181,Sports,Football,1721.72,3,5165.16,,2023-10-31,,693,Employee 693,Sales,Huye
+1462,1063,Books,Comics,1765.21,2,3530.42,Credit Card,2023-03-16,,378,Employee 378,Sales,Huye
+1463,1187,Sports,Basketball,1333.64,5,6668.200000000001,Credit Card,2023-12-07,Rwamagana,899,Employee 899,Sales,Musanze
+1464,1012,Home & Kitchen,Microwave,793.59,5,3967.9500000000003,,2023-08-30,,916,Employee 916,,Musanze
+1465,1117,Home & Kitchen,Microwave,1649.39,3,4948.17,Credit Card,2023-07-22,Rubavu,527,Employee 527,Sales,Huye
+1466,1160,Electronics,Headphones,1324.51,4,5298.04,Cash,2023-11-03,Gisenyi,1177,Employee 1177,Sales,Kigali
+1467,1026,Books,Magazine,576.89,4,2307.56,,2023-01-11,Huye,734,Employee 734,Inventory,
+1468,1051,Electronics,Smartphone,1748.6,1,1748.6,,2023-09-22,Huye,206,Employee 206,,Huye
+1469,1051,Sports,Basketball,1347.88,1,1347.88,Cash,2023-01-18,Huye,455,Employee 455,,Huye
+1470,1125,Clothing,Jeans,1584.54,2,3169.08,Mobile Money,2023-11-22,Gisenyi,521,Employee 521,Sales,Kigali
+1471,1175,Home & Kitchen,Microwave,949.3,3,2847.8999999999996,,2023-01-09,Huye,1017,Employee 1017,Admin,
+1472,1108,Books,Textbook,1310.17,4,5240.68,Cash,2023-10-27,,956,Employee 956,,Musanze
+1473,1129,Sports,Shoes,1329.16,3,3987.4800000000005,Mobile Money,2023-02-28,Rubavu,726,Employee 726,,Musanze
+1474,1067,Sports,Football,1365.59,4,5462.36,Credit Card,2023-04-29,Huye,1014,Employee 1014,Admin,Kigali
+1475,1115,Clothing,Shirt,1949.55,3,5848.65,Cash,2023-09-20,,501,Employee 501,Inventory,Huye
+1476,1054,Clothing,Shirt,1377.29,3,4131.87,Credit Card,2023-03-02,Kigali,117,Employee 117,Inventory,
+1477,1041,Clothing,Jeans,552.43,4,2209.72,Credit Card,2023-07-07,Kigali,386,Employee 386,Sales,Kigali
+1478,1079,Home & Kitchen,Microwave,1957.77,1,1957.77,Cash,2023-03-01,Gisenyi,584,Employee 584,,
+1479,1106,Clothing,Shoes,889.78,1,889.78,,2023-01-14,Musanze,395,Employee 395,,Huye
+1480,1004,Home & Kitchen,Chair,534.4,5,2672.0,Credit Card,2023-04-27,,1088,Employee 1088,Admin,
+1481,1072,Clothing,Jacket,1527.81,5,7639.049999999999,Mobile Money,2023-10-10,,721,Employee 721,Admin,Kigali
+1482,1177,Electronics,Laptop,968.97,1,968.97,Credit Card,2023-07-18,Rubavu,72,Employee 72,,Kigali
+1483,1097,Books,Textbook,1762.58,3,5287.74,Credit Card,2023-07-02,Gisenyi,274,Employee 274,,Huye
+1484,1020,Electronics,Smartphone,910.98,5,4554.9,Credit Card,2023-12-04,Rubavu,338,Employee 338,Admin,Huye
+1485,1191,Clothing,Shirt,727.01,5,3635.05,Mobile Money,2023-07-29,Rubavu,607,Employee 607,Inventory,
+1486,1170,Books,Textbook,1630.7,2,3261.4,,2023-06-01,,166,Employee 166,,Huye
+1487,1111,Books,Magazine,1198.59,5,5992.95,Credit Card,2023-01-21,Rubavu,11,Employee 11,Inventory,Musanze
+1488,1083,Home & Kitchen,Sofa,1946.89,4,7787.56,,2023-04-11,Rubavu,729,Employee 729,Admin,Kigali
+1489,1071,Sports,Football,1833.41,3,5500.2300000000005,Mobile Money,2023-12-22,Musanze,801,Employee 801,,
+1490,1195,Clothing,Shirt,1515.28,3,4545.84,Mobile Money,2023-06-27,Musanze,102,Employee 102,Inventory,Musanze
+1491,1181,Home & Kitchen,Microwave,1022.68,5,5113.4,Credit Card,2023-05-04,Musanze,779,Employee 779,,
+1492,1165,Books,Novel,1179.66,2,2359.32,,2023-06-26,Rubavu,214,Employee 214,Inventory,Kigali
+1493,1198,Clothing,Shirt,546.88,3,1640.6399999999999,Cash,2023-01-12,,1112,Employee 1112,Admin,Huye
+1494,1186,Sports,Tennis Racket,883.83,1,883.83,,2023-01-31,Musanze,401,Employee 401,,Kigali
+1495,1179,Clothing,Shirt,1654.22,4,6616.88,,2023-11-15,Kigali,588,Employee 588,Admin,Kigali
+1496,1197,Books,Magazine,590.51,4,2362.04,Credit Card,2023-03-20,Rwamagana,889,Employee 889,Admin,
+1497,1035,Sports,Basketball,1027.69,2,2055.38,Cash,2023-06-23,Gisenyi,1070,Employee 1070,Sales,Musanze
+1498,1104,Clothing,Shirt,1533.99,5,7669.95,Credit Card,2023-07-30,Gisenyi,592,Employee 592,Admin,Kigali
+1499,1101,Clothing,Jacket,1469.84,1,1469.84,,2023-04-12,Rubavu,1110,Employee 1110,,
+1500,1163,Sports,Football,1723.01,5,8615.05,Credit Card,2023-06-07,Huye,92,Employee 92,Inventory,Huye

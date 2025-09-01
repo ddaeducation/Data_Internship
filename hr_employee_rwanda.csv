@@ -1,0 +1,1201 @@
+EmployeeID,FullName,Gender,DateOfBirth,Position,Department,DateOfJoining,SalaryRWF,AttendanceDays,City,Email
+1,Patrick Nkurunziza,Male,2017-02-20,Cashier,,2018-08-23,299647.89,20.0,,patrick.nkurunziza1@company.com
+2,Jeanne Rukundo,Female,2023-04-25,Cashier,Inventory,2022-12-03,571403.24,18.0,Kigali,jeanne.rukundo2@company.com
+3,Theoneste Niyonsenga,,2023-01-15,Security,Sales,2018-08-05,469494.94,25.0,,theoneste.niyonsenga3@company.com
+4,Patrick Mukamana,Male,2016-09-08,Manager,Inventory,2020-09-05,96927.87,15.0,Huye,patrick.mukamana4@company.com
+5,Samuel Mukamana,Male,2004-03-30,Manager,Admin,2021-03-05,971084.53,22.0,Musanze,samuel.mukamana5@company.com
+6,Samuel Ndayisaba,Male,1997-10-18,Sales,Admin,2018-11-28,377139.76,31.0,,samuel.ndayisaba6@company.com
+7,alex rukundo,,2004-03-18,Stock Clerk,Inventory,2020-06-02,457619.7,22.0,Kigali,alex.rukundo7@company.com
+8,Claire Nkurunziza,Female,2001-03-14,Stock Clerk,,2019-10-18,785551.9,24.0,,claire.nkurunziza8@company.com
+9,Claude Nkurunziza,Male,2019-06-27,Sales,Inventory,2021-12-04,698000.55,27.0,Huye,claude.nkurunziza9@company.com
+10,Claude Hakizimana,Male,1994-05-29,Sales,Sales,2018-05-20,1145983.03,23.0,Huye,claude.hakizimana10@company.com
+11,Daniel Mukamana,Male,1998-12-16,Security,Inventory,2018-10-31,,19.0,Huye,daniel.mukamana11@company.com
+12,Aline Mukamana,Female,2003-08-11,Manager,Inventory,2022-02-24,461630.11,27.0,Musanze,aline.mukamana12@company.com
+13,Jean Hakizimana,Male,2001-11-14,Stock Clerk,Admin,2018-09-05,895971.67,16.0,Musanze,jean.hakizimana13@company.com
+14,Fabrice Ndayisaba,Male,2018-01-30,Stock Clerk,Inventory,2022-07-26,396017.09,23.0,Kigali,fabrice.ndayisaba14@company.com
+15,Eric Nkurunziza,Male,2002-02-18,Stock Clerk,Admin,2019-10-30,886792.43,24.0,Musanze,eric.nkurunziza15@company.com
+16,Marie Hakizimana,,2016-09-11,Cashier,Inventory,2023-06-29,1131345.64,21.0,Kigali,marie.hakizimana16@company.com
+17,Claire Mukamana,Female,2009-02-04,Manager,,2022-05-08,1179811.66,19.0,Huye,claire.mukamana17@company.com
+18,Fabrice Hakizimana,Male,2001-04-02,Security,Admin,2023-01-07,101599.42,15.0,Huye,fabrice.hakizimana18company.com
+19,Theoneste Hakizimana,Male,1992-02-07,Stock Clerk,Inventory,2021-05-31,53450.79,28.0,Musanze,theoneste.hakizimana19@company.com
+20,Emmanuel Hakizimana,,1993-11-25,Security,Admin,2020-03-19,1036185.9,22.0,Kigali,emmanuel.hakizimana20@company.com
+21,Josiane Niyonsenga,Female,2009-05-01,Cashier,,2022-09-23,551902.81,27.0,Huye,josiane.niyonsenga21@company.com
+22,samuel bizimana,Male,2023-09-15,Cashier,,2018-09-08,1144996.87,25.0,,samuel.bizimana22@company.com
+23,Josiane Rukundo,Female,1999-12-31,Cashier,Admin,2019-12-23,128522.59,24.0,Huye,josiane.rukundo23@company.com
+24,Emmanuel Nsengiyumva,,2004-09-02,Security,,2023-08-10,573734.66,15.0,Kigali,emmanuel.nsengiyumva24@company.com
+25,Sandrine Nsengiyumva,Female,2022-05-06,CASHIER,,2023-08-24,1089426.28,,,sandrine.nsengiyumva25@company.com
+26,Alice Uwimana,,1996-09-29,Stock Clerk,Sales,2022-08-23,31368.28,19.0,Huye,alice.uwimana26@company.com
+27,Emmanuel Uwayezu,,2003-11-07,SECURITY,Admin,2019-01-28,647813.63,22.0,,emmanuel.uwayezu27@company.com
+28,Patrick Nsengiyumva,,2003-09-05,Cashier,Admin,2021-01-23,1194806.08,28.0,Kigali,patrick.nsengiyumva28@company.com
+29,Claude Rukundo,,2000-03-09,Cashier,Inventory,2023-08-27,193819.41,27.0,Kigali,claude.rukundo29@company.com
+30,Patrick Uwayezu,,1998-11-21,Sales,Admin,2021-10-14,496184.71,23.0,,patrick.uwayezu30@company.com
+31,Alex Nkurunziza,Male,2007-12-24,Security,,2020-11-25,811138.99,30.0,Huye,alex.nkurunziza31@company.com
+32,Claude Nsengiyumva,Male,2010-08-03,Sales,,2021-10-17,335171.07,28.0,,claude.nsengiyumva32@company.com
+33,Marie Nkurunziza,,2011-01-17,Stock Clerk,Sales,2022-11-18,774621.85,31.0,Huye,marie.nkurunziza33@company.com
+34,Jean Ndayisaba,Male,1995-05-12,Cashier,,2022-11-22,1034467.86,30.0,Musanze,jean.ndayisaba34@company.com
+35,Daniel Uwimana,Male,2016-02-09,Stock Clerk,Inventory,2019-04-06,616879.19,,Kigali,daniel.uwimana35@company.com
+36,Claude Rukundo,Male,2002-12-22,Security,Inventory,2020-06-19,494242.91,26.0,Musanze,claude.rukundo36@company.com
+37,Claire Mukamana,Female,2007-12-18,Stock Clerk,Sales,2019-11-23,894153.52,21.0,Huye,claire.mukamana37@company.com
+38,Alice Nsengiyumva,Female,2021-12-14,Stock Clerk,,2018-08-14,272301.27,29.0,,alice.nsengiyumva38@company.com
+39,Emmanuel Nsengiyumva,,2018-11-17,Security,Admin,2020-09-26,824125.8,16.0,,emmanuel.nsengiyumva39@company.com
+40,Sandrine Uwimana,Female,1993-01-08,Sales,Admin,2021-12-28,1049580.73,28.0,Musanze,sandrine.uwimana40@company.com
+41,Jean Mukamana,Male,1995-01-08,Security,Admin,2021-09-01,739664.37,29.0,Huye,jean.mukamana41@company.com
+42,Alex Uwayezu,Male,2018-10-05,Stock Clerk,Sales,2020-01-01,399167.25,20.0,Huye,alex.uwayezu42@company.com
+43,alex nsengiyumva,,2002-09-12,Manager,,2022-04-07,555970.29,21.0,Kigali,alex.nsengiyumva43@company.com
+44,Theoneste Nsengiyumva,,2014-09-09,Manager,Admin,2020-12-05,829391.77,31.0,Kigali,theoneste.nsengiyumva44@company.com
+45,aline rukundo,,2001-03-23,Manager,Sales,2018-11-23,777456.95,23.0,,aline.rukundo45@company.com
+46,Claire Nkurunziza,,2014-05-31,Cashier,Sales,2019-09-04,1027034.24,18.0,Kigali,claire.nkurunziza46@company.com
+47,Samuel Uwimana,,1995-03-21,Manager,,2023-06-18,357569.67,27.0,Huye,samuel.uwimana47@company.com
+48,Claude Nkurunziza,Male,2002-08-01,Security,Admin,2019-06-10,741471.16,30.0,Kigali,claude.nkurunziza48@company.com
+49,Josiane Mukamana,Female,1994-08-30,Security,Sales,2018-11-25,262680.27,28.0,,josiane.mukamana49@company.com
+50,Alex Nsengiyumva,,2012-10-07,Security,,2018-05-18,211179.26,30.0,,alex.nsengiyumva50@company.com
+51,Claire Nsengiyumva,,1998-05-22,Security,Inventory,2023-04-07,366795.97,20.0,Huye,claire.nsengiyumva51@company.com
+52,Eric Uwimana,Male,1992-12-20,Stock Clerk,Inventory,2023-07-25,584571.62,27.0,Kigali,eric.uwimana52@company.com
+53,Daniel Mukamana,Male,2005-06-27,Cashier,Admin,2022-02-22,551480.95,19.0,Huye,daniel.mukamana53@company.com
+54,Claire Hakizimana,,2010-07-12,Manager,Inventory,2022-02-07,208898.24,28.0,Huye,claire.hakizimana54@company.com
+55,Eric Nkurunziza,,2011-08-17,Security,Inventory,2022-03-03,909714.44,27.0,Kigali,eric.nkurunziza55@company.com
+56,Patrick Bizimana,Male,2020-06-10,Manager,Sales,2020-11-03,336965.19,17.0,Huye,patrick.bizimana56@company.com
+57,Aline Uwayezu,,2009-04-22,Stock Clerk,Inventory,2018-06-21,472950.5,30.0,Kigali,aline.uwayezu57@company.com
+58,Samuel Nkurunziza,,2006-12-27,Stock Clerk,Admin,2020-10-30,1171347.04,26.0,Huye,samuel.nkurunziza58@company.com
+59,Alice Uwimana,Female,1998-03-01,Cashier,Inventory,2020-03-04,480714.36,27.0,Huye,alice.uwimana59@company.com
+60,Alice Ndayisaba,,2013-09-06,Cashier,Sales,2023-03-25,336845.66,15.0,,alice.ndayisaba60@company.com
+61,Jean Uwayezu,Male,1993-11-07,Security,Inventory,2020-07-11,432607.2,,,jean.uwayezu61@company.com
+62,Patrick Nkurunziza,Male,2005-03-17,Sales,Inventory,2018-12-27,637514.26,22.0,Kigali,patrick.nkurunziza62@company.com
+63,Sandrine Mukamana,Female,1998-05-22,Manager,Sales,2020-01-03,771800.36,20.0,Huye,sandrine.mukamana63@company.com
+64,Theoneste Niyonsenga,,2012-11-17,Cashier,Inventory,2023-01-24,396969.29,24.0,Musanze,theoneste.niyonsenga64@company.com
+65,Emmanuel Uwayezu,,2024-02-02,Cashier,,2021-04-30,336814.71,15.0,Musanze,emmanuel.uwayezu65@company.com
+66,Chantal Nkurunziza,Female,1994-01-27,Manager,Inventory,2023-08-25,242631.94,17.0,,chantal.nkurunziza66@company.com
+67,Alice Ndayisaba,Female,1992-01-29,CASHIER,,2023-08-22,162870.51,31.0,Kigali,alice.ndayisaba67@company.com
+68,Alex Nsengiyumva,Male,2000-09-21,Manager,,2018-03-27,953129.29,31.0,Kigali,alex.nsengiyumva68@company.com
+69,Alice Rukundo,Female,2002-01-15,Cashier,Sales,2023-04-04,178121.8,19.0,Musanze,alice.rukundo69@company.com
+70,Alice Rukundo,Female,2001-08-27,Stock Clerk,Admin,2021-11-27,891550.38,28.0,Kigali,alice.rukundo70@company.com
+71,aline ndayisaba,Female,2012-09-06,Stock Clerk,,2018-04-19,534817.78,31.0,Musanze,aline.ndayisaba71@company.com
+72,Chantal Uwimana,Female,2022-10-28,Manager,Inventory,2020-07-01,48599.05,19.0,Kigali,chantal.uwimana72@company.com
+73,Josiane Nkurunziza,Female,1997-03-11,Security,,2023-03-25,558889.47,17.0,Musanze,josiane.nkurunziza73@company.com
+74,Emmanuel Uwayezu,,2016-10-01,Manager,Inventory,2020-05-06,209589.24,27.0,Musanze,emmanuel.uwayezu74@company.com
+75,Daniel Niyonsenga,Male,1999-08-27,Security,Inventory,2018-12-29,,28.0,Musanze,daniel.niyonsenga75@company.com
+76,Samuel Niyonsenga,Male,2017-04-02,Cashier,Inventory,2022-08-04,1140727.65,19.0,Musanze,samuel.niyonsenga76@company.com
+77,Fabrice Hakizimana,Male,1995-01-30,Cashier,Admin,2019-10-11,902265.85,31.0,Kigali,fabrice.hakizimana77@company.com
+78,Daniel Nsengiyumva,Male,2011-05-31,Cashier,Admin,2019-08-16,395569.83,15.0,Musanze,daniel.nsengiyumva78@company.com
+79,Josiane Bizimana,Female,2016-04-08,Security,Sales,2018-08-06,1022567.84,15.0,,josiane.bizimana79@company.com
+80,Emmanuel Ndayisaba,,2019-06-13,Sales,Inventory,2021-04-25,528998.88,24.0,Musanze,emmanuel.ndayisaba80@company.com
+81,Jean Hakizimana,Male,1994-11-26,Cashier,Admin,2018-11-03,844232.32,18.0,Huye,jean.hakizimana81@company.com
+82,Jeanne Nsengiyumva,,2014-04-03,Manager,Sales,2021-01-05,157647.28,15.0,Musanze,jeanne.nsengiyumva82@company.com
+83,Solange Uwayezu,Female,2016-08-13,Sales,,2023-04-20,211559.24,19.0,Musanze,solange.uwayezu83@company.com
+84,Claire Rukundo,Female,2002-09-10,Security,Admin,2023-05-31,904163.28,31.0,Huye,claire.rukundo84@company.com
+85,emmanuel ndayisaba,Male,1994-05-17,Manager,Admin,2021-05-09,,28.0,Huye,emmanuel.ndayisaba85@company.com
+86,Sandrine Nkurunziza,Female,2023-12-11,CASHIER,Inventory,2021-12-22,476125.18,25.0,Kigali,sandrine.nkurunziza86@company.com
+87,Samuel Nkurunziza,Male,2004-12-24,Security,,2020-10-02,452212.68,21.0,,samuel.nkurunziza87company.com
+88,Emmanuel Uwayezu,Male,2007-11-25,Sales,,2019-08-19,867825.6,25.0,Huye,emmanuel.uwayezu88@company.com
+89,Jeanne Bizimana,Female,2024-04-07,Sales,Admin,2022-07-29,342424.47,26.0,Musanze,jeanne.bizimana89@company.com
+90,Jean Hakizimana,Male,1993-03-13,Sales,Inventory,2019-08-30,,23.0,Huye,jean.hakizimana90@company.com
+91,Claire Bizimana,Female,1999-03-28,Cashier,Inventory,2023-08-17,832424.44,21.0,Huye,claire.bizimana91@company.com
+92,Josiane Ndayisaba,Female,1999-09-11,Cashier,,2020-03-28,918962.6,19.0,Huye,josiane.ndayisaba92@company.com
+93,Patrick Bizimana,Male,2015-12-16,Security,Admin,2021-09-12,903109.51,31.0,Musanze,patrick.bizimana93@company.com
+94,Alex Hakizimana,Male,2009-05-10,Manager,Inventory,2019-03-11,888582.17,23.0,,alex.hakizimana94@company.com
+95,Theoneste Mukamana,,2021-04-07,Cashier,Inventory,2019-03-07,729180.43,28.0,,theoneste.mukamana95@company.com
+96,Samuel Bizimana,Male,1996-07-30,Sales,Admin,2023-04-27,842532.09,16.0,,samuel.bizimana96@company.com
+97,Chantal Bizimana,Female,1993-01-18,Sales,Sales,2022-10-02,561484.95,,,chantal.bizimana97@company.com
+98,Jeanne Uwayezu,Female,2014-01-31,Stock Clerk,Inventory,2020-11-12,1143632.79,21.0,Huye,jeanne.uwayezu98@company.com
+99,Chantal Uwimana,Female,2015-06-19,MANAGER,Inventory,2018-09-24,542338.87,30.0,Huye,chantal.uwimana99@company.com
+100,Josiane Nkurunziza,,1995-04-21,Sales,Admin,2018-12-30,249430.09,18.0,,josiane.nkurunziza100@company.com
+101,Solange Nsengiyumva,Female,1995-08-14,Security,Admin,2022-06-08,470900.3,21.0,Huye,solange.nsengiyumva101@company.com
+102,Claude Uwimana,,2014-03-10,Cashier,Inventory,2022-04-09,584744.92,30.0,Kigali,claude.uwimana102@company.com
+103,Eric Mukamana,Male,2011-01-31,Security,Inventory,2020-05-06,640258.92,20.0,Huye,eric.mukamana103@company.com
+104,Josiane Uwimana,Female,2017-05-08,Manager,Admin,2023-02-17,680648.3,27.0,,josiane.uwimana104@company.com
+105,Chantal Nsengiyumva,,2012-02-09,Stock Clerk,Sales,2019-10-22,150082.4,21.0,Musanze,chantal.nsengiyumva105@company.com
+106,Marie Nsengiyumva,Female,2022-03-05,Cashier,Admin,2021-12-02,1007829.26,20.0,Musanze,marie.nsengiyumva106@company.com
+107,Sandrine Rukundo,,2019-09-17,Security,,2019-05-11,900272.52,24.0,Musanze,sandrine.rukundo107@company.com
+108,Patrick Nsengiyumva,Male,1996-09-27,Manager,Admin,2019-05-06,37867.62,26.0,Musanze,patrick.nsengiyumva108@company.com
+109,Claire Uwimana,Female,2009-10-18,Security,,2020-05-17,759290.41,31.0,Musanze,claire.uwimana109@company.com
+110,Solange Ndayisaba,Female,1993-10-08,Sales,Admin,2023-04-27,1074668.33,27.0,Huye,solange.ndayisaba110company.com
+111,Aline Rukundo,Female,2024-03-27,Security,Admin,2023-04-17,955301.2,28.0,Musanze,aline.rukundo111@company.com
+112,Claude Uwimana,Male,2021-02-23,Stock Clerk,,2022-08-27,920415.94,27.0,Kigali,claude.uwimana112@company.com
+113,jeanne mukamana,,1992-12-03,Sales,,2019-07-03,68773.72,23.0,Kigali,jeanne.mukamana113@company.com
+114,Claire Niyonsenga,,2000-07-11,Manager,,2018-10-03,266268.52,23.0,,claire.niyonsenga114@company.com
+115,Chantal Uwimana,Female,1999-04-01,Security,Sales,2018-07-13,206066.47,18.0,,chantal.uwimana115@company.com
+116,Eric Hakizimana,,2015-11-10,Security,Admin,2020-01-27,670129.19,28.0,Musanze,eric.hakizimana116@company.com
+117,Jeanne Nkurunziza,,2010-06-23,CASHIER,,2022-09-09,461898.75,29.0,Kigali,jeanne.nkurunziza117@company.com
+118,Claire Mukamana,Female,2008-06-05,Cashier,Admin,2020-10-20,1039451.53,25.0,,claire.mukamana118@company.com
+119,josiane hakizimana,Female,1996-05-09,Stock Clerk,Sales,2018-11-15,125708.38,28.0,Kigali,josiane.hakizimana119@company.com
+120,Patrick Uwimana,,2002-05-25,Cashier,Sales,2021-07-22,1171791.17,30.0,Musanze,patrick.uwimana120@company.com
+121,Eric Hakizimana,Male,2007-08-17,Sales,Admin,2019-07-05,769841.9,30.0,Kigali,eric.hakizimana121@company.com
+122,Sandrine Rukundo,Female,2007-08-24,Cashier,,2020-05-16,659580.5,16.0,Musanze,sandrine.rukundo122@company.com
+123,Theoneste Nsengiyumva,,1998-07-29,Security,Sales,2023-04-26,96214.67,20.0,,theoneste.nsengiyumva123@company.com
+124,Ange Nkurunziza,Female,2004-02-04,Cashier,Admin,2019-09-25,706321.36,21.0,Musanze,ange.nkurunziza124@company.com
+125,Fabrice Niyonsenga,Male,2000-05-07,Security,Sales,2019-11-29,554778.3,30.0,Kigali,fabrice.niyonsenga125@company.com
+126,Fabrice Nsengiyumva,Male,2003-02-02,Stock Clerk,Inventory,2019-04-21,109205.3,22.0,,fabrice.nsengiyumva126@company.com
+127,Eric Hakizimana,Male,2009-04-08,MANAGER,,2021-08-21,893499.28,,,eric.hakizimana127@company.com
+128,Emmanuel Uwimana,,2017-03-06,Security,Inventory,2020-05-06,552136.36,,Huye,emmanuel.uwimana128@company.com
+129,Josiane Nsengiyumva,Female,2021-01-17,Cashier,Inventory,2020-07-13,1037058.76,18.0,Kigali,josiane.nsengiyumva129@company.com
+130,Josiane Nkurunziza,,2007-12-08,Sales,Admin,2019-05-13,953099.63,15.0,,josiane.nkurunziza130@company.com
+131,Alice Uwimana,Female,2015-09-12,Security,Inventory,2021-07-07,373741.59,25.0,Kigali,alice.uwimana131@company.com
+132,Josiane Mukamana,,2000-01-20,Security,,2019-03-20,954783.27,16.0,Musanze,josiane.mukamana132@company.com
+133,Alice Uwimana,,2005-06-29,CASHIER,,2021-10-10,329911.62,23.0,,alice.uwimana133@company.com
+134,Jean Nsengiyumva,Male,1999-03-15,Security,Inventory,2019-01-13,79149.51,23.0,Kigali,jean.nsengiyumva134@company.com
+135,Aline Rukundo,,2005-03-06,Cashier,Admin,2020-02-12,567712.91,31.0,Kigali,aline.rukundo135@company.com
+136,Sandrine Nkurunziza,Female,1998-10-14,Stock Clerk,Admin,2018-08-14,757540.73,15.0,Huye,sandrine.nkurunziza136@company.com
+137,Josiane Rukundo,Female,2012-02-01,Manager,Inventory,2021-06-16,105708.28,21.0,Musanze,josiane.rukundo137@company.com
+138,Solange Uwayezu,Female,2007-10-28,CASHIER,Sales,2020-09-14,159042.5,30.0,Musanze,solange.uwayezu138@company.com
+139,Sandrine Niyonsenga,,2005-05-28,Sales,Sales,2023-01-13,661859.6,15.0,,sandrine.niyonsenga139@company.com
+140,Emmanuel Uwayezu,Male,2001-02-21,Sales,Inventory,2020-10-01,189033.03,16.0,Musanze,emmanuel.uwayezu140@company.com
+141,Solange Bizimana,Female,1996-12-06,Stock Clerk,Admin,2018-05-28,415220.99,18.0,Huye,solange.bizimana141@company.com
+142,Theoneste Uwimana,Male,2001-07-06,Cashier,,2022-06-15,526442.15,27.0,Kigali,theoneste.uwimana142@company.com
+143,Jean Ndayisaba,,2018-03-16,Stock Clerk,Sales,2020-05-31,288709.29,19.0,Kigali,jean.ndayisaba143@company.com
+144,Eric Nkurunziza,,1994-04-07,Stock Clerk,Admin,2022-10-21,392935.44,21.0,,eric.nkurunziza144@company.com
+145,Claire Bizimana,,2000-04-19,Cashier,Inventory,2021-02-14,1111277.12,19.0,,claire.bizimana145@company.com
+146,Eric Uwimana,Male,1994-08-09,Security,,2019-07-04,480033.78,28.0,,eric.uwimana146@company.com
+147,Fabrice Rukundo,,2023-10-09,Security,,2021-04-23,113407.66,17.0,Musanze,fabrice.rukundo147@company.com
+148,Solange Nsengiyumva,Female,2015-04-24,Stock Clerk,Admin,2021-08-27,973144.6,27.0,Huye,solange.nsengiyumva148@company.com
+149,Emmanuel Uwimana,,2008-01-17,Cashier,,2020-07-31,729493.87,24.0,,emmanuel.uwimana149@company.com
+150,Jean Uwayezu,,2021-10-01,Sales,,2023-04-27,563390.36,19.0,Musanze,jean.uwayezu150@company.com
+151,Ange Nkurunziza,Female,2007-07-26,Stock Clerk,Admin,2021-01-13,248987.54,19.0,Kigali,ange.nkurunziza151@company.com
+152,patrick bizimana,Male,2018-10-25,Security,Admin,2018-05-28,509256.8,26.0,,patrick.bizimana152@company.com
+153,Theoneste Nsengiyumva,Male,2011-11-24,Manager,Sales,2019-09-14,354509.41,29.0,Musanze,theoneste.nsengiyumva153@company.com
+154,Samuel Niyonsenga,Male,1997-01-25,Stock Clerk,,2021-09-16,697677.72,31.0,Huye,samuel.niyonsenga154@company.com
+155,Marie Mukamana,Female,2001-09-25,Sales,Sales,2020-09-04,293459.96,22.0,Kigali,marie.mukamana155@company.com
+156,Claude Mukamana,,2008-05-19,Cashier,Admin,2021-06-03,1163432.7,21.0,Kigali,claude.mukamana156@company.com
+157,Fabrice Uwayezu,Male,1994-06-06,Manager,Inventory,2021-10-14,416846.1,22.0,Kigali,fabrice.uwayezu157@company.com
+158,Sandrine Nsengiyumva,Female,1995-08-29,Manager,Inventory,2020-04-16,978877.27,21.0,Musanze,sandrine.nsengiyumva158@company.com
+159,Fabrice Rukundo,Male,1993-07-06,Security,Inventory,2021-05-20,676710.48,24.0,Musanze,fabrice.rukundo159@company.com
+160,Jeanne Nkurunziza,Female,2006-08-28,SECURITY,Inventory,2021-01-26,133194.31,22.0,,jeanne.nkurunziza160@company.com
+161,Emmanuel Nsengiyumva,Male,2014-04-06,Cashier,Admin,2019-10-28,482719.59,15.0,,emmanuel.nsengiyumva161@company.com
+162,Patrick Nkurunziza,Male,2004-07-20,Stock Clerk,Sales,2021-08-17,952710.71,22.0,Kigali,patrick.nkurunziza162@company.com
+163,Chantal Hakizimana,,2009-07-01,Cashier,Sales,2019-10-24,1028226.65,22.0,,chantal.hakizimana163company.com
+164,Patrick Hakizimana,Male,2013-06-27,Stock Clerk,,2018-11-06,,20.0,Huye,patrick.hakizimana164@company.com
+165,Jeanne Uwimana,,2011-01-26,Stock Clerk,,2021-06-28,947195.0,26.0,Huye,jeanne.uwimana165@company.com
+166,Aline Uwayezu,Female,2013-08-09,Cashier,Admin,2020-09-10,1072173.15,16.0,Musanze,aline.uwayezu166@company.com
+167,Samuel Uwayezu,Male,2005-02-06,Security,Admin,2022-12-11,422038.34,28.0,,samuel.uwayezu167@company.com
+168,Alice Ndayisaba,,2009-12-10,Manager,Admin,2022-07-13,1193983.16,20.0,Musanze,alice.ndayisaba168company.com
+169,Alice Nkurunziza,,2019-08-16,Manager,,2022-08-28,588735.71,29.0,,alice.nkurunziza169@company.com
+170,Fabrice Ndayisaba,,2002-08-17,SECURITY,,2022-01-02,718139.52,21.0,Kigali,fabrice.ndayisaba170@company.com
+171,Claude Bizimana,Male,2018-07-01,Sales,Sales,2022-07-06,735678.68,17.0,Musanze,claude.bizimana171@company.com
+172,Sandrine Niyonsenga,,2008-09-15,Sales,Admin,2020-01-18,259291.97,30.0,Musanze,sandrine.niyonsenga172@company.com
+173,Alice Niyonsenga,,2019-06-04,Manager,,2020-01-10,760796.84,27.0,Kigali,alice.niyonsenga173@company.com
+174,Patrick Rukundo,Male,2007-09-30,Sales,Inventory,2020-06-17,537472.65,24.0,Musanze,patrick.rukundo174company.com
+175,Claire Uwimana,,2023-10-12,Cashier,,2022-05-01,456940.57,15.0,Kigali,claire.uwimana175@company.com
+176,Marie Ndayisaba,Female,1995-07-08,Cashier,Admin,2020-07-26,399898.81,25.0,Kigali,marie.ndayisaba176@company.com
+177,Alex Mukamana,,2013-05-20,Manager,Admin,2019-08-08,335243.71,30.0,Musanze,alex.mukamana177@company.com
+178,Ange Rukundo,Female,2009-07-11,Cashier,Sales,2021-02-05,669110.55,28.0,Musanze,ange.rukundo178@company.com
+179,Patrick Bizimana,Male,2000-06-02,Cashier,Inventory,2018-11-30,415915.1,17.0,Kigali,patrick.bizimana179@company.com
+180,Ange Uwimana,Female,2018-02-21,Cashier,Inventory,2019-12-27,191771.77,30.0,Kigali,ange.uwimana180@company.com
+181,Ange Nkurunziza,Female,1993-10-01,Manager,,2020-03-17,192083.56,18.0,,ange.nkurunziza181@company.com
+182,Fabrice Hakizimana,Male,2014-01-07,Security,Admin,2019-02-09,1057441.44,31.0,,fabrice.hakizimana182@company.com
+183,Theoneste Uwayezu,,2016-01-13,Cashier,Sales,2018-04-11,1147824.34,15.0,Musanze,theoneste.uwayezu183@company.com
+184,Chantal Ndayisaba,,2016-12-28,Stock Clerk,Inventory,2020-03-10,695269.23,,Musanze,chantal.ndayisaba184@company.com
+185,Daniel Uwimana,Male,2011-11-08,Sales,,2021-09-09,198073.15,28.0,,daniel.uwimana185@company.com
+186,Fabrice Nsengiyumva,Male,2002-08-05,Cashier,Admin,2018-04-03,976211.84,29.0,,fabrice.nsengiyumva186@company.com
+187,Daniel Niyonsenga,Male,1995-01-04,Sales,Admin,2022-06-29,757802.15,27.0,Musanze,daniel.niyonsenga187@company.com
+188,Fabrice Bizimana,Male,2015-10-27,Manager,,2019-01-14,119171.0,28.0,,fabrice.bizimana188@company.com
+189,Alice Mukamana,,2017-09-19,Stock Clerk,,2021-02-02,618401.27,20.0,Huye,alice.mukamana189@company.com
+190,Emmanuel Ndayisaba,Male,2014-07-07,Cashier,Sales,2020-04-12,913076.62,27.0,Huye,emmanuel.ndayisaba190@company.com
+191,Josiane Nkurunziza,Female,2022-08-17,Cashier,,2022-12-25,1160332.2,26.0,,josiane.nkurunziza191@company.com
+192,Josiane Ndayisaba,Female,2002-11-24,Manager,Sales,2018-11-27,642254.73,29.0,Kigali,josiane.ndayisaba192@company.com
+193,alice nsengiyumva,,2007-10-19,Cashier,,2019-09-16,448360.58,29.0,Huye,alice.nsengiyumva193@company.com
+194,Fabrice Uwayezu,,2000-01-13,Security,,2020-02-20,468974.36,23.0,Huye,fabrice.uwayezu194@company.com
+195,Fabrice Nkurunziza,Male,2021-04-15,Cashier,Sales,2023-01-13,102095.0,20.0,Kigali,fabrice.nkurunziza195@company.com
+196,Chantal Rukundo,Female,2003-07-27,Security,Admin,2021-04-29,344937.02,16.0,Kigali,chantal.rukundo196@company.com
+197,Eric Uwayezu,Male,2017-02-23,Cashier,Inventory,2020-06-27,1197156.91,23.0,,eric.uwayezu197@company.com
+198,Sandrine Bizimana,,1995-07-17,Stock Clerk,Admin,2019-11-05,423032.22,29.0,Musanze,sandrine.bizimana198@company.com
+199,Eric Nkurunziza,,1992-07-03,Stock Clerk,Sales,2019-09-03,253189.93,31.0,,eric.nkurunziza199@company.com
+200,theoneste ndayisaba,Male,2004-07-29,Stock Clerk,Inventory,2019-12-30,146472.01,29.0,,theoneste.ndayisaba200@company.com
+201,Jeanne Uwimana,,1999-01-11,Cashier,Inventory,2018-08-02,360253.67,23.0,Musanze,jeanne.uwimana201@company.com
+202,Fabrice Niyonsenga,Male,1994-12-20,Sales,Inventory,2018-09-06,905212.16,18.0,Huye,fabrice.niyonsenga202@company.com
+203,Alice Nkurunziza,Female,2023-01-21,Manager,Admin,2019-11-25,688789.33,24.0,Musanze,alice.nkurunziza203@company.com
+204,Eric Hakizimana,Male,2020-11-17,Stock Clerk,Admin,2019-06-16,1117096.89,29.0,Kigali,eric.hakizimana204@company.com
+205,Jean Mukamana,Male,2016-12-03,Security,,2019-01-07,1059149.03,26.0,Huye,jean.mukamana205@company.com
+206,Theoneste Hakizimana,Male,1995-09-27,Manager,Admin,2019-03-28,216791.58,24.0,,theoneste.hakizimana206@company.com
+207,Marie Rukundo,,2009-03-17,STOCK CLERK,Inventory,2023-08-01,977999.09,31.0,,marie.rukundo207@company.com
+208,Samuel Niyonsenga,,2003-04-29,Security,,2020-04-07,570268.0,26.0,Huye,samuel.niyonsenga208company.com
+209,aline nkurunziza,Female,2008-10-27,Manager,Inventory,2019-11-10,392345.85,23.0,Musanze,aline.nkurunziza209@company.com
+210,Jean Hakizimana,Male,2023-05-21,Cashier,,2020-08-26,1199867.62,19.0,Musanze,jean.hakizimana210@company.com
+211,Claude Niyonsenga,Male,2003-02-07,Sales,Inventory,2022-08-16,239073.75,19.0,Kigali,claude.niyonsenga211@company.com
+212,fabrice ndayisaba,,2020-04-08,Manager,Sales,2019-12-20,379220.27,17.0,Huye,fabrice.ndayisaba212@company.com
+213,Marie Uwayezu,Female,2011-10-11,STOCK CLERK,,2019-06-14,357163.13,29.0,Huye,marie.uwayezu213company.com
+214,Aline Ndayisaba,Female,2024-02-20,Security,Sales,2018-06-04,,19.0,Kigali,aline.ndayisaba214@company.com
+215,Sandrine Uwimana,,2017-01-03,Cashier,Inventory,2018-11-16,845498.72,20.0,Musanze,sandrine.uwimana215@company.com
+216,Daniel Ndayisaba,Male,2014-12-11,Security,,2019-09-22,419688.58,15.0,,daniel.ndayisaba216@company.com
+217,Marie Mukamana,,2004-09-09,Sales,Admin,2022-11-03,651407.78,29.0,Musanze,marie.mukamana217@company.com
+218,Fabrice Mukamana,Male,2009-08-12,Sales,Inventory,2020-05-29,318168.2,24.0,,fabrice.mukamana218@company.com
+219,Marie Mukamana,,2015-08-23,Sales,Admin,2019-05-30,672902.01,15.0,Kigali,marie.mukamana219@company.com
+220,Claire Hakizimana,Female,2018-10-09,Stock Clerk,Sales,2019-05-13,333640.94,17.0,Huye,claire.hakizimana220@company.com
+221,Claude Hakizimana,Male,1998-03-20,Stock Clerk,,2023-06-12,,15.0,Kigali,claude.hakizimana221@company.com
+222,Fabrice Bizimana,Male,1998-10-09,Sales,Inventory,2022-12-20,285424.83,15.0,,fabrice.bizimana222@company.com
+223,Emmanuel Rukundo,Male,2018-12-27,Sales,Admin,2022-02-27,885408.03,18.0,Kigali,emmanuel.rukundo223@company.com
+224,Theoneste Uwimana,Male,2014-01-18,Sales,Sales,2018-10-27,746071.37,16.0,Musanze,theoneste.uwimana224@company.com
+225,Aline Nkurunziza,Female,2020-03-02,Manager,Admin,2019-09-21,151386.07,,Kigali,aline.nkurunziza225@company.com
+226,Marie Nkurunziza,,2002-07-06,Sales,Inventory,2019-04-21,,25.0,,marie.nkurunziza226@company.com
+227,Jean Nsengiyumva,Male,2006-08-03,SALES,Sales,2018-10-01,689573.29,24.0,,jean.nsengiyumva227@company.com
+228,Chantal Niyonsenga,,2004-12-04,Security,Sales,2018-10-28,973964.4,24.0,,chantal.niyonsenga228@company.com
+229,Jean Nkurunziza,Male,1999-12-18,Stock Clerk,Inventory,2023-01-03,504961.94,18.0,Huye,jean.nkurunziza229@company.com
+230,Josiane Mukamana,Female,2014-08-28,Cashier,,2022-08-17,1015277.69,,,josiane.mukamana230@company.com
+231,Solange Mukamana,Female,2012-02-14,Stock Clerk,,2023-01-23,57378.04,18.0,Kigali,solange.mukamana231company.com
+232,Patrick Uwayezu,Male,2020-05-02,Cashier,Inventory,2020-06-28,537110.55,17.0,Kigali,patrick.uwayezu232@company.com
+233,Marie Rukundo,,2002-01-20,Sales,Sales,2019-12-17,87810.89,16.0,Huye,marie.rukundo233@company.com
+234,Theoneste Uwimana,Male,2016-11-25,Stock Clerk,,2021-05-23,393670.53,19.0,Huye,theoneste.uwimana234@company.com
+235,Ange Niyonsenga,,2019-08-06,Security,,2020-04-07,892055.88,,Musanze,ange.niyonsenga235@company.com
+236,Chantal Nkurunziza,Female,2012-03-12,Manager,Inventory,2023-04-29,,28.0,,chantal.nkurunziza236@company.com
+237,Jean Nsengiyumva,,2021-08-02,Manager,Admin,2022-05-20,924504.34,23.0,,jean.nsengiyumva237@company.com
+238,Alex Hakizimana,Male,2022-10-19,Sales,Inventory,2022-10-17,35110.33,22.0,Musanze,alex.hakizimana238@company.com
+239,Emmanuel Rukundo,Male,2003-01-08,Sales,Sales,2023-07-18,751904.6,19.0,,emmanuel.rukundo239@company.com
+240,Aline Nsengiyumva,Female,2014-01-14,Security,Sales,2021-11-25,494201.17,23.0,,aline.nsengiyumva240company.com
+241,Solange Uwayezu,,2021-05-17,Sales,,2022-07-22,751442.79,21.0,Musanze,solange.uwayezu241@company.com
+242,Claire Uwimana,,2005-03-25,Stock Clerk,,2021-02-18,127635.92,,Kigali,claire.uwimana242@company.com
+243,Josiane Uwimana,Female,2022-10-12,Manager,Sales,2021-02-15,736041.62,17.0,Musanze,josiane.uwimana243@company.com
+244,Samuel Uwimana,,1994-01-24,Cashier,Admin,2018-08-23,728792.16,24.0,Huye,samuel.uwimana244@company.com
+245,Theoneste Nsengiyumva,,2018-01-07,Security,Admin,2019-01-04,530738.67,26.0,Kigali,theoneste.nsengiyumva245@company.com
+246,Emmanuel Bizimana,Male,2001-07-18,Cashier,Inventory,2019-02-23,1124937.43,20.0,Kigali,emmanuel.bizimana246@company.com
+247,Samuel Nkurunziza,,2001-08-31,Stock Clerk,Inventory,2022-08-08,671771.67,30.0,Huye,samuel.nkurunziza247@company.com
+248,Ange Uwayezu,,1998-08-01,Stock Clerk,Sales,2022-08-16,471058.66,26.0,Musanze,ange.uwayezu248@company.com
+249,Sandrine Nkurunziza,Female,1997-08-04,Manager,Admin,2022-01-17,461196.55,18.0,Huye,sandrine.nkurunziza249@company.com
+250,Alex Hakizimana,Male,2008-07-02,Security,Sales,2019-04-22,1122352.09,,Kigali,alex.hakizimana250@company.com
+251,Jean Uwayezu,Male,2022-08-14,Manager,Sales,2018-05-14,684418.61,28.0,Musanze,jean.uwayezu251@company.com
+252,Emmanuel Nsengiyumva,,2018-02-05,STOCK CLERK,,2022-01-19,189581.58,21.0,Kigali,emmanuel.nsengiyumva252@company.com
+253,Claude Bizimana,,2013-03-31,Security,Inventory,2020-07-08,697624.48,31.0,Musanze,claude.bizimana253@company.com
+254,Sandrine Uwayezu,Female,2004-10-24,Sales,Sales,2019-09-10,491629.77,28.0,Huye,sandrine.uwayezu254@company.com
+255,Marie Uwimana,Female,1993-04-09,Sales,Inventory,2020-06-03,113640.39,25.0,Musanze,marie.uwimana255@company.com
+256,Emmanuel Bizimana,,1994-08-20,Manager,Inventory,2023-02-17,469845.2,18.0,Kigali,emmanuel.bizimana256@company.com
+257,Josiane Mukamana,,2022-11-11,Manager,Sales,2019-09-02,317084.39,22.0,Huye,josiane.mukamana257@company.com
+258,Josiane Bizimana,Female,1999-04-28,Stock Clerk,,2020-03-28,590283.08,29.0,,josiane.bizimana258@company.com
+259,Fabrice Rukundo,,2004-08-23,Manager,Admin,2021-01-11,1080924.03,19.0,Musanze,fabrice.rukundo259@company.com
+260,Ange Ndayisaba,Female,2009-05-18,Manager,Inventory,2020-02-18,1068380.24,20.0,Kigali,ange.ndayisaba260@company.com
+261,Sandrine Ndayisaba,Female,1999-06-27,Cashier,Admin,2018-05-14,820279.73,29.0,Kigali,sandrine.ndayisaba261@company.com
+262,Aline Bizimana,,1994-07-17,Stock Clerk,Sales,2023-08-11,516916.94,,Kigali,aline.bizimana262@company.com
+263,Samuel Nkurunziza,Male,2011-03-19,Security,,2023-08-02,229787.24,23.0,Musanze,samuel.nkurunziza263@company.com
+264,Sandrine Hakizimana,Female,2022-02-18,Security,Sales,2022-04-30,98205.69,24.0,Musanze,sandrine.hakizimana264@company.com
+265,Emmanuel Rukundo,Male,2024-09-10,Manager,,2022-12-09,258713.02,27.0,Huye,emmanuel.rukundo265@company.com
+266,Jeanne Uwayezu,,2021-04-04,Stock Clerk,Inventory,2021-08-12,290115.41,,,jeanne.uwayezu266@company.com
+267,Alice Ndayisaba,Female,1994-09-22,Cashier,Admin,2019-07-06,1101487.59,22.0,Musanze,alice.ndayisaba267@company.com
+268,Theoneste Nkurunziza,Male,2013-08-20,Cashier,Admin,2019-05-05,582370.12,18.0,Musanze,theoneste.nkurunziza268company.com
+269,Claire Ndayisaba,Female,2003-12-13,Sales,Sales,2022-06-22,432025.07,15.0,Huye,claire.ndayisaba269@company.com
+270,Claire Nkurunziza,Female,2009-06-27,Security,Sales,2019-03-06,778403.82,26.0,Musanze,claire.nkurunziza270@company.com
+271,Fabrice Mukamana,,2024-01-30,Manager,,2020-06-06,727504.54,28.0,Kigali,fabrice.mukamana271@company.com
+272,alex niyonsenga,Male,1993-10-09,Stock Clerk,Inventory,2019-05-11,1178496.24,18.0,Kigali,alex.niyonsenga272@company.com
+273,Jeanne Ndayisaba,Female,2012-12-18,Manager,Inventory,2019-08-10,687785.34,18.0,Musanze,jeanne.ndayisaba273@company.com
+274,Samuel Uwayezu,Male,2022-06-26,Sales,,2021-09-25,1078260.77,19.0,Huye,samuel.uwayezu274@company.com
+275,Theoneste Ndayisaba,,2007-05-29,Manager,Admin,2021-08-18,,25.0,Huye,theoneste.ndayisaba275@company.com
+276,Samuel Bizimana,,2005-12-08,Manager,,2020-08-13,525813.14,19.0,Kigali,samuel.bizimana276@company.com
+277,Solange Niyonsenga,,2024-02-24,MANAGER,Sales,2019-05-09,361338.89,26.0,Musanze,solange.niyonsenga277@company.com
+278,Theoneste Bizimana,,2012-07-17,Sales,Sales,2023-02-26,125967.79,18.0,Huye,theoneste.bizimana278@company.com
+279,Patrick Niyonsenga,Male,2009-09-27,Cashier,Admin,2021-03-18,193849.54,20.0,Musanze,patrick.niyonsenga279@company.com
+280,Samuel Hakizimana,Male,2024-02-27,Sales,Inventory,2019-11-21,114997.35,28.0,Kigali,samuel.hakizimana280@company.com
+281,Chantal Niyonsenga,Female,2005-03-08,Cashier,Sales,2018-04-09,43921.02,21.0,Kigali,chantal.niyonsenga281@company.com
+282,Alice Uwayezu,,1998-11-14,Cashier,,2018-11-22,90349.3,23.0,Huye,alice.uwayezu282@company.com
+283,Alex Mukamana,,1998-05-06,Manager,,2020-02-03,684624.54,27.0,Huye,alex.mukamana283@company.com
+284,Sandrine Bizimana,,2000-01-15,Security,Inventory,2020-12-31,637105.34,31.0,Musanze,sandrine.bizimana284@company.com
+285,Alice Uwayezu,,2023-01-18,Stock Clerk,Sales,2019-11-22,514496.78,18.0,Huye,alice.uwayezu285@company.com
+286,Daniel Nsengiyumva,Male,2022-11-06,Manager,Admin,2018-12-29,1165261.41,18.0,Huye,daniel.nsengiyumva286@company.com
+287,Samuel Niyonsenga,Male,2005-10-02,SECURITY,,2021-01-14,588142.89,30.0,Huye,samuel.niyonsenga287@company.com
+288,Jeanne Ndayisaba,Female,1994-02-11,Sales,,2018-04-26,1077693.01,31.0,Huye,jeanne.ndayisaba288@company.com
+289,Marie Hakizimana,Female,2001-10-18,Security,Admin,2018-06-14,640108.77,28.0,Musanze,marie.hakizimana289@company.com
+290,Josiane Hakizimana,Female,2002-07-05,Cashier,,2021-12-14,1065139.26,20.0,Huye,josiane.hakizimana290@company.com
+291,Ange Uwimana,,1999-08-03,Sales,Inventory,2020-11-15,452552.09,22.0,Huye,ange.uwimana291@company.com
+292,Claire Niyonsenga,Female,2001-09-03,Stock Clerk,Admin,2020-03-16,896237.07,26.0,Musanze,claire.niyonsenga292@company.com
+293,Samuel Mukamana,,2013-08-13,Cashier,Sales,2022-09-06,1124050.06,30.0,Kigali,samuel.mukamana293@company.com
+294,Alex Mukamana,Male,2012-01-26,Cashier,,2020-03-03,1138175.7,23.0,Kigali,alex.mukamana294@company.com
+295,Claire Nsengiyumva,,2001-05-22,Manager,,2020-04-23,925931.39,20.0,Huye,claire.nsengiyumva295@company.com
+296,Patrick Nkurunziza,Male,2021-07-02,Manager,Admin,2022-10-14,437784.89,18.0,Kigali,patrick.nkurunziza296@company.com
+297,Claire Hakizimana,Female,1995-05-04,Sales,Admin,2021-06-03,143459.6,19.0,,claire.hakizimana297@company.com
+298,Sandrine Nsengiyumva,Female,1993-01-09,Sales,Admin,2021-03-03,951220.18,15.0,Musanze,sandrine.nsengiyumva298@company.com
+299,emmanuel uwimana,Male,2017-04-05,Cashier,Sales,2018-05-04,1043461.48,15.0,Musanze,emmanuel.uwimana299@company.com
+300,Jean Nsengiyumva,Male,1999-02-23,CASHIER,,2018-06-30,43127.56,17.0,,jean.nsengiyumva300@company.com
+301,Daniel Niyonsenga,Male,2008-07-02,STOCK CLERK,Inventory,2022-02-17,783632.96,22.0,Kigali,daniel.niyonsenga301@company.com
+302,Jeanne Ndayisaba,Female,2023-10-04,Manager,,2018-05-29,761298.71,27.0,,jeanne.ndayisaba302@company.com
+303,Aline Nkurunziza,,1992-10-24,Stock Clerk,Inventory,2021-11-03,111381.64,17.0,Kigali,aline.nkurunziza303@company.com
+304,Fabrice Ndayisaba,,2002-09-18,Sales,Sales,2019-01-31,877367.98,22.0,Musanze,fabrice.ndayisaba304@company.com
+305,Aline Uwayezu,Female,2018-08-12,Security,Inventory,2023-01-09,1158503.08,,,aline.uwayezu305@company.com
+306,Jean Ndayisaba,,1993-11-25,Sales,Sales,2022-08-14,941910.44,20.0,,jean.ndayisaba306@company.com
+307,Eric Uwimana,,1994-02-28,Security,Sales,2020-05-22,328240.95,24.0,,eric.uwimana307@company.com
+308,Daniel Nsengiyumva,Male,1993-06-28,Manager,,2018-03-29,694944.08,23.0,Kigali,daniel.nsengiyumva308@company.com
+309,Solange Ndayisaba,Female,1992-11-19,Sales,,2021-05-27,361069.13,28.0,,solange.ndayisaba309@company.com
+310,Jeanne Nsengiyumva,Female,2013-02-22,Cashier,,2018-04-02,,30.0,Musanze,jeanne.nsengiyumva310@company.com
+311,Sandrine Nkurunziza,Female,2005-07-29,SECURITY,Admin,2018-08-26,653870.98,25.0,Musanze,sandrine.nkurunziza311@company.com
+312,Eric Mukamana,Male,2013-01-19,Sales,,2019-08-04,,30.0,Huye,eric.mukamana312@company.com
+313,Samuel Mukamana,Male,2016-06-19,Stock Clerk,Inventory,2020-01-13,711856.9,22.0,Huye,samuel.mukamana313@company.com
+314,Aline Ndayisaba,,2015-10-29,Stock Clerk,Sales,2020-11-19,1113688.39,19.0,Musanze,aline.ndayisaba314@company.com
+315,Sandrine Nsengiyumva,Female,2004-09-11,Cashier,Admin,2018-09-01,659015.56,23.0,Huye,sandrine.nsengiyumva315@company.com
+316,Emmanuel Nsengiyumva,Male,2023-08-09,Manager,,2020-10-11,672510.64,29.0,Musanze,emmanuel.nsengiyumva316@company.com
+317,Solange Nsengiyumva,Female,2022-12-14,Cashier,,2019-01-20,998132.66,27.0,Musanze,solange.nsengiyumva317@company.com
+318,Eric Rukundo,Male,2007-01-01,Stock Clerk,Admin,2018-05-20,433868.58,28.0,,eric.rukundo318@company.com
+319,Claire Niyonsenga,Female,2019-09-10,Stock Clerk,,2022-10-02,186528.78,28.0,Huye,claire.niyonsenga319@company.com
+320,Solange Rukundo,Female,2005-03-05,Manager,,2020-04-12,1097204.17,15.0,,solange.rukundo320@company.com
+321,Josiane Nsengiyumva,Female,2000-01-15,Security,,2023-05-06,896755.92,30.0,Musanze,josiane.nsengiyumva321@company.com
+322,Alice Ndayisaba,Female,1996-08-03,Cashier,Admin,2022-05-04,309020.4,16.0,Musanze,alice.ndayisaba322@company.com
+323,Daniel Uwimana,Male,2023-06-25,Manager,Inventory,2022-12-23,771367.26,,Huye,daniel.uwimana323@company.com
+324,Chantal Nsengiyumva,,2008-05-18,Sales,,2021-03-05,86048.51,23.0,Kigali,chantal.nsengiyumva324@company.com
+325,Josiane Rukundo,,2019-05-26,Stock Clerk,Sales,2020-04-03,218216.36,30.0,Musanze,josiane.rukundo325@company.com
+326,Ange Hakizimana,,1999-05-28,Security,,2019-12-30,145206.55,23.0,Kigali,ange.hakizimana326@company.com
+327,Emmanuel Mukamana,Male,2019-04-02,Stock Clerk,Admin,2019-10-11,435509.85,15.0,Musanze,emmanuel.mukamana327@company.com
+328,Emmanuel Bizimana,,2020-09-21,Cashier,Admin,2023-02-12,903099.63,27.0,Kigali,emmanuel.bizimana328@company.com
+329,Samuel Hakizimana,Male,2023-04-15,Manager,Admin,2020-07-08,551309.7,24.0,Huye,samuel.hakizimana329@company.com
+330,Eric Rukundo,,2013-09-21,Manager,Sales,2023-08-14,734797.5,28.0,,eric.rukundo330@company.com
+331,Jean Nkurunziza,,2000-12-27,Stock Clerk,Admin,2018-10-20,839458.58,23.0,Kigali,jean.nkurunziza331@company.com
+332,Theoneste Bizimana,,2024-10-03,Security,,2022-11-17,1111808.83,27.0,Musanze,theoneste.bizimana332@company.com
+333,Patrick Bizimana,Male,1996-03-03,Security,Inventory,2019-03-22,49250.96,31.0,Kigali,patrick.bizimana333@company.com
+334,jean mukamana,,2017-03-01,Manager,,2018-12-02,470476.43,29.0,Musanze,jean.mukamana334@company.com
+335,Alice Hakizimana,Female,1991-12-17,Sales,Inventory,2021-03-24,1118665.25,21.0,,alice.hakizimana335@company.com
+336,Alex Hakizimana,Male,2007-04-02,Stock Clerk,Admin,2019-08-20,,17.0,Huye,alex.hakizimana336@company.com
+337,Claude Ndayisaba,,2012-09-04,Cashier,Admin,2021-03-09,683720.27,26.0,Musanze,claude.ndayisaba337@company.com
+338,Emmanuel Bizimana,,2001-01-17,Manager,Sales,2022-05-07,1184413.22,25.0,Kigali,emmanuel.bizimana338@company.com
+339,Alex Hakizimana,Male,2012-12-18,Cashier,Inventory,2018-09-25,1172212.76,16.0,Musanze,alex.hakizimana339@company.com
+340,Jean Uwayezu,,2000-12-21,Security,,2018-09-19,964550.32,20.0,Musanze,jean.uwayezu340@company.com
+341,Ange Nkurunziza,Female,2016-03-05,SECURITY,Sales,2020-01-31,199611.8,15.0,Musanze,ange.nkurunziza341@company.com
+342,Daniel Uwimana,Male,2013-08-13,Manager,,2021-11-17,875905.57,17.0,Huye,daniel.uwimana342@company.com
+343,Samuel Hakizimana,,2013-05-23,Manager,,2021-01-04,1146225.77,29.0,Kigali,samuel.hakizimana343@company.com
+344,Jeanne Mukamana,Female,2016-06-24,SECURITY,,2021-12-28,1123758.37,28.0,,jeanne.mukamana344@company.com
+345,Alex Ndayisaba,Male,1992-06-06,Security,Inventory,2021-07-23,573304.98,16.0,Musanze,alex.ndayisaba345@company.com
+346,Solange Nsengiyumva,Female,2000-12-15,Cashier,Admin,2023-06-23,303311.63,27.0,,solange.nsengiyumva346@company.com
+347,Sandrine Nsengiyumva,Female,2007-12-22,Security,Inventory,2023-05-20,1025291.85,23.0,Musanze,sandrine.nsengiyumva347@company.com
+348,Chantal Ndayisaba,,2005-03-29,Security,,2020-02-05,704150.61,29.0,Musanze,chantal.ndayisaba348@company.com
+349,Josiane Rukundo,Female,2017-11-15,Security,Admin,2019-08-01,984130.87,17.0,Musanze,josiane.rukundo349company.com
+350,Patrick Hakizimana,Male,2000-10-31,Stock Clerk,Sales,2018-09-21,619691.54,24.0,Kigali,patrick.hakizimana350@company.com
+351,Chantal Mukamana,Female,2009-05-22,Cashier,,2019-02-26,922531.38,25.0,,chantal.mukamana351@company.com
+352,Theoneste Ndayisaba,,2003-01-23,Stock Clerk,Admin,2021-08-31,793500.44,30.0,Musanze,theoneste.ndayisaba352@company.com
+353,Claire Uwimana,Female,1996-10-04,Stock Clerk,Admin,2020-07-27,816723.55,23.0,,claire.uwimana353@company.com
+354,Emmanuel Niyonsenga,Male,2002-10-07,Manager,Admin,2018-03-27,1058459.08,16.0,Huye,emmanuel.niyonsenga354@company.com
+355,Sandrine Nsengiyumva,Female,1993-04-28,Security,Sales,2020-03-05,63088.67,31.0,Huye,sandrine.nsengiyumva355@company.com
+356,Theoneste Rukundo,Male,2010-08-04,CASHIER,Inventory,2019-07-18,664848.23,15.0,Musanze,theoneste.rukundo356@company.com
+357,Marie Bizimana,Female,2001-01-09,Security,,2023-02-03,830673.29,16.0,Huye,marie.bizimana357@company.com
+358,Patrick Nsengiyumva,Male,2007-05-06,Stock Clerk,Admin,2021-06-16,557162.28,23.0,Musanze,patrick.nsengiyumva358@company.com
+359,Josiane Hakizimana,Female,2018-02-24,Sales,,2019-05-02,964577.44,25.0,Musanze,josiane.hakizimana359@company.com
+360,Jeanne Nkurunziza,,1994-12-20,Cashier,,2019-04-17,1121471.43,31.0,Huye,jeanne.nkurunziza360@company.com
+361,Theoneste Nkurunziza,Male,2000-03-11,Cashier,Inventory,2023-04-05,341004.95,17.0,Musanze,theoneste.nkurunziza361@company.com
+362,Alice Hakizimana,Female,1994-12-15,Sales,Admin,2023-01-09,204379.8,31.0,,alice.hakizimana362@company.com
+363,Samuel Nsengiyumva,Male,2023-02-07,Stock Clerk,Admin,2021-11-03,1118386.02,21.0,Huye,samuel.nsengiyumva363@company.com
+364,Emmanuel Bizimana,Male,2001-08-27,Manager,Inventory,2021-10-19,235863.77,17.0,Kigali,emmanuel.bizimana364@company.com
+365,Daniel Hakizimana,,1997-10-20,Security,Inventory,2021-07-16,59081.97,24.0,,daniel.hakizimana365@company.com
+366,Samuel Uwayezu,Male,1996-12-05,Stock Clerk,Sales,2022-03-02,162067.33,30.0,Huye,samuel.uwayezu366@company.com
+367,Marie Uwayezu,Female,2010-05-17,Security,,2022-04-21,128262.46,,Musanze,marie.uwayezu367@company.com
+368,Aline Uwayezu,Female,1994-05-07,Sales,Sales,2023-06-16,830271.22,23.0,Kigali,aline.uwayezu368@company.com
+369,Ange Niyonsenga,,2007-10-26,Security,Admin,2018-07-25,888778.43,29.0,Kigali,ange.niyonsenga369@company.com
+370,Jeanne Nkurunziza,Female,2023-06-08,Sales,,2023-04-18,530428.02,18.0,Huye,jeanne.nkurunziza370@company.com
+371,Samuel Niyonsenga,Male,2004-07-07,Cashier,Inventory,2018-10-18,873045.88,,Kigali,samuel.niyonsenga371@company.com
+372,Samuel Mukamana,Male,2014-10-17,Cashier,Inventory,2023-06-01,360712.01,,Kigali,samuel.mukamana372@company.com
+373,Claude Niyonsenga,Male,2014-09-08,Cashier,Inventory,2022-04-23,188778.77,24.0,Kigali,claude.niyonsenga373@company.com
+374,Alex Nsengiyumva,Male,2024-03-13,Security,Inventory,2020-01-01,742013.2,24.0,Musanze,alex.nsengiyumva374@company.com
+375,Alice Bizimana,,2023-08-17,Stock Clerk,Sales,2018-09-30,1006424.42,29.0,,alice.bizimana375@company.com
+376,Solange Bizimana,Female,2018-06-27,Cashier,Sales,2023-06-27,984162.5,,,solange.bizimana376@company.com
+377,Claire Uwayezu,Female,2004-02-09,Security,Inventory,2018-08-10,160392.89,29.0,Musanze,claire.uwayezu377@company.com
+378,Ange Hakizimana,,2019-10-08,Stock Clerk,,2021-04-11,640650.7,15.0,,ange.hakizimana378@company.com
+379,Claire Nkurunziza,,1992-09-23,Cashier,Sales,2020-10-30,625024.27,18.0,Musanze,claire.nkurunziza379@company.com
+380,Fabrice Mukamana,Male,2000-08-18,Security,,2018-04-10,785082.81,15.0,Huye,fabrice.mukamana380@company.com
+381,Claire Nsengiyumva,,2010-09-07,Stock Clerk,Admin,2019-06-01,378399.28,30.0,Musanze,claire.nsengiyumva381@company.com
+382,Ange Nkurunziza,Female,2023-12-01,Stock Clerk,,2019-02-13,714424.5,23.0,Kigali,ange.nkurunziza382@company.com
+383,Emmanuel Bizimana,Male,1993-03-21,Security,Admin,2019-11-04,904970.21,28.0,,emmanuel.bizimana383@company.com
+384,Fabrice Mukamana,Male,2016-05-26,Security,Inventory,2021-09-12,488937.43,26.0,,fabrice.mukamana384@company.com
+385,Claude Nsengiyumva,,1996-03-12,Sales,Inventory,2019-12-22,110587.16,23.0,Kigali,claude.nsengiyumva385@company.com
+386,Chantal Uwimana,,2017-08-31,Cashier,,2018-04-15,737824.34,20.0,Musanze,chantal.uwimana386@company.com
+387,Claude Nkurunziza,Male,2019-09-26,Cashier,,2022-04-24,501916.85,28.0,Huye,claude.nkurunziza387@company.com
+388,Samuel Hakizimana,Male,2003-04-14,Manager,Sales,2021-03-24,876820.48,15.0,Musanze,samuel.hakizimana388@company.com
+389,Chantal Bizimana,Female,2005-09-13,Security,Sales,2020-07-25,1153568.12,19.0,Musanze,chantal.bizimana389@company.com
+390,Jeanne Uwayezu,,2014-09-12,Manager,Admin,2020-05-28,644972.24,20.0,Kigali,jeanne.uwayezu390@company.com
+391,Patrick Nsengiyumva,Male,2020-02-18,Security,Admin,2023-07-04,584265.33,24.0,Musanze,patrick.nsengiyumva391@company.com
+392,Aline Mukamana,Female,2006-11-28,Sales,Inventory,2022-12-08,429317.16,29.0,,aline.mukamana392@company.com
+393,Alice Niyonsenga,Female,2001-09-27,Cashier,Sales,2018-04-28,1156727.78,25.0,,alice.niyonsenga393@company.com
+394,Alex Bizimana,Male,2018-03-19,Cashier,Admin,2019-09-25,294422.06,15.0,Kigali,alex.bizimana394@company.com
+395,Alex Uwayezu,Male,2010-04-27,Manager,Admin,2018-07-12,69775.95,30.0,Kigali,alex.uwayezu395@company.com
+396,Marie Nkurunziza,Female,2000-12-10,Stock Clerk,Sales,2020-05-16,613205.26,24.0,Huye,marie.nkurunziza396@company.com
+397,Josiane Uwimana,Female,1994-09-19,Stock Clerk,,2020-07-30,565634.36,20.0,,josiane.uwimana397@company.com
+398,Solange Niyonsenga,Female,1994-09-11,Cashier,Admin,2020-04-19,562147.8,25.0,Kigali,solange.niyonsenga398@company.com
+399,Aline Nsengiyumva,Female,2004-10-22,Stock Clerk,,2018-08-11,231963.06,17.0,Musanze,aline.nsengiyumva399@company.com
+400,Aline Nsengiyumva,Female,1996-09-12,Sales,Sales,2020-05-31,68555.65,22.0,Kigali,aline.nsengiyumva400@company.com
+401,Jean Uwayezu,,2007-10-20,Cashier,Inventory,2021-04-03,1170177.38,18.0,Kigali,jean.uwayezu401@company.com
+402,Fabrice Bizimana,Male,2009-02-26,Stock Clerk,Inventory,2020-06-08,987441.2,19.0,Huye,fabrice.bizimana402@company.com
+403,Aline Nsengiyumva,Female,2003-03-01,Cashier,Inventory,2022-11-25,765310.48,29.0,Musanze,aline.nsengiyumva403@company.com
+404,Daniel Ndayisaba,Male,2013-07-30,Sales,,2022-02-24,580306.4,23.0,Huye,daniel.ndayisaba404@company.com
+405,Fabrice Mukamana,Male,1994-09-12,Security,Admin,2022-10-25,778248.16,26.0,Huye,fabrice.mukamana405@company.com
+406,Claude Niyonsenga,Male,2014-02-14,Cashier,Admin,2018-12-31,576600.57,27.0,,claude.niyonsenga406@company.com
+407,Josiane Bizimana,Female,2014-03-30,Security,Sales,2023-09-02,108537.6,28.0,Huye,josiane.bizimana407@company.com
+408,Alex Uwimana,Male,2008-04-22,Manager,Admin,2023-01-26,592342.36,18.0,Musanze,alex.uwimana408@company.com
+409,Claire Nsengiyumva,Female,2020-09-25,Sales,Inventory,2018-07-09,1128761.23,19.0,Musanze,claire.nsengiyumva409@company.com
+410,Solange Hakizimana,Female,1999-05-10,Stock Clerk,Inventory,2022-11-15,130883.77,24.0,Musanze,solange.hakizimana410@company.com
+411,Daniel Hakizimana,,2009-02-10,Stock Clerk,Inventory,2018-11-24,871345.99,21.0,Huye,daniel.hakizimana411@company.com
+412,Claire Mukamana,Female,1999-05-31,Stock Clerk,Sales,2023-01-01,745791.58,18.0,Huye,claire.mukamana412@company.com
+413,Aline Uwimana,Female,1992-07-13,Security,Inventory,2020-11-17,1123849.87,27.0,Huye,aline.uwimana413@company.com
+414,Claude Niyonsenga,,2018-10-14,Cashier,Admin,2019-03-15,288574.61,25.0,,claude.niyonsenga414@company.com
+415,Ange Rukundo,,2000-03-27,Sales,Admin,2023-05-28,31494.95,,,ange.rukundo415@company.com
+416,Alice Nsengiyumva,Female,1999-10-11,Sales,,2023-05-03,61658.14,30.0,Huye,alice.nsengiyumva416@company.com
+417,Emmanuel Uwimana,Male,2018-03-10,CASHIER,Sales,2023-06-24,677546.96,22.0,,emmanuel.uwimana417@company.com
+418,Patrick Uwimana,,2023-03-03,Stock Clerk,,2018-09-20,1126012.28,16.0,Huye,patrick.uwimana418@company.com
+419,Jeanne Uwimana,Female,1994-07-05,Cashier,Admin,2020-03-27,509700.45,15.0,Kigali,jeanne.uwimana419@company.com
+420,Theoneste Mukamana,Male,2008-05-08,Sales,,2018-11-06,402991.44,25.0,Huye,theoneste.mukamana420@company.com
+421,Ange Ndayisaba,Female,2019-05-24,Sales,,2019-04-05,161704.14,16.0,,ange.ndayisaba421@company.com
+422,Chantal Uwimana,Female,2019-06-07,Security,Admin,2021-06-12,898790.36,20.0,Musanze,chantal.uwimana422@company.com
+423,Jeanne Ndayisaba,Female,2009-09-25,Stock Clerk,Sales,2022-09-08,783572.89,18.0,,jeanne.ndayisaba423@company.com
+424,Marie Ndayisaba,,1999-04-20,Security,,2018-05-02,1082056.92,31.0,,marie.ndayisaba424@company.com
+425,Jean Uwayezu,Male,1995-07-05,Security,Admin,2023-09-06,888658.39,31.0,Huye,jean.uwayezu425@company.com
+426,Samuel Nsengiyumva,Male,1997-09-03,Sales,,2018-12-18,693984.33,28.0,Huye,samuel.nsengiyumva426@company.com
+427,Theoneste Nsengiyumva,Male,2023-08-23,Cashier,Admin,2019-05-13,249970.23,18.0,Musanze,theoneste.nsengiyumva427@company.com
+428,Ange Niyonsenga,Female,1993-01-02,Manager,Admin,2022-03-04,223003.47,21.0,,ange.niyonsenga428@company.com
+429,Jeanne Hakizimana,Female,2010-05-26,Stock Clerk,Inventory,2019-06-07,1018934.39,,,jeanne.hakizimana429@company.com
+430,Eric Uwayezu,Male,2022-09-06,Manager,Sales,2023-02-27,1188247.34,19.0,Huye,eric.uwayezu430company.com
+431,Daniel Bizimana,Male,2002-01-16,Sales,,2021-04-17,69228.91,20.0,Huye,daniel.bizimana431@company.com
+432,Chantal Ndayisaba,Female,1995-05-22,Cashier,Sales,2018-12-29,71925.9,,Huye,chantal.ndayisaba432@company.com
+433,jean hakizimana,,2005-06-26,Security,Sales,2019-08-23,304513.01,20.0,Huye,jean.hakizimana433@company.com
+434,Eric Nsengiyumva,Male,1996-01-25,Sales,Admin,2020-05-07,359059.45,19.0,Kigali,eric.nsengiyumva434@company.com
+435,Marie Bizimana,Female,1995-12-20,SALES,Sales,2022-01-13,104390.16,16.0,Kigali,marie.bizimana435@company.com
+436,Alex Rukundo,Male,1993-11-04,Manager,Sales,2020-03-04,66384.54,29.0,Huye,alex.rukundo436@company.com
+437,Theoneste Rukundo,,1996-11-12,Manager,Sales,2021-11-03,948377.27,15.0,Musanze,theoneste.rukundo437@company.com
+438,Eric Rukundo,Male,2007-01-27,CASHIER,Admin,2021-04-06,135476.16,23.0,Musanze,eric.rukundo438@company.com
+439,Samuel Mukamana,,2016-02-07,Manager,,2020-07-22,735532.88,27.0,Huye,samuel.mukamana439@company.com
+440,Patrick Ndayisaba,,1995-02-15,Sales,Inventory,2018-12-08,1028020.11,22.0,Musanze,patrick.ndayisaba440@company.com
+441,fabrice uwayezu,Male,2013-01-16,Manager,Sales,2018-04-23,,20.0,,fabrice.uwayezu441@company.com
+442,Jean Mukamana,,2016-04-11,Sales,Admin,2018-04-16,959521.3,31.0,Huye,jean.mukamana442@company.com
+443,Alice Uwimana,,2010-09-05,Manager,,2023-06-07,868418.73,20.0,,alice.uwimana443@company.com
+444,Theoneste Bizimana,Male,2004-02-02,Stock Clerk,,2019-04-27,672436.73,26.0,Huye,theoneste.bizimana444@company.com
+445,Chantal Nkurunziza,,2022-02-10,Cashier,Admin,2018-12-03,524625.22,26.0,,chantal.nkurunziza445@company.com
+446,Theoneste Rukundo,Male,2005-05-19,Sales,Sales,2018-07-02,1001675.58,20.0,Huye,theoneste.rukundo446@company.com
+447,Fabrice Hakizimana,Male,2022-09-30,Sales,Sales,2021-11-09,316001.84,30.0,Huye,fabrice.hakizimana447@company.com
+448,Alice Ndayisaba,,2000-07-17,Manager,Sales,2020-07-20,159788.94,,Musanze,alice.ndayisaba448@company.com
+449,Daniel Hakizimana,Male,2004-01-05,Sales,,2018-07-27,1084192.8,23.0,Huye,daniel.hakizimana449@company.com
+450,Daniel Hakizimana,,1992-11-22,Sales,Admin,2023-06-09,72315.21,22.0,Kigali,daniel.hakizimana450@company.com
+451,Jeanne Nsengiyumva,Female,1994-11-18,Sales,Inventory,2020-10-13,615712.68,18.0,Musanze,jeanne.nsengiyumva451@company.com
+452,Aline Niyonsenga,Female,2010-06-07,Stock Clerk,Inventory,2021-11-23,408051.85,31.0,Musanze,aline.niyonsenga452@company.com
+453,Fabrice Mukamana,Male,2013-11-12,Manager,Inventory,2023-05-02,489787.32,31.0,Musanze,fabrice.mukamana453@company.com
+454,Fabrice Nkurunziza,Male,1999-12-17,Security,Inventory,2022-03-10,810631.73,18.0,Huye,fabrice.nkurunziza454@company.com
+455,Marie Mukamana,Female,2013-05-16,Stock Clerk,,2021-04-02,831777.62,25.0,Kigali,marie.mukamana455@company.com
+456,Josiane Uwimana,,2016-01-01,Sales,,2021-03-20,565439.74,30.0,,josiane.uwimana456@company.com
+457,aline niyonsenga,Female,2019-06-16,Manager,Sales,2021-01-23,571031.59,28.0,Huye,aline.niyonsenga457@company.com
+458,Ange Nsengiyumva,,2013-08-17,Cashier,,2020-01-19,1094385.73,23.0,Huye,ange.nsengiyumva458@company.com
+459,Fabrice Nsengiyumva,Male,2017-05-19,Cashier,Sales,2023-03-01,1087187.26,21.0,Huye,fabrice.nsengiyumva459@company.com
+460,Theoneste Uwimana,,2016-12-01,Security,Admin,2019-10-23,1180214.04,26.0,Kigali,theoneste.uwimana460@company.com
+461,Solange Mukamana,,2008-01-09,Manager,Admin,2022-05-29,994875.08,31.0,,solange.mukamana461@company.com
+462,Emmanuel Niyonsenga,Male,2008-03-19,Manager,Inventory,2023-01-09,299371.43,26.0,Huye,emmanuel.niyonsenga462@company.com
+463,Alex Bizimana,,2021-11-24,Manager,Inventory,2022-12-04,1008772.81,24.0,Huye,alex.bizimana463@company.com
+464,Josiane Bizimana,Female,2008-10-09,Sales,Inventory,2018-04-16,488241.18,25.0,,josiane.bizimana464@company.com
+465,ange uwimana,Female,2005-07-03,Manager,Inventory,2021-08-25,395052.27,27.0,,ange.uwimana465company.com
+466,theoneste nkurunziza,Male,2018-04-25,Sales,Sales,2021-01-30,764320.19,30.0,Kigali,theoneste.nkurunziza466@company.com
+467,Claire Niyonsenga,Female,2016-04-22,Manager,Admin,2022-12-02,499470.76,17.0,Kigali,claire.niyonsenga467@company.com
+468,Ange Niyonsenga,Female,2007-09-26,Cashier,Admin,2023-04-03,1176374.89,17.0,Musanze,ange.niyonsenga468@company.com
+469,Theoneste Niyonsenga,,2001-12-07,Security,Admin,2021-10-14,724262.31,18.0,,theoneste.niyonsenga469@company.com
+470,Emmanuel Mukamana,,2018-10-31,Sales,Admin,2021-01-13,162735.8,19.0,,emmanuel.mukamana470@company.com
+471,chantal nsengiyumva,,2010-04-19,Manager,Sales,2020-03-12,221495.0,19.0,Kigali,chantal.nsengiyumva471@company.com
+472,Chantal Nkurunziza,Female,1992-04-18,Sales,Sales,2019-08-31,654123.19,21.0,Musanze,chantal.nkurunziza472@company.com
+473,Solange Bizimana,,1998-11-14,Security,Sales,2021-03-09,635777.52,28.0,,solange.bizimana473@company.com
+474,Josiane Hakizimana,,2009-05-30,Sales,Inventory,2021-09-28,725465.9,19.0,Musanze,josiane.hakizimana474@company.com
+475,Ange Ndayisaba,Female,2021-09-10,Sales,Inventory,2023-04-04,609078.95,18.0,,ange.ndayisaba475@company.com
+476,Daniel Nsengiyumva,Male,2019-10-09,STOCK CLERK,Inventory,2020-05-29,477039.84,30.0,Musanze,daniel.nsengiyumva476@company.com
+477,Ange Hakizimana,Female,2018-04-16,Stock Clerk,Sales,2020-11-22,107852.69,30.0,,ange.hakizimana477@company.com
+478,Daniel Bizimana,Male,2021-11-29,Security,Sales,2021-12-14,794584.14,15.0,Kigali,daniel.bizimana478@company.com
+479,Marie Hakizimana,Female,2009-07-27,Sales,,2022-01-21,199909.28,18.0,Kigali,marie.hakizimana479@company.com
+480,Marie Bizimana,Female,2001-06-28,Stock Clerk,Inventory,2018-04-25,538538.24,26.0,Kigali,marie.bizimana480@company.com
+481,Alex Bizimana,,2015-02-28,Sales,Inventory,2019-06-13,423702.39,25.0,,alex.bizimana481@company.com
+482,Aline Hakizimana,Female,2008-12-10,STOCK CLERK,Inventory,2018-05-28,979256.74,18.0,,aline.hakizimana482@company.com
+483,Ange Mukamana,Female,1999-12-07,MANAGER,Inventory,2023-07-28,617093.56,31.0,,ange.mukamana483company.com
+484,Alice Nkurunziza,Female,1996-03-20,Stock Clerk,,2022-02-24,712104.01,17.0,Huye,alice.nkurunziza484@company.com
+485,Claude Nkurunziza,,2018-10-28,Stock Clerk,Sales,2021-06-30,509848.43,31.0,,claude.nkurunziza485@company.com
+486,Theoneste Nsengiyumva,,2019-12-22,Manager,Sales,2020-07-16,587505.31,17.0,,theoneste.nsengiyumva486@company.com
+487,Sandrine Uwimana,,2012-04-10,Stock Clerk,Sales,2020-01-11,243709.52,23.0,Musanze,sandrine.uwimana487@company.com
+488,Chantal Uwayezu,Female,1999-10-28,Manager,Admin,2020-06-15,132401.73,18.0,Huye,chantal.uwayezu488@company.com
+489,Daniel Uwimana,Male,1992-06-17,Sales,Sales,2023-07-30,723932.35,19.0,Musanze,daniel.uwimana489@company.com
+490,Patrick Bizimana,Male,2011-06-29,Manager,Inventory,2023-06-12,97383.99,28.0,,patrick.bizimana490@company.com
+491,Claire Nsengiyumva,Female,2004-02-09,Stock Clerk,Inventory,2019-07-28,707882.07,26.0,Huye,claire.nsengiyumva491@company.com
+492,Claude Mukamana,Male,2005-05-01,Stock Clerk,Admin,2021-10-27,395727.12,19.0,Kigali,claude.mukamana492@company.com
+493,Jean Uwimana,,2004-10-23,Cashier,Sales,2023-06-24,177895.05,25.0,Musanze,jean.uwimana493@company.com
+494,Alice Bizimana,Female,2012-03-15,Stock Clerk,,2022-11-03,1169045.02,16.0,Huye,alice.bizimana494@company.com
+495,Alice Rukundo,Female,2016-04-05,Sales,Admin,2021-09-09,486940.41,24.0,Musanze,alice.rukundo495@company.com
+496,Eric Mukamana,Male,2020-03-19,Cashier,Admin,2020-06-06,144947.02,19.0,,eric.mukamana496@company.com
+497,Jeanne Niyonsenga,,2021-05-12,Stock Clerk,Sales,2021-10-26,324000.98,27.0,Musanze,jeanne.niyonsenga497@company.com
+498,Theoneste Niyonsenga,Male,2001-09-18,Cashier,Admin,2018-07-28,571833.3,25.0,Huye,theoneste.niyonsenga498@company.com
+499,Jeanne Nkurunziza,,2010-02-22,Sales,,2020-07-07,406982.88,16.0,,jeanne.nkurunziza499@company.com
+500,Samuel Rukundo,,1998-09-24,Sales,Admin,2019-08-12,563619.01,29.0,Musanze,samuel.rukundo500@company.com
+501,Sandrine Uwayezu,Female,1997-01-26,Cashier,Admin,2023-08-26,248479.43,27.0,Musanze,sandrine.uwayezu501@company.com
+502,Aline Uwimana,Female,1998-10-09,Cashier,Admin,2023-01-15,626980.52,19.0,Huye,aline.uwimana502@company.com
+503,Samuel Bizimana,Male,2014-07-21,Stock Clerk,,2019-01-15,124896.38,25.0,Kigali,samuel.bizimana503@company.com
+504,Alex Nkurunziza,,2001-01-21,Sales,Inventory,2019-02-14,813323.92,27.0,Kigali,alex.nkurunziza504@company.com
+505,Aline Ndayisaba,Female,2012-04-02,Security,Sales,2019-03-16,718348.93,15.0,Huye,aline.ndayisaba505@company.com
+506,Patrick Ndayisaba,Male,1999-02-23,Manager,Admin,2022-12-25,670800.4,23.0,Musanze,patrick.ndayisaba506company.com
+507,Jean Hakizimana,,2017-05-26,Stock Clerk,Admin,2020-05-15,611745.42,17.0,Kigali,jean.hakizimana507company.com
+508,Ange Hakizimana,Female,1997-10-08,Sales,,2021-01-11,962041.29,22.0,Huye,ange.hakizimana508@company.com
+509,alex bizimana,Male,2023-11-25,Stock Clerk,Admin,2020-09-08,1053257.49,,Musanze,alex.bizimana509@company.com
+510,Theoneste Bizimana,Male,2002-07-17,Cashier,,2021-10-18,414443.05,27.0,Kigali,theoneste.bizimana510@company.com
+511,Claire Ndayisaba,Female,2015-05-25,Manager,Sales,2020-06-03,342045.56,15.0,Huye,claire.ndayisaba511@company.com
+512,Sandrine Nkurunziza,Female,2018-07-06,Manager,Inventory,2022-09-27,893244.77,22.0,Musanze,sandrine.nkurunziza512@company.com
+513,Daniel Uwayezu,Male,2024-04-12,Cashier,Admin,2020-02-23,1015114.32,16.0,Huye,daniel.uwayezu513@company.com
+514,Ange Rukundo,,2009-08-28,Manager,,2018-05-05,,15.0,Kigali,ange.rukundo514@company.com
+515,Aline Niyonsenga,Female,2013-06-17,Manager,Sales,2019-07-10,880806.26,20.0,Musanze,aline.niyonsenga515@company.com
+516,Theoneste Ndayisaba,Male,2014-07-20,Cashier,Inventory,2021-09-20,89012.3,23.0,Musanze,theoneste.ndayisaba516@company.com
+517,Jean Uwimana,,2004-06-21,Sales,,2023-06-17,93079.23,20.0,Huye,jean.uwimana517@company.com
+518,Jeanne Uwayezu,Female,2004-04-12,Cashier,Admin,2020-11-28,854156.17,26.0,Huye,jeanne.uwayezu518@company.com
+519,Alex Uwimana,Male,2000-12-25,Stock Clerk,Inventory,2020-12-30,641920.92,29.0,,alex.uwimana519@company.com
+520,Fabrice Uwayezu,Male,2014-12-03,Stock Clerk,Admin,2018-07-18,751195.82,31.0,Musanze,fabrice.uwayezu520@company.com
+521,Alice Hakizimana,Female,2012-10-06,Cashier,,2021-01-22,,28.0,Kigali,alice.hakizimana521@company.com
+522,Solange Hakizimana,,1993-07-30,Sales,,2022-03-01,1058061.99,16.0,Kigali,solange.hakizimana522@company.com
+523,Chantal Nkurunziza,Female,2009-03-07,Sales,Inventory,2021-01-31,249725.84,29.0,Kigali,chantal.nkurunziza523@company.com
+524,Eric Rukundo,Male,2019-03-08,Stock Clerk,,2018-04-29,222934.71,19.0,Kigali,eric.rukundo524@company.com
+525,Alex Ndayisaba,,2016-07-04,Cashier,Admin,2022-01-17,1120537.96,21.0,Musanze,alex.ndayisaba525@company.com
+526,Jean Niyonsenga,Male,1996-03-01,Cashier,Inventory,2018-08-03,146843.36,20.0,Kigali,jean.niyonsenga526@company.com
+527,Alice Niyonsenga,Female,1994-05-09,Sales,Sales,2020-02-26,686415.04,28.0,,alice.niyonsenga527@company.com
+528,Solange Nkurunziza,Female,2011-10-15,Cashier,Inventory,2023-04-24,582144.76,28.0,Musanze,solange.nkurunziza528@company.com
+529,Marie Hakizimana,Female,2019-09-18,Cashier,Admin,2019-01-04,290568.01,16.0,Musanze,marie.hakizimana529@company.com
+530,Samuel Nsengiyumva,Male,2022-06-22,Stock Clerk,Sales,2023-02-12,711247.31,25.0,,samuel.nsengiyumva530@company.com
+531,Theoneste Uwayezu,,2008-08-15,Stock Clerk,Inventory,2019-08-29,366573.26,16.0,Musanze,theoneste.uwayezu531@company.com
+532,Alex Rukundo,,2018-11-29,Manager,Inventory,2023-08-17,1028446.77,25.0,Kigali,alex.rukundo532@company.com
+533,Claude Ndayisaba,Male,2004-02-26,Cashier,Admin,2022-11-23,58738.22,,,claude.ndayisaba533@company.com
+534,Solange Rukundo,Female,2022-12-19,Manager,Admin,2018-08-23,429269.77,16.0,,solange.rukundo534company.com
+535,Chantal Hakizimana,Female,2017-01-03,Cashier,Inventory,2021-10-30,210259.72,31.0,Musanze,chantal.hakizimana535@company.com
+536,Samuel Hakizimana,Male,2018-07-07,Stock Clerk,Inventory,2020-09-20,639639.02,26.0,,samuel.hakizimana536@company.com
+537,Josiane Uwimana,Female,2008-05-21,CASHIER,Sales,2018-06-08,587928.41,28.0,,josiane.uwimana537@company.com
+538,Aline Hakizimana,Female,1997-07-16,Security,Inventory,2020-06-01,425737.23,24.0,Huye,aline.hakizimana538@company.com
+539,Marie Bizimana,Female,2020-07-10,Manager,Admin,2022-10-06,719918.29,25.0,,marie.bizimana539@company.com
+540,Sandrine Rukundo,,2021-12-17,MANAGER,Sales,2018-07-04,295597.01,16.0,Kigali,sandrine.rukundo540@company.com
+541,Patrick Nkurunziza,Male,2016-11-14,Cashier,Sales,2022-05-30,1147547.16,28.0,,patrick.nkurunziza541@company.com
+542,daniel uwayezu,Male,2022-09-06,Stock Clerk,Inventory,2020-09-20,810342.92,,Musanze,daniel.uwayezu542@company.com
+543,Claude Ndayisaba,,1993-01-03,STOCK CLERK,Inventory,2019-05-16,240646.58,16.0,,claude.ndayisaba543@company.com
+544,Daniel Uwimana,,2001-09-29,Manager,Admin,2021-07-05,915114.68,17.0,Musanze,daniel.uwimana544@company.com
+545,claude hakizimana,,1992-09-24,Stock Clerk,,2022-08-06,222404.74,,Huye,claude.hakizimana545@company.com
+546,Patrick Hakizimana,,1998-11-12,Cashier,Admin,2020-09-01,628986.73,,,patrick.hakizimana546@company.com
+547,Josiane Mukamana,Female,2001-10-04,Sales,Sales,2022-07-13,1128133.53,,Musanze,josiane.mukamana547@company.com
+548,Fabrice Mukamana,Male,2024-04-17,Cashier,,2018-06-10,517603.09,,,fabrice.mukamana548@company.com
+549,alex bizimana,Male,2020-07-16,Cashier,Inventory,2019-09-17,234867.93,31.0,,alex.bizimana549@company.com
+550,Aline Ndayisaba,Female,2014-03-13,Security,Admin,2018-11-18,1099420.72,26.0,Huye,aline.ndayisaba550@company.com
+551,Daniel Hakizimana,Male,2006-09-04,Security,Sales,2019-02-21,963652.2,19.0,,daniel.hakizimana551@company.com
+552,Samuel Hakizimana,,2024-08-25,Security,Admin,2023-02-18,,16.0,,samuel.hakizimana552@company.com
+553,Samuel Mukamana,,2024-09-20,Cashier,Inventory,2020-08-01,794708.42,19.0,,samuel.mukamana553@company.com
+554,Samuel Hakizimana,Male,2000-10-24,Stock Clerk,Inventory,2018-09-22,494294.8,17.0,,samuel.hakizimana554@company.com
+555,Jean Rukundo,Male,2001-12-24,Sales,Admin,2019-08-31,761418.53,29.0,Musanze,jean.rukundo555@company.com
+556,Sandrine Niyonsenga,Female,2022-01-19,Cashier,Admin,2020-09-24,275750.66,15.0,Kigali,sandrine.niyonsenga556@company.com
+557,Daniel Rukundo,Male,2016-06-18,SECURITY,Sales,2020-06-28,239983.5,16.0,,daniel.rukundo557@company.com
+558,Josiane Uwimana,,2004-08-06,Manager,Sales,2020-05-06,367507.98,29.0,Musanze,josiane.uwimana558@company.com
+559,Theoneste Nsengiyumva,Male,2017-10-20,Sales,,2022-09-12,258579.01,,Kigali,theoneste.nsengiyumva559@company.com
+560,Eric Hakizimana,Male,2009-11-08,Sales,Sales,2020-08-16,707447.61,15.0,,eric.hakizimana560@company.com
+561,Emmanuel Mukamana,Male,2018-10-11,Stock Clerk,,2020-08-07,1165940.58,31.0,,emmanuel.mukamana561@company.com
+562,Chantal Nkurunziza,,2006-06-26,Stock Clerk,,2023-04-17,1135014.39,28.0,Huye,chantal.nkurunziza562@company.com
+563,Eric Niyonsenga,Male,2005-11-29,Sales,Sales,2021-07-26,721362.69,22.0,Kigali,eric.niyonsenga563@company.com
+564,Theoneste Niyonsenga,Male,1992-02-25,Security,,2022-07-16,309510.99,27.0,Huye,theoneste.niyonsenga564@company.com
+565,Alice Nkurunziza,,1998-11-02,Security,,2021-01-27,743158.55,26.0,Kigali,alice.nkurunziza565@company.com
+566,eric uwayezu,,2021-03-09,SALES,Sales,2018-04-21,1143034.2,23.0,Huye,eric.uwayezu566company.com
+567,Theoneste Bizimana,Male,2018-11-26,Sales,Sales,2018-04-25,190227.81,23.0,,theoneste.bizimana567@company.com
+568,Marie Nkurunziza,Female,2004-02-02,Manager,Inventory,2021-01-10,1091289.59,28.0,Huye,marie.nkurunziza568@company.com
+569,Eric Hakizimana,Male,2021-11-13,Cashier,Admin,2022-10-24,1143701.2,28.0,,eric.hakizimana569@company.com
+570,Samuel Nsengiyumva,,2011-03-07,Cashier,Admin,2020-04-17,137057.37,25.0,Kigali,samuel.nsengiyumva570@company.com
+571,Alice Bizimana,Female,2013-11-19,Stock Clerk,Inventory,2018-10-21,49315.93,26.0,Kigali,alice.bizimana571@company.com
+572,Aline Nkurunziza,Female,2014-12-13,Stock Clerk,Sales,2019-12-22,136968.61,19.0,Kigali,aline.nkurunziza572@company.com
+573,Chantal Niyonsenga,Female,2010-10-05,Cashier,Sales,2020-09-20,301739.61,23.0,Kigali,chantal.niyonsenga573@company.com
+574,Fabrice Uwayezu,,2010-11-26,Sales,,2020-04-09,291076.66,17.0,Kigali,fabrice.uwayezu574@company.com
+575,Eric Nkurunziza,Male,2021-07-05,Manager,Inventory,2021-07-25,1019077.9,23.0,,eric.nkurunziza575@company.com
+576,Theoneste Bizimana,Male,2018-07-11,Cashier,Sales,2020-01-28,1114093.21,21.0,,theoneste.bizimana576@company.com
+577,Fabrice Mukamana,,2023-01-02,Manager,,2020-05-23,751579.71,28.0,Huye,fabrice.mukamana577@company.com
+578,Aline Niyonsenga,Female,2020-10-25,Stock Clerk,Sales,2020-12-28,642085.96,24.0,,aline.niyonsenga578@company.com
+579,Daniel Nsengiyumva,Male,2005-12-07,Stock Clerk,Inventory,2023-01-14,780335.74,15.0,Musanze,daniel.nsengiyumva579@company.com
+580,Fabrice Nkurunziza,Male,2002-09-16,Manager,Inventory,2022-07-09,484740.64,31.0,Kigali,fabrice.nkurunziza580@company.com
+581,Emmanuel Nsengiyumva,Male,2020-12-22,Cashier,Admin,2021-08-02,140316.79,28.0,,emmanuel.nsengiyumva581@company.com
+582,Chantal Mukamana,Female,2021-04-26,Security,,2018-05-19,74193.79,22.0,,chantal.mukamana582@company.com
+583,Sandrine Rukundo,Female,1993-09-01,Stock Clerk,Inventory,2021-08-01,587092.34,,,sandrine.rukundo583@company.com
+584,Jeanne Mukamana,Female,2003-09-05,Cashier,,2020-05-11,731281.82,18.0,Kigali,jeanne.mukamana584@company.com
+585,Theoneste Bizimana,,2014-11-05,Cashier,Inventory,2018-07-27,989037.93,28.0,Huye,theoneste.bizimana585@company.com
+586,Claire Nsengiyumva,Female,2006-01-13,Security,,2022-01-16,425041.55,19.0,,claire.nsengiyumva586@company.com
+587,Claude Niyonsenga,Male,1996-09-01,Security,,2020-01-07,290050.04,18.0,Kigali,claude.niyonsenga587@company.com
+588,Josiane Mukamana,Female,2002-11-15,Sales,Inventory,2020-05-04,764213.12,23.0,,josiane.mukamana588@company.com
+589,Aline Hakizimana,,2005-11-11,Sales,Inventory,2023-03-23,249856.57,25.0,Kigali,aline.hakizimana589@company.com
+590,Alex Rukundo,,1999-06-11,SECURITY,,2023-01-27,559505.2,25.0,Huye,alex.rukundo590@company.com
+591,Chantal Nsengiyumva,Female,2007-07-12,Stock Clerk,,2022-07-29,879205.84,17.0,Kigali,chantal.nsengiyumva591@company.com
+592,Fabrice Uwayezu,Male,2006-10-23,Stock Clerk,Inventory,2018-09-08,358801.91,27.0,Kigali,fabrice.uwayezu592@company.com
+593,Claude Uwimana,Male,2005-02-21,Manager,Sales,2018-06-10,271843.43,,,claude.uwimana593@company.com
+594,Daniel Ndayisaba,Male,2017-02-16,Manager,Inventory,2021-03-22,909159.97,29.0,Huye,daniel.ndayisaba594@company.com
+595,Chantal Uwimana,Female,2024-01-28,Manager,Sales,2022-01-09,949825.49,26.0,,chantal.uwimana595@company.com
+596,Ange Rukundo,,2011-06-29,Manager,Inventory,2018-11-30,1114520.91,28.0,Kigali,ange.rukundo596@company.com
+597,Patrick Bizimana,,1993-10-15,Cashier,Inventory,2021-11-11,375858.57,29.0,Huye,patrick.bizimana597@company.com
+598,Daniel Hakizimana,Male,2000-07-19,Security,,2020-04-27,742593.98,30.0,Kigali,daniel.hakizimana598@company.com
+599,Claire Uwayezu,Female,1993-06-03,Security,Sales,2023-08-21,331875.52,,Kigali,claire.uwayezu599@company.com
+600,Ange Bizimana,Female,1993-02-01,Cashier,,2021-01-21,160017.23,16.0,Musanze,ange.bizimana600@company.com
+601,Alice Nsengiyumva,Female,2016-02-06,Stock Clerk,,2022-11-27,163690.92,30.0,Musanze,alice.nsengiyumva601@company.com
+602,Chantal Nkurunziza,Female,2013-03-18,Cashier,,2020-02-28,528914.68,18.0,,chantal.nkurunziza602@company.com
+603,Emmanuel Nsengiyumva,Male,1992-04-06,Cashier,,2019-02-04,1112422.67,29.0,,emmanuel.nsengiyumva603@company.com
+604,claire uwayezu,Female,2002-04-29,Manager,Inventory,2021-10-22,350371.73,30.0,,claire.uwayezu604@company.com
+605,Claire Uwimana,Female,2013-11-09,Stock Clerk,Admin,2020-03-03,641107.22,23.0,,claire.uwimana605@company.com
+606,Daniel Nkurunziza,Male,1994-06-03,Cashier,Sales,2019-06-02,980781.61,26.0,,daniel.nkurunziza606@company.com
+607,Jeanne Uwayezu,Female,2016-09-08,Cashier,Inventory,2019-06-02,446450.55,23.0,Huye,jeanne.uwayezu607@company.com
+608,Jean Niyonsenga,Male,2010-02-04,Stock Clerk,,2020-07-06,751779.95,29.0,Kigali,jean.niyonsenga608@company.com
+609,Ange Rukundo,Female,2016-12-29,Cashier,Admin,2020-07-21,940938.6,28.0,Kigali,ange.rukundo609@company.com
+610,Claire Nkurunziza,,2004-06-19,Cashier,Admin,2018-04-05,833064.55,20.0,Huye,claire.nkurunziza610@company.com
+611,Aline Hakizimana,Female,2007-01-21,Manager,,2021-03-14,421247.97,21.0,,aline.hakizimana611@company.com
+612,Alex Ndayisaba,Male,2018-02-23,Sales,Sales,2019-03-04,858751.24,16.0,Musanze,alex.ndayisaba612@company.com
+613,Jean Nsengiyumva,Male,1997-03-02,Stock Clerk,Sales,2019-08-28,614686.44,29.0,Musanze,jean.nsengiyumva613@company.com
+614,Eric Hakizimana,Male,2009-07-11,Security,Inventory,2021-12-16,899846.8,26.0,Musanze,eric.hakizimana614company.com
+615,Claire Niyonsenga,Female,1993-05-24,SECURITY,Inventory,2023-04-16,1197979.14,29.0,Huye,claire.niyonsenga615@company.com
+616,Daniel Nsengiyumva,Male,2011-09-02,STOCK CLERK,,2023-06-23,561649.46,29.0,Huye,daniel.nsengiyumva616@company.com
+617,Samuel Hakizimana,Male,2024-05-14,Sales,Admin,2020-04-20,790421.28,28.0,Kigali,samuel.hakizimana617@company.com
+618,Chantal Mukamana,,2007-07-18,Security,Sales,2020-10-01,857190.66,18.0,,chantal.mukamana618@company.com
+619,Theoneste Nkurunziza,,2002-11-28,Cashier,Admin,2022-04-28,1174598.87,19.0,Huye,theoneste.nkurunziza619@company.com
+620,Sandrine Bizimana,Female,2018-04-17,Sales,Sales,2021-09-10,687675.5,,,sandrine.bizimana620@company.com
+621,alex niyonsenga,,2015-09-22,Cashier,Inventory,2018-08-20,255438.07,16.0,Musanze,alex.niyonsenga621@company.com
+622,daniel mukamana,Male,2014-07-11,Security,Sales,2018-06-08,435748.11,16.0,Huye,daniel.mukamana622@company.com
+623,Sandrine Rukundo,,2002-06-17,Cashier,Inventory,2021-06-03,563491.87,18.0,Huye,sandrine.rukundo623@company.com
+624,Chantal Nkurunziza,,2000-04-29,Stock Clerk,,2018-05-02,284982.71,31.0,Musanze,chantal.nkurunziza624@company.com
+625,Alex Rukundo,Male,1993-08-08,Cashier,Sales,2019-12-13,1139167.95,17.0,Musanze,alex.rukundo625@company.com
+626,Sandrine Rukundo,,2003-02-24,Security,Admin,2018-11-07,49052.88,20.0,,sandrine.rukundo626@company.com
+627,Samuel Niyonsenga,Male,1992-04-07,Stock Clerk,,2022-07-12,724654.59,28.0,Kigali,samuel.niyonsenga627@company.com
+628,Josiane Rukundo,,2003-03-01,Manager,,2021-11-30,1021791.6,19.0,,josiane.rukundo628@company.com
+629,Emmanuel Mukamana,,1994-09-16,Sales,,2021-10-03,58595.9,28.0,Huye,emmanuel.mukamana629@company.com
+630,Alex Nsengiyumva,,2012-02-10,Cashier,,2018-11-18,709482.87,18.0,Kigali,alex.nsengiyumva630@company.com
+631,Jean Nkurunziza,Male,1996-07-06,STOCK CLERK,Sales,2019-06-12,232482.43,19.0,Huye,jean.nkurunziza631@company.com
+632,samuel nsengiyumva,,2018-10-05,Sales,Inventory,2023-04-10,375481.12,19.0,Musanze,samuel.nsengiyumva632@company.com
+633,Aline Uwayezu,,2020-06-10,Security,Admin,2023-04-21,978870.65,19.0,Musanze,aline.uwayezu633@company.com
+634,Marie Ndayisaba,,1997-07-26,Stock Clerk,,2020-04-05,136404.62,21.0,Musanze,marie.ndayisaba634@company.com
+635,Eric Bizimana,Male,2014-06-17,Security,Inventory,2022-07-01,1114936.57,17.0,Kigali,eric.bizimana635@company.com
+636,Josiane Rukundo,Female,2016-04-13,Manager,,2018-10-23,612650.41,29.0,Kigali,josiane.rukundo636@company.com
+637,Claude Ndayisaba,Male,1998-11-22,Manager,,2023-05-23,1005681.45,17.0,Kigali,claude.ndayisaba637@company.com
+638,Sandrine Nsengiyumva,,2010-04-16,Manager,Sales,2022-07-25,124796.17,22.0,Musanze,sandrine.nsengiyumva638@company.com
+639,Theoneste Niyonsenga,Male,2007-12-03,Cashier,,2023-02-21,550739.78,23.0,Musanze,theoneste.niyonsenga639@company.com
+640,Chantal Nkurunziza,,1996-04-26,Stock Clerk,Admin,2018-03-21,628488.69,27.0,,chantal.nkurunziza640@company.com
+641,Claude Niyonsenga,,1993-07-19,Manager,Admin,2021-03-30,1161178.94,,Kigali,claude.niyonsenga641company.com
+642,josiane hakizimana,,2000-06-17,Manager,Inventory,2022-03-29,126477.32,25.0,Musanze,josiane.hakizimana642company.com
+643,Theoneste Niyonsenga,Male,2000-09-04,Sales,Sales,2021-11-30,532316.76,31.0,Musanze,theoneste.niyonsenga643@company.com
+644,Solange Nsengiyumva,Female,2004-02-29,Security,Inventory,2020-12-11,85374.34,31.0,,solange.nsengiyumva644@company.com
+645,Eric Nkurunziza,Male,2012-06-22,Sales,Admin,2021-07-28,703979.56,23.0,Musanze,eric.nkurunziza645@company.com
+646,Aline Bizimana,Female,2019-09-28,Cashier,Sales,2022-02-07,823563.11,31.0,Kigali,aline.bizimana646@company.com
+647,Theoneste Hakizimana,Male,2010-01-31,Cashier,Sales,2018-04-01,523786.87,29.0,Musanze,theoneste.hakizimana647@company.com
+648,Samuel Hakizimana,Male,2021-04-06,CASHIER,Admin,2018-04-28,597896.73,30.0,Huye,samuel.hakizimana648@company.com
+649,Sandrine Mukamana,Female,2022-04-14,Cashier,,2019-11-27,75317.24,20.0,Huye,sandrine.mukamana649@company.com
+650,Josiane Bizimana,Female,2000-11-26,Stock Clerk,Sales,2021-06-19,604577.35,19.0,Kigali,josiane.bizimana650@company.com
+651,Marie Niyonsenga,,2014-11-26,Sales,Sales,2022-11-23,558716.52,28.0,Huye,marie.niyonsenga651@company.com
+652,Ange Nkurunziza,,1999-05-29,Cashier,Inventory,2021-03-07,834787.0,19.0,Musanze,ange.nkurunziza652@company.com
+653,alex uwimana,Male,2009-05-19,Cashier,Sales,2019-07-08,1075219.79,23.0,Kigali,alex.uwimana653@company.com
+654,Jeanne Hakizimana,,1996-10-22,Stock Clerk,Admin,2019-10-10,1004340.71,25.0,Kigali,jeanne.hakizimana654@company.com
+655,Josiane Rukundo,,2024-08-16,Cashier,Sales,2021-11-09,1110343.0,29.0,Musanze,josiane.rukundo655@company.com
+656,Jeanne Uwimana,Female,2008-08-03,Manager,Sales,2023-02-10,,18.0,Kigali,jeanne.uwimana656@company.com
+657,Samuel Rukundo,Male,2019-04-07,Manager,Inventory,2019-01-29,534377.48,30.0,,samuel.rukundo657@company.com
+658,Daniel Nkurunziza,Male,2017-10-11,Security,Inventory,2021-11-12,88340.26,26.0,Huye,daniel.nkurunziza658@company.com
+659,Patrick Mukamana,,2022-07-30,Sales,Admin,2023-06-12,803118.44,,Huye,patrick.mukamana659@company.com
+660,Jean Uwayezu,Male,1993-11-01,Cashier,Sales,2022-12-16,83412.14,25.0,Musanze,jean.uwayezu660@company.com
+661,Daniel Mukamana,Male,2003-01-29,Stock Clerk,Sales,2020-07-05,1065063.43,30.0,Kigali,daniel.mukamana661@company.com
+662,Alex Bizimana,,2011-06-02,Sales,Inventory,2021-12-08,1160134.99,19.0,,alex.bizimana662@company.com
+663,Emmanuel Niyonsenga,,2011-12-20,Security,,2021-01-28,465847.57,22.0,,emmanuel.niyonsenga663@company.com
+664,Claude Ndayisaba,Male,1992-09-16,Security,Inventory,2019-02-28,641558.22,18.0,Musanze,claude.ndayisaba664@company.com
+665,Emmanuel Uwayezu,,1998-04-20,Sales,,2021-12-16,783715.5,16.0,Huye,emmanuel.uwayezu665@company.com
+666,Samuel Mukamana,Male,2004-10-17,Cashier,Sales,2022-01-16,690342.56,24.0,Musanze,samuel.mukamana666@company.com
+667,Josiane Hakizimana,Female,1994-01-06,Stock Clerk,Admin,2020-08-10,1003321.44,24.0,Kigali,josiane.hakizimana667@company.com
+668,Claude Nkurunziza,Male,2021-06-22,Stock Clerk,Sales,2021-04-17,417145.82,30.0,Huye,claude.nkurunziza668@company.com
+669,Patrick Uwimana,,1998-07-07,Sales,Sales,2021-03-14,726054.23,28.0,Huye,patrick.uwimana669@company.com
+670,Claire Nkurunziza,,2022-06-23,Manager,Inventory,2019-06-04,799250.82,24.0,Huye,claire.nkurunziza670@company.com
+671,Chantal Rukundo,Female,2024-03-18,MANAGER,Inventory,2020-01-20,,31.0,,chantal.rukundo671@company.com
+672,Eric Rukundo,,2002-02-13,Manager,Inventory,2020-04-11,1175045.26,30.0,Musanze,eric.rukundo672@company.com
+673,Daniel Nkurunziza,,2013-11-12,Security,Admin,2020-01-01,353519.44,21.0,Musanze,daniel.nkurunziza673@company.com
+674,Chantal Nkurunziza,Female,1997-07-14,Stock Clerk,Inventory,2023-05-14,883354.79,22.0,Huye,chantal.nkurunziza674@company.com
+675,alice nsengiyumva,Female,2019-02-15,Stock Clerk,,2019-02-18,782547.24,31.0,Huye,alice.nsengiyumva675@company.com
+676,Chantal Nkurunziza,Female,2022-01-25,Security,Sales,2022-03-11,891357.61,17.0,Musanze,chantal.nkurunziza676@company.com
+677,Jean Rukundo,,2008-04-06,Manager,Inventory,2020-04-18,611206.45,18.0,Kigali,jean.rukundo677@company.com
+678,Josiane Mukamana,Female,2000-10-19,Cashier,Inventory,2018-10-24,,30.0,Huye,josiane.mukamana678@company.com
+679,Theoneste Rukundo,Male,2010-10-08,Security,Admin,2020-12-26,,20.0,Kigali,theoneste.rukundo679@company.com
+680,Aline Bizimana,Female,2010-09-24,Stock Clerk,Inventory,2021-05-06,616463.14,19.0,Kigali,aline.bizimana680@company.com
+681,Alex Nkurunziza,Male,2002-10-18,Manager,Admin,2023-01-01,964950.38,26.0,,alex.nkurunziza681@company.com
+682,Samuel Nsengiyumva,Male,2024-03-06,Manager,,2020-09-24,903682.85,19.0,Huye,samuel.nsengiyumva682@company.com
+683,Josiane Uwimana,,2011-06-23,CASHIER,,2020-03-28,367578.99,25.0,Huye,josiane.uwimana683@company.com
+684,Josiane Mukamana,Female,2002-05-21,Security,Inventory,2021-10-03,81982.4,18.0,Kigali,josiane.mukamana684@company.com
+685,Claire Nsengiyumva,Female,2020-09-15,Security,Sales,2020-05-13,61717.06,31.0,Kigali,claire.nsengiyumva685@company.com
+686,Claire Nsengiyumva,,1995-04-05,Sales,,2019-10-28,200783.68,15.0,Musanze,claire.nsengiyumva686@company.com
+687,Fabrice Rukundo,Male,2009-03-10,Stock Clerk,Inventory,2020-03-25,122438.82,24.0,Musanze,fabrice.rukundo687@company.com
+688,Eric Ndayisaba,Male,2009-01-17,Cashier,Sales,2019-04-06,1098346.91,18.0,Kigali,eric.ndayisaba688@company.com
+689,Aline Ndayisaba,Female,2022-05-05,STOCK CLERK,Sales,2021-08-19,945563.39,19.0,Kigali,aline.ndayisaba689@company.com
+690,Ange Niyonsenga,,1998-08-01,Security,,2018-07-27,516955.74,19.0,Kigali,ange.niyonsenga690@company.com
+691,Daniel Uwayezu,,2004-02-13,Stock Clerk,Sales,2020-12-20,182289.23,15.0,Huye,daniel.uwayezu691@company.com
+692,Ange Niyonsenga,,2010-06-24,Security,Inventory,2021-01-31,993811.19,23.0,Huye,ange.niyonsenga692@company.com
+693,Marie Uwimana,Female,2015-10-18,Manager,Admin,2020-08-06,663212.17,26.0,Huye,marie.uwimana693@company.com
+694,Emmanuel Niyonsenga,,1993-08-12,Sales,,2023-02-24,324887.33,29.0,Huye,emmanuel.niyonsenga694@company.com
+695,Chantal Uwayezu,Female,2023-06-05,Stock Clerk,Inventory,2020-03-11,583962.6,23.0,,chantal.uwayezu695@company.com
+696,Alice Nsengiyumva,Female,1993-11-30,Sales,Sales,2018-05-28,774416.58,22.0,Musanze,alice.nsengiyumva696@company.com
+697,Chantal Uwayezu,Female,2013-11-15,Sales,Inventory,2021-02-13,466960.58,15.0,Musanze,chantal.uwayezu697@company.com
+698,Samuel Nkurunziza,Male,2003-01-14,Sales,Admin,2022-09-11,708411.83,19.0,Kigali,samuel.nkurunziza698@company.com
+699,Daniel Uwimana,Male,2001-05-22,Security,Admin,2021-01-30,280908.53,29.0,Huye,daniel.uwimana699@company.com
+700,Claude Mukamana,Male,2012-06-17,Manager,Inventory,2020-10-21,855957.11,18.0,Huye,claude.mukamana700@company.com
+701,Claude Rukundo,,2013-05-18,Security,,2022-11-16,,15.0,Musanze,claude.rukundo701@company.com
+702,Fabrice Niyonsenga,Male,2024-09-11,Sales,Sales,2022-08-08,776578.49,19.0,Kigali,fabrice.niyonsenga702@company.com
+703,Josiane Niyonsenga,Female,2015-02-11,Manager,Sales,2023-06-26,790714.27,24.0,,josiane.niyonsenga703@company.com
+704,Chantal Ndayisaba,Female,2001-12-04,Cashier,Inventory,2019-02-04,981460.99,20.0,Musanze,chantal.ndayisaba704@company.com
+705,Emmanuel Mukamana,Male,2010-11-19,Sales,Sales,2022-07-25,1121963.81,21.0,Musanze,emmanuel.mukamana705@company.com
+706,Chantal Ndayisaba,,2021-06-04,Security,Inventory,2018-05-06,304796.62,22.0,Kigali,chantal.ndayisaba706@company.com
+707,Ange Rukundo,Female,2017-03-28,Manager,,2022-02-04,751675.31,28.0,Kigali,ange.rukundo707@company.com
+708,Eric Mukamana,Male,1994-10-31,Security,,2022-09-21,1112169.08,28.0,Musanze,eric.mukamana708@company.com
+709,Theoneste Rukundo,,2005-10-07,Security,Inventory,2020-11-27,772486.47,19.0,Musanze,theoneste.rukundo709@company.com
+710,Emmanuel Hakizimana,Male,2009-09-29,Cashier,,2020-10-30,914279.6,19.0,Musanze,emmanuel.hakizimana710@company.com
+711,Jeanne Mukamana,Female,2003-04-03,Cashier,Inventory,2022-10-03,830766.97,15.0,Musanze,jeanne.mukamana711@company.com
+712,Jeanne Nkurunziza,,2024-08-04,CASHIER,Sales,2022-07-31,83855.76,30.0,Musanze,jeanne.nkurunziza712@company.com
+713,Sandrine Bizimana,Female,2019-09-29,Stock Clerk,Admin,2019-06-28,566178.94,18.0,Musanze,sandrine.bizimana713@company.com
+714,Samuel Uwimana,Male,2013-08-28,Stock Clerk,,2019-01-27,1116059.45,30.0,Kigali,samuel.uwimana714@company.com
+715,Jean Niyonsenga,Male,2013-09-22,Sales,Inventory,2020-10-12,592293.73,15.0,Huye,jean.niyonsenga715@company.com
+716,Solange Niyonsenga,Female,2014-09-28,Sales,Sales,2018-05-15,784074.97,27.0,,solange.niyonsenga716@company.com
+717,Sandrine Hakizimana,Female,2024-03-03,Sales,,2022-11-23,925388.96,22.0,Huye,sandrine.hakizimana717@company.com
+718,Solange Rukundo,Female,2007-03-08,Security,Sales,2023-09-04,348034.98,15.0,,solange.rukundo718@company.com
+719,Ange Mukamana,Female,2012-04-05,Security,Inventory,2018-12-17,1149367.77,28.0,,ange.mukamana719@company.com
+720,Aline Bizimana,,1993-06-04,Cashier,Admin,2020-05-05,718844.19,17.0,,aline.bizimana720@company.com
+721,Patrick Nkurunziza,,1994-01-13,Manager,Inventory,2020-08-06,482963.76,,Musanze,patrick.nkurunziza721@company.com
+722,Alice Hakizimana,Female,2005-09-16,Security,Inventory,2022-02-23,474558.75,19.0,Musanze,alice.hakizimana722@company.com
+723,Eric Nkurunziza,Male,1993-10-09,Sales,Sales,2019-05-07,1000999.82,15.0,Huye,eric.nkurunziza723@company.com
+724,Alex Uwimana,,2001-02-25,Security,,2021-07-22,1168100.43,15.0,Huye,alex.uwimana724@company.com
+725,Samuel Ndayisaba,Male,2001-07-07,Stock Clerk,Inventory,2023-02-14,186466.11,17.0,,samuel.ndayisaba725@company.com
+726,Patrick Nkurunziza,Male,1996-12-04,Manager,Inventory,2020-10-22,828632.28,26.0,,patrick.nkurunziza726@company.com
+727,theoneste nsengiyumva,Male,2015-05-16,Manager,Admin,2020-10-10,176369.1,21.0,Kigali,theoneste.nsengiyumva727@company.com
+728,Sandrine Mukamana,Female,2006-11-28,Stock Clerk,Admin,2020-07-08,508433.4,18.0,Huye,sandrine.mukamana728@company.com
+729,Alex Uwimana,Male,2024-06-22,Manager,Sales,2019-01-04,566851.37,15.0,Huye,alex.uwimana729@company.com
+730,Sandrine Rukundo,,2020-01-25,Manager,,2018-08-09,718660.16,19.0,Kigali,sandrine.rukundo730company.com
+731,Josiane Niyonsenga,Female,2004-09-18,Stock Clerk,Inventory,2020-08-23,418469.03,15.0,,josiane.niyonsenga731@company.com
+732,Josiane Mukamana,Female,2023-09-20,Sales,,2020-10-25,570553.48,28.0,,josiane.mukamana732@company.com
+733,Theoneste Mukamana,,2010-10-11,Manager,Sales,2022-10-28,643366.62,22.0,,theoneste.mukamana733@company.com
+734,Claire Mukamana,Female,2009-04-02,Cashier,Admin,2022-08-28,1082736.88,15.0,Huye,claire.mukamana734@company.com
+735,Chantal Niyonsenga,Female,1993-08-08,Cashier,Admin,2020-08-29,331379.42,21.0,,chantal.niyonsenga735@company.com
+736,Sandrine Rukundo,Female,1998-02-15,Sales,Admin,2020-05-24,205776.67,16.0,Musanze,sandrine.rukundo736@company.com
+737,Claire Niyonsenga,Female,2000-01-15,Stock Clerk,Inventory,2023-01-16,799194.87,22.0,Musanze,claire.niyonsenga737@company.com
+738,Marie Hakizimana,Female,2017-12-07,Sales,Inventory,2019-06-08,904119.25,24.0,Musanze,marie.hakizimana738@company.com
+739,Jeanne Mukamana,Female,2021-09-03,Sales,Inventory,2020-09-12,749217.84,15.0,Musanze,jeanne.mukamana739@company.com
+740,Jeanne Uwayezu,Female,1992-04-13,Sales,,2020-03-14,481608.12,26.0,Huye,jeanne.uwayezu740@company.com
+741,Eric Rukundo,Male,2013-12-29,Stock Clerk,Sales,2022-03-06,87839.17,15.0,Kigali,eric.rukundo741@company.com
+742,Aline Hakizimana,Female,2007-04-16,Stock Clerk,Sales,2019-09-01,527352.99,21.0,Musanze,aline.hakizimana742@company.com
+743,Daniel Uwayezu,Male,2020-06-08,Sales,Sales,2020-07-06,635305.49,21.0,Musanze,daniel.uwayezu743@company.com
+744,Emmanuel Mukamana,,2015-06-14,Sales,Sales,2021-08-01,1104013.95,15.0,Huye,emmanuel.mukamana744@company.com
+745,Fabrice Nsengiyumva,,2017-07-29,Stock Clerk,Inventory,2020-04-14,405354.78,30.0,Kigali,fabrice.nsengiyumva745@company.com
+746,aline uwayezu,Female,2002-01-06,Cashier,Sales,2023-07-22,,30.0,Huye,aline.uwayezu746@company.com
+747,Jeanne Uwimana,,2020-12-28,Stock Clerk,Admin,2022-07-27,62395.84,30.0,,jeanne.uwimana747@company.com
+748,Fabrice Bizimana,Male,2001-02-01,Stock Clerk,,2018-05-15,926381.1,25.0,Huye,fabrice.bizimana748@company.com
+749,Chantal Rukundo,Female,2022-03-22,Security,Sales,2019-10-19,737386.06,17.0,Kigali,chantal.rukundo749@company.com
+750,Solange Uwimana,,1999-12-19,Manager,Inventory,2020-03-13,1069978.94,25.0,Kigali,solange.uwimana750@company.com
+751,Aline Uwimana,,1999-01-07,Cashier,Admin,2018-10-26,780029.75,23.0,,aline.uwimana751@company.com
+752,Alice Niyonsenga,Female,2007-05-05,Sales,Sales,2019-02-24,,25.0,Musanze,alice.niyonsenga752@company.com
+753,Fabrice Nkurunziza,,2000-09-12,Security,Sales,2021-11-26,998398.85,18.0,Kigali,fabrice.nkurunziza753@company.com
+754,Claude Hakizimana,Male,2004-10-01,Cashier,Admin,2023-09-03,100883.93,26.0,Musanze,claude.hakizimana754@company.com
+755,daniel hakizimana,Male,2013-07-23,Security,Inventory,2019-09-06,683405.28,30.0,,daniel.hakizimana755@company.com
+756,Ange Hakizimana,Female,1999-05-20,Security,Inventory,2019-10-02,971273.26,26.0,,ange.hakizimana756@company.com
+757,Sandrine Mukamana,,2012-01-13,Cashier,Inventory,2021-12-28,138209.0,17.0,Kigali,sandrine.mukamana757@company.com
+758,Sandrine Uwayezu,Female,2020-06-13,Manager,,2019-08-16,1080935.83,15.0,Musanze,sandrine.uwayezu758@company.com
+759,Samuel Uwimana,,2006-08-09,Stock Clerk,Sales,2020-12-25,1058622.71,18.0,Huye,samuel.uwimana759@company.com
+760,Theoneste Niyonsenga,Male,2007-07-26,Security,Sales,2021-02-03,942683.23,,,theoneste.niyonsenga760@company.com
+761,Fabrice Nkurunziza,Male,2014-01-21,Security,Sales,2023-07-16,423943.52,21.0,Kigali,fabrice.nkurunziza761@company.com
+762,Jeanne Hakizimana,Female,2016-06-22,Manager,,2022-10-31,226847.95,19.0,Huye,jeanne.hakizimana762@company.com
+763,Aline Uwimana,Female,2021-11-14,STOCK CLERK,Inventory,2022-07-27,423340.64,28.0,,aline.uwimana763@company.com
+764,Emmanuel Hakizimana,Male,2017-06-25,Security,Admin,2021-10-12,597875.49,25.0,Huye,emmanuel.hakizimana764@company.com
+765,Jeanne Mukamana,Female,2009-05-15,Security,,2018-08-05,345395.73,,Musanze,jeanne.mukamana765@company.com
+766,Chantal Nsengiyumva,,2017-07-10,Stock Clerk,Sales,2021-03-11,183124.65,24.0,Huye,chantal.nsengiyumva766@company.com
+767,Aline Hakizimana,Female,2017-07-29,Manager,Sales,2021-06-03,,22.0,Musanze,aline.hakizimana767@company.com
+768,alice uwayezu,Female,2003-11-28,Manager,Admin,2018-12-17,539153.3,24.0,Huye,alice.uwayezu768@company.com
+769,Eric Nkurunziza,,2019-07-05,STOCK CLERK,Admin,2020-05-18,239934.47,19.0,Huye,eric.nkurunziza769@company.com
+770,Claire Mukamana,Female,2001-03-26,Stock Clerk,,2020-02-29,,24.0,Musanze,claire.mukamana770@company.com
+771,Claude Nsengiyumva,,2020-12-01,Cashier,Inventory,2020-08-15,291713.44,,,claude.nsengiyumva771@company.com
+772,Marie Hakizimana,Female,2021-08-05,Stock Clerk,,2023-02-01,980689.82,26.0,Musanze,marie.hakizimana772@company.com
+773,Theoneste Uwayezu,Male,2022-05-19,Stock Clerk,Inventory,2023-03-14,893706.2,24.0,Kigali,theoneste.uwayezu773company.com
+774,Alice Bizimana,Female,2001-10-12,Manager,,2020-10-07,499001.31,15.0,,alice.bizimana774@company.com
+775,Claire Uwimana,Female,2002-05-07,Sales,Inventory,2019-02-10,238267.84,26.0,,claire.uwimana775@company.com
+776,Jeanne Uwimana,Female,2018-09-18,Sales,Sales,2019-09-25,423661.07,27.0,Kigali,jeanne.uwimana776@company.com
+777,Eric Ndayisaba,Male,1996-07-23,Sales,Admin,2022-06-19,621995.14,21.0,,eric.ndayisaba777@company.com
+778,Patrick Uwimana,Male,2006-05-12,Security,Sales,2018-03-28,120585.26,28.0,Kigali,patrick.uwimana778@company.com
+779,Sandrine Bizimana,,2006-05-30,SALES,Admin,2022-07-25,760601.95,20.0,,sandrine.bizimana779@company.com
+780,Fabrice Nkurunziza,Male,2013-12-18,Sales,,2022-08-08,365890.49,19.0,Musanze,fabrice.nkurunziza780@company.com
+781,Patrick Ndayisaba,,1999-12-05,Security,Admin,2021-01-15,459645.15,30.0,Kigali,patrick.ndayisaba781@company.com
+782,Patrick Hakizimana,Male,2005-09-21,SALES,Sales,2019-09-11,455954.73,29.0,,patrick.hakizimana782@company.com
+783,Patrick Bizimana,,2022-08-24,Cashier,Sales,2021-02-23,685016.06,21.0,,patrick.bizimana783@company.com
+784,Claire Ndayisaba,,1994-08-19,Sales,Admin,2023-03-11,306844.64,15.0,Kigali,claire.ndayisaba784@company.com
+785,Sandrine Hakizimana,,2001-11-05,Sales,Admin,2021-02-10,1183359.34,18.0,,sandrine.hakizimana785@company.com
+786,Emmanuel Mukamana,,2004-05-17,Stock Clerk,Inventory,2020-12-16,942062.89,24.0,Huye,emmanuel.mukamana786@company.com
+787,Solange Hakizimana,,2000-11-08,Manager,Admin,2019-10-09,393823.31,27.0,Musanze,solange.hakizimana787@company.com
+788,Ange Ndayisaba,Female,2014-09-27,Sales,Sales,2018-11-28,197816.75,18.0,Musanze,ange.ndayisaba788@company.com
+789,Ange Ndayisaba,Female,2017-12-24,Manager,Sales,2018-07-30,385631.42,23.0,Musanze,ange.ndayisaba789@company.com
+790,Aline Mukamana,,1997-01-17,CASHIER,Sales,2019-09-21,82183.72,30.0,,aline.mukamana790@company.com
+791,Claire Hakizimana,Female,2014-04-28,Stock Clerk,Admin,2019-08-31,586418.74,15.0,Musanze,claire.hakizimana791@company.com
+792,Chantal Hakizimana,,2005-06-06,Stock Clerk,Inventory,2023-06-19,914409.28,25.0,Musanze,chantal.hakizimana792@company.com
+793,Claude Hakizimana,Male,2001-04-29,Manager,,2021-11-19,519742.79,15.0,,claude.hakizimana793@company.com
+794,Samuel Uwayezu,Male,1995-02-13,Sales,Inventory,2020-07-02,490305.39,17.0,Musanze,samuel.uwayezu794@company.com
+795,Daniel Mukamana,Male,2021-05-22,Sales,,2018-06-08,818628.86,31.0,,daniel.mukamana795@company.com
+796,Theoneste Nsengiyumva,Male,2017-11-09,Security,Admin,2022-11-19,1107034.16,21.0,Kigali,theoneste.nsengiyumva796@company.com
+797,Claude Niyonsenga,Male,1998-08-19,Security,Sales,2021-05-27,593681.12,29.0,,claude.niyonsenga797@company.com
+798,Ange Uwayezu,,2004-07-02,Stock Clerk,Sales,2021-06-16,1017587.5,20.0,,ange.uwayezu798@company.com
+799,alex mukamana,Male,2004-09-28,Cashier,Admin,2021-01-08,1126803.55,16.0,Kigali,alex.mukamana799@company.com
+800,Jeanne Bizimana,Female,2002-04-29,Stock Clerk,,2018-11-22,695514.32,25.0,Kigali,jeanne.bizimana800@company.com
+801,claire bizimana,,1992-11-13,Security,Sales,2019-04-08,1072816.19,20.0,Kigali,claire.bizimana801company.com
+802,Ange Nsengiyumva,Female,2013-06-16,Stock Clerk,Sales,2021-06-01,318029.19,26.0,,ange.nsengiyumva802company.com
+803,Theoneste Bizimana,Male,2003-12-03,Stock Clerk,Inventory,2019-02-24,943838.02,24.0,,theoneste.bizimana803@company.com
+804,Josiane Hakizimana,Female,2009-01-01,Security,,2022-03-30,108048.94,28.0,Musanze,josiane.hakizimana804@company.com
+805,Theoneste Mukamana,Male,2024-06-16,Cashier,Inventory,2020-08-03,77474.6,17.0,Musanze,theoneste.mukamana805@company.com
+806,Chantal Ndayisaba,Female,2007-04-22,Sales,Sales,2019-11-27,453779.81,27.0,Musanze,chantal.ndayisaba806@company.com
+807,Ange Nkurunziza,Female,2022-07-16,Security,Admin,2023-03-20,782165.86,21.0,,ange.nkurunziza807@company.com
+808,Chantal Niyonsenga,Female,1997-07-29,Security,Inventory,2023-02-17,200007.54,21.0,Kigali,chantal.niyonsenga808@company.com
+809,Daniel Bizimana,,1994-11-02,Sales,Inventory,2021-02-18,212097.83,31.0,,daniel.bizimana809@company.com
+810,Daniel Rukundo,Male,2009-04-13,Manager,Inventory,2018-06-11,932592.41,23.0,Huye,daniel.rukundo810@company.com
+811,Fabrice Niyonsenga,Male,1997-01-19,Stock Clerk,,2019-12-25,119132.33,16.0,Kigali,fabrice.niyonsenga811@company.com
+812,Eric Nsengiyumva,Male,2022-04-23,Stock Clerk,Admin,2018-08-28,988424.6,31.0,Huye,eric.nsengiyumva812@company.com
+813,Claire Nsengiyumva,Female,2018-07-25,SECURITY,Admin,2021-11-12,613128.22,20.0,Huye,claire.nsengiyumva813@company.com
+814,Daniel Uwimana,Male,2018-08-16,Stock Clerk,Sales,2018-12-18,832595.54,21.0,Huye,daniel.uwimana814@company.com
+815,Sandrine Nsengiyumva,Female,2005-08-27,Sales,Sales,2020-07-18,716981.4,31.0,,sandrine.nsengiyumva815@company.com
+816,alice hakizimana,,2006-02-06,Security,Admin,2021-04-22,844419.36,25.0,Huye,alice.hakizimana816@company.com
+817,Alex Uwimana,Male,2018-12-16,Manager,,2020-11-28,339708.26,,Kigali,alex.uwimana817@company.com
+818,Chantal Ndayisaba,,2006-10-03,Manager,Admin,2023-01-16,,28.0,,chantal.ndayisaba818@company.com
+819,Samuel Mukamana,,2016-08-24,Sales,Inventory,2019-01-17,543010.14,23.0,Kigali,samuel.mukamana819@company.com
+820,Alex Nkurunziza,Male,2022-01-26,Stock Clerk,,2019-03-18,138005.45,19.0,Huye,alex.nkurunziza820@company.com
+821,Sandrine Nsengiyumva,,2020-05-02,Stock Clerk,Sales,2019-02-09,827818.16,19.0,,sandrine.nsengiyumva821@company.com
+822,Patrick Bizimana,Male,2022-06-09,Sales,,2022-09-07,1140170.6,16.0,Musanze,patrick.bizimana822@company.com
+823,Jeanne Bizimana,,2003-08-10,Stock Clerk,Admin,2022-02-05,865120.7,18.0,Kigali,jeanne.bizimana823@company.com
+824,Theoneste Uwimana,Male,2007-02-13,Stock Clerk,Admin,2021-03-08,801718.59,22.0,Huye,theoneste.uwimana824@company.com
+825,Jean Uwayezu,,2005-08-28,STOCK CLERK,Inventory,2019-11-02,641192.99,28.0,Kigali,jean.uwayezu825@company.com
+826,Ange Uwimana,Female,1993-03-13,Sales,Sales,2021-01-27,990084.13,23.0,Musanze,ange.uwimana826@company.com
+827,Sandrine Uwayezu,Female,2009-03-10,CASHIER,Sales,2020-10-18,1157897.71,21.0,Huye,sandrine.uwayezu827@company.com
+828,Fabrice Niyonsenga,Male,2010-10-14,STOCK CLERK,Sales,2021-01-15,1070702.04,27.0,Huye,fabrice.niyonsenga828@company.com
+829,sandrine uwimana,,2024-02-07,Stock Clerk,Inventory,2021-11-10,888258.35,29.0,Musanze,sandrine.uwimana829@company.com
+830,Solange Uwimana,Female,2012-10-23,Manager,Inventory,2019-08-29,1113179.89,26.0,,solange.uwimana830@company.com
+831,Samuel Uwimana,Male,1999-09-26,Cashier,Sales,2019-03-07,598526.9,29.0,,samuel.uwimana831@company.com
+832,Sandrine Mukamana,Female,2011-06-18,Stock Clerk,,2018-04-06,216130.17,16.0,Huye,sandrine.mukamana832@company.com
+833,Jean Ndayisaba,Male,1996-12-15,Manager,Inventory,2018-08-16,1112721.29,21.0,Huye,jean.ndayisaba833@company.com
+834,Claude Bizimana,,2007-02-27,Cashier,,2020-04-27,1054607.71,15.0,Kigali,claude.bizimana834@company.com
+835,Chantal Rukundo,Female,2010-12-26,Stock Clerk,,2020-04-18,1090897.35,31.0,Kigali,chantal.rukundo835@company.com
+836,Aline Uwimana,Female,1995-06-04,Stock Clerk,Sales,2022-09-20,664836.47,17.0,Huye,aline.uwimana836@company.com
+837,Alex Nsengiyumva,,1998-05-30,Security,,2022-12-26,560415.73,21.0,Huye,alex.nsengiyumva837@company.com
+838,Claude Niyonsenga,Male,1996-02-25,Stock Clerk,,2019-02-27,1171890.61,18.0,Kigali,claude.niyonsenga838@company.com
+839,Daniel Nkurunziza,,2004-03-27,Cashier,Admin,2018-03-23,1114384.27,28.0,Musanze,daniel.nkurunziza839@company.com
+840,Daniel Nkurunziza,,2022-04-17,Cashier,,2020-10-09,631400.56,30.0,Musanze,daniel.nkurunziza840@company.com
+841,Jeanne Uwayezu,Female,2007-01-17,Manager,Sales,2019-03-31,671105.37,17.0,Kigali,jeanne.uwayezu841@company.com
+842,Ange Nsengiyumva,Female,2002-09-19,Sales,Sales,2020-06-16,650897.06,24.0,Musanze,ange.nsengiyumva842@company.com
+843,Claude Nsengiyumva,,2024-08-17,Security,Inventory,2022-02-23,468492.69,17.0,,claude.nsengiyumva843@company.com
+844,Emmanuel Nsengiyumva,Male,2016-12-07,Stock Clerk,Sales,2022-07-31,614467.0,16.0,Kigali,emmanuel.nsengiyumva844@company.com
+845,Claude Nsengiyumva,,2006-03-27,Manager,Sales,2022-08-11,433838.28,15.0,Kigali,claude.nsengiyumva845@company.com
+846,Sandrine Bizimana,Female,1992-10-27,Sales,,2019-10-26,1171351.05,22.0,,sandrine.bizimana846@company.com
+847,Aline Niyonsenga,,2008-06-14,Stock Clerk,,2022-01-31,325036.22,26.0,Huye,aline.niyonsenga847@company.com
+848,Jean Mukamana,Male,2001-08-26,Sales,Admin,2022-12-31,828669.89,18.0,Kigali,jean.mukamana848@company.com
+849,Claude Uwayezu,Male,2005-08-14,MANAGER,Inventory,2020-06-16,778805.03,25.0,Huye,claude.uwayezu849@company.com
+850,Patrick Niyonsenga,Male,2014-11-17,Cashier,,2019-07-23,925613.74,18.0,,patrick.niyonsenga850@company.com
+851,Fabrice Hakizimana,,1995-05-04,Cashier,Admin,2019-08-19,1099342.23,23.0,Kigali,fabrice.hakizimana851@company.com
+852,Patrick Ndayisaba,Male,2020-12-24,Sales,,2023-09-01,650560.48,24.0,Kigali,patrick.ndayisaba852@company.com
+853,Claire Uwimana,,2021-04-25,Stock Clerk,Sales,2021-10-09,547412.36,28.0,,claire.uwimana853@company.com
+854,Ange Rukundo,Female,2010-10-29,Security,Admin,2019-11-06,795168.61,,Musanze,ange.rukundo854@company.com
+855,Solange Nsengiyumva,Female,1994-01-03,Security,Inventory,2023-05-26,1126008.88,31.0,,solange.nsengiyumva855@company.com
+856,Alex Ndayisaba,Male,2023-12-04,Manager,Inventory,2021-11-30,238001.28,25.0,Huye,alex.ndayisaba856@company.com
+857,Claire Ndayisaba,Female,1992-09-10,Stock Clerk,Admin,2019-05-16,950751.73,25.0,Musanze,claire.ndayisaba857@company.com
+858,Eric Nkurunziza,,2020-11-13,Sales,Sales,2018-12-13,796057.64,16.0,Musanze,eric.nkurunziza858@company.com
+859,Daniel Hakizimana,Male,2021-01-13,Security,Sales,2022-09-26,1161877.46,25.0,Huye,daniel.hakizimana859@company.com
+860,Patrick Uwimana,Male,2020-05-18,Security,Inventory,2020-12-29,339093.61,17.0,,patrick.uwimana860@company.com
+861,Claire Bizimana,Female,2008-11-19,Security,Inventory,2018-05-15,264980.94,28.0,Huye,claire.bizimana861@company.com
+862,Samuel Ndayisaba,,2005-03-29,Cashier,Admin,2020-08-09,445146.55,26.0,Huye,samuel.ndayisaba862@company.com
+863,Chantal Hakizimana,Female,1998-11-07,Sales,Admin,2019-09-03,69095.48,29.0,Musanze,chantal.hakizimana863@company.com
+864,josiane nkurunziza,,1992-03-05,Security,Sales,2019-12-09,853986.37,27.0,,josiane.nkurunziza864@company.com
+865,Emmanuel Uwimana,,2015-08-19,Cashier,,2021-02-02,747966.53,24.0,Musanze,emmanuel.uwimana865@company.com
+866,Marie Mukamana,,1994-02-28,Stock Clerk,Inventory,2020-08-28,802628.09,29.0,Huye,marie.mukamana866@company.com
+867,Jeanne Nkurunziza,Female,1992-04-21,Cashier,,2018-05-06,1195707.02,27.0,Kigali,jeanne.nkurunziza867@company.com
+868,Solange Bizimana,Female,1994-01-16,Security,,2020-08-07,767987.38,19.0,,solange.bizimana868@company.com
+869,Aline Uwimana,Female,2013-10-16,Stock Clerk,Admin,2023-02-26,790083.26,30.0,,aline.uwimana869@company.com
+870,Ange Bizimana,Female,1996-11-26,Cashier,Sales,2021-10-19,378094.65,22.0,Kigali,ange.bizimana870@company.com
+871,Emmanuel Bizimana,Male,1995-02-23,Manager,Admin,2020-03-20,635214.72,19.0,Kigali,emmanuel.bizimana871@company.com
+872,Eric Nkurunziza,Male,2020-01-25,Manager,,2020-06-28,1175028.2,22.0,Kigali,eric.nkurunziza872company.com
+873,Emmanuel Hakizimana,Male,2007-02-26,Manager,,2020-10-19,1117687.9,21.0,Kigali,emmanuel.hakizimana873@company.com
+874,Fabrice Niyonsenga,Male,2017-01-10,Stock Clerk,Inventory,2019-01-10,378673.8,26.0,Kigali,fabrice.niyonsenga874@company.com
+875,Solange Uwayezu,Female,2007-02-26,Stock Clerk,Admin,2020-09-14,239573.17,29.0,,solange.uwayezu875@company.com
+876,Eric Uwayezu,Male,2022-11-07,Cashier,Inventory,2022-02-28,280204.58,25.0,Huye,eric.uwayezu876@company.com
+877,Sandrine Bizimana,Female,2021-01-08,Manager,Inventory,2020-10-02,436553.19,17.0,Huye,sandrine.bizimana877@company.com
+878,Claude Nsengiyumva,Male,1995-03-08,Stock Clerk,Admin,2020-01-10,217217.96,29.0,,claude.nsengiyumva878@company.com
+879,Patrick Rukundo,,2023-10-25,Stock Clerk,,2022-06-20,557288.01,25.0,Musanze,patrick.rukundo879@company.com
+880,Daniel Mukamana,,1992-12-06,Stock Clerk,,2021-01-03,710794.08,16.0,Musanze,daniel.mukamana880@company.com
+881,Fabrice Uwayezu,,2002-07-16,Manager,Inventory,2018-10-17,728562.6,24.0,Musanze,fabrice.uwayezu881@company.com
+882,fabrice mukamana,Male,1995-06-13,Manager,Inventory,2021-07-24,795479.91,22.0,,fabrice.mukamana882@company.com
+883,Jeanne Bizimana,Female,1997-03-02,Manager,Inventory,2018-05-07,1016727.57,21.0,Kigali,jeanne.bizimana883@company.com
+884,Theoneste Mukamana,Male,2001-10-31,Security,,2020-01-14,1028302.66,20.0,Musanze,theoneste.mukamana884@company.com
+885,Sandrine Nkurunziza,Female,2019-11-13,Sales,Admin,2021-10-06,851625.31,22.0,Kigali,sandrine.nkurunziza885@company.com
+886,Theoneste Nkurunziza,Male,2021-09-17,Sales,,2018-06-19,655765.2,30.0,Musanze,theoneste.nkurunziza886@company.com
+887,alice nsengiyumva,,2020-04-29,Sales,Inventory,2021-09-23,985729.96,24.0,Huye,alice.nsengiyumva887@company.com
+888,eric ndayisaba,,2023-03-06,CASHIER,Sales,2023-07-04,1139431.07,27.0,Kigali,eric.ndayisaba888@company.com
+889,Alice Hakizimana,Female,2006-02-23,Cashier,,2020-05-08,997302.09,,,alice.hakizimana889@company.com
+890,Solange Nkurunziza,Female,2011-08-20,Manager,Inventory,2020-03-31,1176501.16,23.0,Kigali,solange.nkurunziza890@company.com
+891,Ange Hakizimana,Female,2014-10-15,Stock Clerk,Admin,2018-11-18,1008707.87,20.0,,ange.hakizimana891@company.com
+892,Chantal Bizimana,Female,2000-06-30,Security,,2019-02-16,,15.0,Huye,chantal.bizimana892@company.com
+893,Emmanuel Uwayezu,,1996-01-05,STOCK CLERK,Sales,2019-11-26,123992.31,20.0,Kigali,emmanuel.uwayezu893@company.com
+894,Eric Uwayezu,,2011-07-17,Stock Clerk,Inventory,2023-04-14,739849.01,28.0,Musanze,eric.uwayezu894@company.com
+895,Theoneste Mukamana,,2007-07-02,Security,Admin,2023-04-24,582687.99,24.0,Musanze,theoneste.mukamana895@company.com
+896,Jean Bizimana,Male,1992-05-11,Sales,Sales,2019-03-18,48324.77,21.0,Musanze,jean.bizimana896@company.com
+897,Alex Uwayezu,Male,2019-12-02,Stock Clerk,Inventory,2022-05-01,467511.25,23.0,Kigali,alex.uwayezu897@company.com
+898,Patrick Nkurunziza,Male,2022-06-16,STOCK CLERK,,2018-08-11,494239.91,25.0,Musanze,patrick.nkurunziza898@company.com
+899,Jeanne Ndayisaba,Female,2002-12-17,Sales,Admin,2022-02-02,1002459.26,31.0,Kigali,jeanne.ndayisaba899@company.com
+900,Samuel Uwimana,Male,2004-12-30,Cashier,Admin,2019-11-03,1162377.06,17.0,Kigali,samuel.uwimana900@company.com
+901,Josiane Ndayisaba,Female,2008-10-13,Sales,Admin,2020-05-08,335795.78,15.0,,josiane.ndayisaba901@company.com
+902,Claire Hakizimana,Female,2005-03-26,Sales,Inventory,2018-05-19,445848.78,22.0,,claire.hakizimana902@company.com
+903,Alex Nsengiyumva,,2012-04-05,Cashier,Admin,2019-01-06,1101247.29,15.0,,alex.nsengiyumva903company.com
+904,Jeanne Uwimana,Female,2007-04-02,Stock Clerk,,2019-09-27,111248.5,15.0,Huye,jeanne.uwimana904@company.com
+905,Eric Nsengiyumva,,2014-09-23,Stock Clerk,Admin,2020-11-22,417091.04,16.0,Kigali,eric.nsengiyumva905@company.com
+906,Chantal Bizimana,Female,2008-12-12,Cashier,Inventory,2021-01-04,847663.51,,Musanze,chantal.bizimana906@company.com
+907,Samuel Ndayisaba,Male,2021-05-21,Cashier,,2019-05-06,1124984.55,15.0,Kigali,samuel.ndayisaba907@company.com
+908,Alice Nsengiyumva,Female,2003-06-15,Security,,2020-04-09,122051.1,19.0,Kigali,alice.nsengiyumva908@company.com
+909,Samuel Ndayisaba,,1992-07-06,Stock Clerk,Inventory,2022-04-15,38995.31,31.0,Musanze,samuel.ndayisaba909@company.com
+910,Eric Ndayisaba,,1992-07-05,MANAGER,Sales,2022-01-24,423570.36,16.0,Musanze,eric.ndayisaba910@company.com
+911,ange mukamana,,1996-06-17,Cashier,Sales,2023-02-09,1126019.39,24.0,Musanze,ange.mukamana911@company.com
+912,Chantal Nsengiyumva,Female,1994-08-01,Manager,Inventory,2018-04-22,798880.75,25.0,Musanze,chantal.nsengiyumva912@company.com
+913,Sandrine Niyonsenga,,2014-09-21,Sales,Admin,2022-05-15,1098558.47,29.0,Huye,sandrine.niyonsenga913company.com
+914,Aline Ndayisaba,,2022-04-24,Stock Clerk,Admin,2021-10-04,460945.84,18.0,,aline.ndayisaba914@company.com
+915,Emmanuel Ndayisaba,Male,2012-11-11,Manager,Sales,2023-06-11,396838.53,20.0,Kigali,emmanuel.ndayisaba915company.com
+916,Marie Ndayisaba,Female,2009-08-01,Security,Inventory,2020-04-08,211226.13,27.0,Huye,marie.ndayisaba916@company.com
+917,Jeanne Niyonsenga,,2004-11-03,Manager,Inventory,2018-10-07,146113.01,17.0,Huye,jeanne.niyonsenga917@company.com
+918,Alice Uwayezu,,1999-10-09,Cashier,Admin,2019-01-20,1129385.52,19.0,Musanze,alice.uwayezu918@company.com
+919,Alex Niyonsenga,Male,2002-03-17,Manager,Admin,2020-07-27,1061140.21,29.0,Huye,alex.niyonsenga919@company.com
+920,Daniel Uwimana,Male,2002-08-03,Stock Clerk,,2018-09-23,,22.0,,daniel.uwimana920@company.com
+921,Josiane Nsengiyumva,,1992-12-03,Manager,Admin,2020-01-03,1184635.89,25.0,,josiane.nsengiyumva921@company.com
+922,Alice Mukamana,Female,2004-10-09,Sales,Admin,2020-10-29,396934.12,22.0,,alice.mukamana922@company.com
+923,Alice Uwimana,Female,2006-12-03,Cashier,,2021-02-17,785704.91,18.0,Huye,alice.uwimana923@company.com
+924,Sandrine Nsengiyumva,,2024-08-13,Stock Clerk,Sales,2019-11-18,892714.88,31.0,,sandrine.nsengiyumva924@company.com
+925,Aline Rukundo,,2000-09-12,Cashier,Inventory,2020-02-22,1046125.63,16.0,,aline.rukundo925@company.com
+926,Fabrice Bizimana,,2020-11-03,Security,,2018-07-10,742715.48,28.0,Musanze,fabrice.bizimana926@company.com
+927,Solange Niyonsenga,Female,2011-05-17,Sales,Sales,2020-12-24,554672.41,31.0,Musanze,solange.niyonsenga927@company.com
+928,Emmanuel Uwayezu,Male,2022-09-19,Stock Clerk,Sales,2020-11-04,286110.36,21.0,,emmanuel.uwayezu928@company.com
+929,Jean Uwimana,Male,1993-12-12,Cashier,,2023-03-02,699598.77,15.0,,jean.uwimana929@company.com
+930,Eric Nkurunziza,Male,2003-12-19,Sales,,2021-10-25,911546.4,31.0,Musanze,eric.nkurunziza930@company.com
+931,Chantal Nsengiyumva,,2010-03-10,Cashier,Admin,2020-12-16,574717.51,16.0,Huye,chantal.nsengiyumva931@company.com
+932,Emmanuel Bizimana,Male,1995-07-01,Security,Sales,2022-03-12,596231.55,17.0,Huye,emmanuel.bizimana932@company.com
+933,Emmanuel Uwayezu,Male,2006-12-27,Security,,2022-02-21,393709.62,18.0,Huye,emmanuel.uwayezu933@company.com
+934,Alice Uwayezu,,1997-06-22,Manager,Sales,2020-09-20,412887.22,29.0,,alice.uwayezu934@company.com
+935,theoneste rukundo,Male,2022-05-05,Manager,Inventory,2022-07-08,561327.9,29.0,,theoneste.rukundo935@company.com
+936,Claire Nsengiyumva,Female,2011-03-15,Cashier,Admin,2018-06-08,546215.73,30.0,Kigali,claire.nsengiyumva936@company.com
+937,Solange Mukamana,,2009-04-01,Sales,Sales,2022-08-31,268986.38,29.0,Musanze,solange.mukamana937@company.com
+938,Aline Nsengiyumva,Female,1993-05-26,Sales,Admin,2021-03-19,456915.38,26.0,,aline.nsengiyumva938@company.com
+939,Claude Niyonsenga,Male,1994-10-06,Manager,,2020-11-09,1170290.5,28.0,,claude.niyonsenga939@company.com
+940,Samuel Nkurunziza,Male,2013-04-16,Cashier,Sales,2023-07-18,839762.88,31.0,Kigali,samuel.nkurunziza940@company.com
+941,Daniel Nsengiyumva,Male,2011-06-18,Security,,2018-11-10,775581.87,15.0,Huye,daniel.nsengiyumva941@company.com
+942,Josiane Niyonsenga,,2009-07-15,Stock Clerk,,2019-03-31,795865.23,,Musanze,josiane.niyonsenga942@company.com
+943,Samuel Mukamana,Male,2008-02-18,Sales,Inventory,2023-07-11,43129.49,15.0,Kigali,samuel.mukamana943@company.com
+944,Claire Uwimana,Female,2014-02-20,Stock Clerk,,2019-10-18,1003199.75,,,claire.uwimana944@company.com
+945,Fabrice Nkurunziza,Male,2023-12-07,Sales,,2023-03-04,587196.82,17.0,,fabrice.nkurunziza945@company.com
+946,Chantal Mukamana,Female,2009-05-25,Cashier,,2020-05-25,180518.55,30.0,Musanze,chantal.mukamana946@company.com
+947,Alice Uwayezu,Female,2012-09-12,SECURITY,,2018-06-05,484650.74,17.0,Kigali,alice.uwayezu947@company.com
+948,Aline Hakizimana,Female,2022-10-10,Stock Clerk,Admin,2022-09-15,611243.04,20.0,Musanze,aline.hakizimana948@company.com
+949,Eric Bizimana,Male,1993-04-01,Sales,Inventory,2020-02-01,890318.99,,Huye,eric.bizimana949@company.com
+950,Samuel Rukundo,Male,1994-06-26,Stock Clerk,Inventory,2022-09-30,143509.48,15.0,Huye,samuel.rukundo950@company.com
+951,Daniel Bizimana,,2004-11-22,Sales,Inventory,2022-10-17,344573.43,20.0,Musanze,daniel.bizimana951@company.com
+952,Alex Uwayezu,,2007-09-29,SECURITY,,2023-01-11,742506.28,25.0,Musanze,alex.uwayezu952company.com
+953,Jean Uwimana,,2021-03-31,Manager,Inventory,2022-10-08,638079.12,27.0,Musanze,jean.uwimana953@company.com
+954,Chantal Mukamana,,1998-11-03,Sales,Inventory,2023-07-15,579593.51,29.0,Musanze,chantal.mukamana954@company.com
+955,Daniel Uwayezu,Male,1992-04-25,Manager,Sales,2018-06-19,1162132.93,31.0,Huye,daniel.uwayezu955@company.com
+956,Jeanne Bizimana,Female,1992-10-07,Manager,Inventory,2023-09-06,447381.64,25.0,,jeanne.bizimana956@company.com
+957,Aline Hakizimana,,2020-11-04,Sales,Admin,2019-09-09,277875.37,19.0,Huye,aline.hakizimana957@company.com
+958,Theoneste Hakizimana,,2009-01-09,Sales,Inventory,2019-01-03,541416.87,27.0,,theoneste.hakizimana958@company.com
+959,Jeanne Uwimana,,2013-06-21,Cashier,,2020-11-14,119641.08,22.0,Huye,jeanne.uwimana959@company.com
+960,Claire Nkurunziza,Female,2006-10-04,Security,,2018-05-18,869357.66,24.0,Kigali,claire.nkurunziza960@company.com
+961,Claude Nsengiyumva,Male,2014-06-17,Sales,Inventory,2019-06-23,597343.86,17.0,Musanze,claude.nsengiyumva961@company.com
+962,Patrick Uwayezu,,2006-05-05,Sales,Admin,2022-01-30,1128373.9,,Kigali,patrick.uwayezu962@company.com
+963,Theoneste Bizimana,Male,2021-07-09,Sales,Sales,2020-07-14,30548.54,22.0,Huye,theoneste.bizimana963@company.com
+964,Emmanuel Hakizimana,Male,2014-02-24,Stock Clerk,,2019-06-23,233030.05,18.0,Kigali,emmanuel.hakizimana964@company.com
+965,Theoneste Mukamana,Male,2008-10-09,Manager,,2022-01-31,668258.73,20.0,Musanze,theoneste.mukamana965@company.com
+966,Samuel Hakizimana,,1997-08-28,Manager,Admin,2019-09-23,846436.27,25.0,,samuel.hakizimana966@company.com
+967,Sandrine Uwayezu,Female,2014-07-31,Sales,,2020-12-12,664486.64,24.0,Huye,sandrine.uwayezu967@company.com
+968,Claude Rukundo,Male,2011-11-22,Security,Inventory,2023-07-05,316911.06,17.0,Huye,claude.rukundo968@company.com
+969,Eric Uwimana,Male,2001-10-15,Manager,,2021-06-17,961488.92,29.0,,eric.uwimana969@company.com
+970,Ange Uwayezu,,2012-11-03,Cashier,Inventory,2019-03-20,593609.39,22.0,Kigali,ange.uwayezu970@company.com
+971,Alice Uwimana,,1999-10-09,Sales,Admin,2022-05-11,402664.61,27.0,Kigali,alice.uwimana971@company.com
+972,solange nkurunziza,Female,2013-10-22,Manager,Admin,2020-06-25,558576.52,18.0,,solange.nkurunziza972@company.com
+973,Jeanne Ndayisaba,Female,1998-09-28,Security,Inventory,2019-08-26,116394.31,23.0,Kigali,jeanne.ndayisaba973@company.com
+974,Samuel Mukamana,Male,2005-01-24,Sales,Admin,2022-10-01,698065.18,18.0,,samuel.mukamana974@company.com
+975,Jean Nsengiyumva,Male,2004-02-10,Cashier,Sales,2021-07-16,644169.94,31.0,Kigali,jean.nsengiyumva975@company.com
+976,Alex Nsengiyumva,Male,2022-01-23,CASHIER,Admin,2021-05-04,308222.67,16.0,Musanze,alex.nsengiyumva976@company.com
+977,Marie Nkurunziza,Female,1994-04-26,Manager,Admin,2018-10-03,379407.95,20.0,Musanze,marie.nkurunziza977@company.com
+978,Daniel Rukundo,Male,2006-08-12,Sales,Admin,2018-08-07,1108963.0,25.0,Kigali,daniel.rukundo978@company.com
+979,samuel niyonsenga,,2001-10-11,Stock Clerk,Admin,2019-11-13,194062.11,20.0,,samuel.niyonsenga979@company.com
+980,Claude Nkurunziza,Male,2021-12-12,Sales,,2018-04-25,149061.49,15.0,Musanze,claude.nkurunziza980@company.com
+981,Claude Rukundo,Male,1994-08-23,Sales,Sales,2020-07-31,965251.26,22.0,,claude.rukundo981@company.com
+982,Eric Nsengiyumva,Male,2009-06-06,Cashier,Inventory,2018-08-17,950433.83,,Huye,eric.nsengiyumva982@company.com
+983,Eric Ndayisaba,,1999-04-30,Security,Sales,2022-03-07,743195.37,23.0,,eric.ndayisaba983@company.com
+984,Solange Nsengiyumva,Female,2014-04-04,Stock Clerk,Inventory,2020-07-04,191972.28,16.0,,solange.nsengiyumva984@company.com
+985,Josiane Bizimana,,1999-08-21,Stock Clerk,Admin,2018-08-27,42575.51,20.0,,josiane.bizimana985@company.com
+986,Aline Rukundo,Female,2008-01-22,Stock Clerk,Sales,2019-07-29,539344.61,31.0,,aline.rukundo986@company.com
+987,Fabrice Mukamana,,1992-07-28,Sales,Admin,2019-02-10,963109.28,30.0,Kigali,fabrice.mukamana987@company.com
+988,Alex Niyonsenga,Male,2007-02-18,Cashier,Admin,2021-03-25,751082.97,,Huye,alex.niyonsenga988@company.com
+989,Ange Niyonsenga,,1997-10-01,Cashier,Admin,2019-09-06,1192329.53,23.0,,ange.niyonsenga989@company.com
+990,Alex Nsengiyumva,Male,2004-08-02,Cashier,Sales,2019-08-30,185599.8,15.0,,alex.nsengiyumva990@company.com
+991,Sandrine Nsengiyumva,,2020-07-28,Manager,,2019-10-19,516046.35,17.0,,sandrine.nsengiyumva991@company.com
+992,Claude Uwayezu,Male,1996-12-31,Manager,Admin,2019-10-28,165987.04,15.0,Musanze,claude.uwayezu992@company.com
+993,Fabrice Uwayezu,,1994-06-28,Sales,Inventory,2021-02-15,535949.99,15.0,,fabrice.uwayezu993@company.com
+994,Patrick Niyonsenga,Male,2010-03-24,Cashier,,2021-08-13,264560.02,28.0,Musanze,patrick.niyonsenga994@company.com
+995,Alex Mukamana,,1997-05-24,Sales,,2020-02-04,67363.66,31.0,Huye,alex.mukamana995@company.com
+996,Marie Uwimana,Female,2022-03-12,Manager,,2020-06-26,722787.77,29.0,Huye,marie.uwimana996@company.com
+997,Marie Uwayezu,,2008-11-14,Stock Clerk,Sales,2018-05-22,975276.8,28.0,,marie.uwayezu997@company.com
+998,Claire Mukamana,Female,1994-05-23,Security,Inventory,2020-01-26,832727.5,22.0,Kigali,claire.mukamana998@company.com
+999,Alex Ndayisaba,Male,2019-04-22,Cashier,Inventory,2020-08-02,590716.89,22.0,Huye,alex.ndayisaba999@company.com
+1000,Marie Uwayezu,,1995-08-22,Cashier,,2020-06-20,495939.51,23.0,Musanze,marie.uwayezu1000@company.com
+1001,Claire Uwayezu,Female,2005-03-23,Manager,Admin,2021-01-09,414845.34,19.0,Huye,claire.uwayezu1001@company.com
+1002,Claire Nsengiyumva,,2009-12-28,Manager,,2020-05-22,295114.4,24.0,Kigali,claire.nsengiyumva1002@company.com
+1003,Ange Nsengiyumva,Female,2019-11-06,Cashier,Sales,2020-08-26,1176095.82,21.0,,ange.nsengiyumva1003@company.com
+1004,Alice Hakizimana,Female,1997-01-03,Stock Clerk,Sales,2021-11-17,,24.0,Kigali,alice.hakizimana1004@company.com
+1005,Chantal Uwayezu,,2024-07-23,Sales,Admin,2022-08-08,995300.01,19.0,Huye,chantal.uwayezu1005@company.com
+1006,Claire Nsengiyumva,Female,2021-11-21,Stock Clerk,Admin,2021-06-23,1021809.02,21.0,Musanze,claire.nsengiyumva1006@company.com
+1007,Patrick Uwayezu,Male,1999-05-04,SECURITY,,2020-01-31,470151.21,24.0,Huye,patrick.uwayezu1007@company.com
+1008,Josiane Rukundo,,2005-05-12,Stock Clerk,,2022-05-06,130122.2,23.0,,josiane.rukundo1008@company.com
+1009,emmanuel nkurunziza,Male,2020-07-06,Sales,Sales,2020-12-20,72646.24,16.0,Musanze,emmanuel.nkurunziza1009@company.com
+1010,Ange Nkurunziza,Female,1998-11-05,Stock Clerk,Admin,2021-08-30,453745.11,18.0,Musanze,ange.nkurunziza1010@company.com
+1011,Fabrice Nkurunziza,Male,1998-08-17,Cashier,Inventory,2019-04-24,952661.27,25.0,Kigali,fabrice.nkurunziza1011@company.com
+1012,Sandrine Niyonsenga,Female,2007-12-22,Stock Clerk,Admin,2023-01-11,924558.7,31.0,Musanze,sandrine.niyonsenga1012@company.com
+1013,Claire Niyonsenga,Female,2018-04-22,Manager,Admin,2019-03-12,33243.15,26.0,Musanze,claire.niyonsenga1013@company.com
+1014,Marie Uwayezu,,2020-07-15,Security,Inventory,2020-10-23,1027448.72,21.0,Musanze,marie.uwayezu1014@company.com
+1015,Fabrice Mukamana,,2024-01-28,Stock Clerk,Admin,2022-10-04,329055.41,21.0,Kigali,fabrice.mukamana1015@company.com
+1016,Ange Uwimana,Female,2000-12-26,Sales,Inventory,2021-08-12,628017.01,30.0,,ange.uwimana1016@company.com
+1017,Josiane Uwimana,Female,2024-02-25,Security,Admin,2023-05-18,481194.47,21.0,Huye,josiane.uwimana1017@company.com
+1018,Sandrine Bizimana,,2016-02-26,MANAGER,,2021-06-17,,21.0,Kigali,sandrine.bizimana1018@company.com
+1019,Patrick Ndayisaba,Male,2007-01-05,Manager,Sales,2022-11-05,965472.15,17.0,Musanze,patrick.ndayisaba1019@company.com
+1020,Fabrice Nkurunziza,Male,1995-03-06,Security,,2019-11-30,,24.0,Musanze,fabrice.nkurunziza1020@company.com
+1021,Samuel Nkurunziza,,2017-11-09,Security,Inventory,2018-12-07,928859.31,29.0,Kigali,samuel.nkurunziza1021@company.com
+1022,Jeanne Bizimana,Female,2002-07-05,Security,Sales,2020-08-14,145658.88,15.0,Huye,jeanne.bizimana1022@company.com
+1023,Claude Uwimana,Male,2006-04-12,Sales,Inventory,2021-07-12,131128.28,25.0,Huye,claude.uwimana1023@company.com
+1024,Chantal Ndayisaba,Female,1999-10-26,Sales,Sales,2019-10-11,661185.14,29.0,Musanze,chantal.ndayisaba1024@company.com
+1025,Jeanne Ndayisaba,Female,2002-11-22,Cashier,Sales,2021-06-25,433828.56,31.0,Kigali,jeanne.ndayisaba1025@company.com
+1026,Jeanne Bizimana,Female,2023-08-15,Security,Sales,2022-09-24,946275.46,30.0,Musanze,jeanne.bizimana1026@company.com
+1027,Jean Hakizimana,,2023-10-19,Security,Admin,2020-11-06,274800.64,15.0,Huye,jean.hakizimana1027@company.com
+1028,Patrick Hakizimana,,2005-05-03,Security,Sales,2018-12-09,1020243.26,29.0,Kigali,patrick.hakizimana1028@company.com
+1029,Solange Hakizimana,Female,2019-04-06,Sales,Sales,2023-05-29,886274.93,22.0,Kigali,solange.hakizimana1029@company.com
+1030,Marie Bizimana,Female,1998-11-01,Sales,,2021-08-14,422136.63,23.0,Kigali,marie.bizimana1030@company.com
+1031,Samuel Rukundo,,2020-05-19,Sales,Inventory,2023-01-24,1025863.36,22.0,,samuel.rukundo1031@company.com
+1032,Samuel Ndayisaba,,2024-03-05,Stock Clerk,Admin,2023-03-26,598668.08,,Kigali,samuel.ndayisaba1032@company.com
+1033,Marie Niyonsenga,Female,2007-02-19,Stock Clerk,Inventory,2020-11-08,398273.64,27.0,Kigali,marie.niyonsenga1033company.com
+1034,Jean Nkurunziza,,1999-09-21,Manager,Admin,2020-08-31,98946.7,24.0,Huye,jean.nkurunziza1034@company.com
+1035,Marie Ndayisaba,Female,1992-08-03,Security,Sales,2021-01-05,812773.28,29.0,Musanze,marie.ndayisaba1035@company.com
+1036,Aline Bizimana,,1995-07-23,Cashier,Sales,2021-01-04,1026569.24,27.0,,aline.bizimana1036@company.com
+1037,Jeanne Nsengiyumva,,2014-02-20,Security,Admin,2021-10-16,575847.55,29.0,Huye,jeanne.nsengiyumva1037@company.com
+1038,Alice Ndayisaba,,2024-06-15,Stock Clerk,,2020-03-14,674079.92,19.0,Huye,alice.ndayisaba1038company.com
+1039,Emmanuel Uwimana,Male,2019-01-11,Sales,Sales,2020-12-31,241329.48,23.0,Huye,emmanuel.uwimana1039@company.com
+1040,Ange Niyonsenga,Female,2001-10-20,Manager,Admin,2019-03-29,932000.79,15.0,Musanze,ange.niyonsenga1040@company.com
+1041,Alice Nkurunziza,,2013-10-19,Manager,Sales,2020-06-12,140540.57,23.0,Kigali,alice.nkurunziza1041@company.com
+1042,Samuel Mukamana,,2015-07-09,Manager,Admin,2021-09-03,922484.05,16.0,Musanze,samuel.mukamana1042@company.com
+1043,Aline Mukamana,Female,1993-09-27,Sales,Admin,2023-01-22,557004.58,15.0,Musanze,aline.mukamana1043@company.com
+1044,Chantal Uwimana,Female,1993-04-13,Cashier,Inventory,2020-12-27,160306.03,15.0,Huye,chantal.uwimana1044@company.com
+1045,Ange Bizimana,,2016-02-17,Stock Clerk,Admin,2020-04-15,697323.45,22.0,Huye,ange.bizimana1045@company.com
+1046,Emmanuel Bizimana,Male,2014-08-16,Security,,2019-06-24,933809.6,15.0,Kigali,emmanuel.bizimana1046@company.com
+1047,Solange Uwimana,Female,2003-11-16,Stock Clerk,Inventory,2019-09-07,183293.36,16.0,Huye,solange.uwimana1047@company.com
+1048,Alex Nkurunziza,Male,1996-04-20,Manager,,2019-07-12,404592.35,29.0,,alex.nkurunziza1048@company.com
+1049,Jean Nsengiyumva,Male,1997-01-07,Cashier,Sales,2020-02-06,513997.8,17.0,Musanze,jean.nsengiyumva1049@company.com
+1050,Jean Mukamana,Male,2024-09-08,Cashier,,2020-09-02,419407.07,15.0,Musanze,jean.mukamana1050@company.com
+1051,Eric Nkurunziza,,1995-02-01,Cashier,Sales,2019-02-16,1161653.96,22.0,Musanze,eric.nkurunziza1051@company.com
+1052,Eric Mukamana,,2008-09-15,Security,,2023-03-10,903847.39,23.0,Huye,eric.mukamana1052@company.com
+1053,Claire Mukamana,Female,2003-12-10,Sales,Admin,2018-07-26,681828.3,26.0,Musanze,claire.mukamana1053@company.com
+1054,Emmanuel Nkurunziza,,2015-08-08,Stock Clerk,Inventory,2023-08-08,830924.86,19.0,Huye,emmanuel.nkurunziza1054@company.com
+1055,Aline Ndayisaba,,2013-02-10,Manager,,2018-07-19,1077838.88,28.0,,aline.ndayisaba1055@company.com
+1056,Alex Ndayisaba,Male,2004-06-24,Manager,Inventory,2020-03-26,760466.85,28.0,Musanze,alex.ndayisaba1056@company.com
+1057,Patrick Mukamana,,2013-07-25,Manager,Inventory,2020-09-29,190399.65,20.0,,patrick.mukamana1057@company.com
+1058,Solange Uwimana,Female,2013-04-13,Cashier,Inventory,2019-09-21,1055365.67,25.0,Huye,solange.uwimana1058@company.com
+1059,Jeanne Ndayisaba,,2020-12-24,Stock Clerk,Inventory,2019-03-05,1056693.91,30.0,Huye,jeanne.ndayisaba1059@company.com
+1060,Ange Mukamana,Female,2001-01-27,Stock Clerk,,2020-11-09,768462.08,30.0,Kigali,ange.mukamana1060@company.com
+1061,Josiane Rukundo,Female,1999-04-20,Security,Inventory,2018-07-26,64061.1,22.0,Huye,josiane.rukundo1061@company.com
+1062,Jeanne Uwayezu,Female,2014-03-21,Sales,Inventory,2019-01-09,916799.53,17.0,Kigali,jeanne.uwayezu1062@company.com
+1063,Claude Nkurunziza,Male,2006-12-24,Security,Sales,2021-09-07,338246.55,30.0,Musanze,claude.nkurunziza1063company.com
+1064,Emmanuel Ndayisaba,Male,2018-10-22,Security,Sales,2022-12-24,983874.25,31.0,Huye,emmanuel.ndayisaba1064@company.com
+1065,Daniel Ndayisaba,,2017-06-23,Stock Clerk,Admin,2020-09-03,257718.21,,,daniel.ndayisaba1065@company.com
+1066,Patrick Rukundo,Male,1995-12-22,Sales,Admin,2021-10-15,215008.87,18.0,,patrick.rukundo1066@company.com
+1067,Aline Uwayezu,,2010-10-31,Manager,Inventory,2022-05-20,691010.85,31.0,Kigali,aline.uwayezu1067@company.com
+1068,Samuel Rukundo,Male,1996-02-19,Stock Clerk,Inventory,2020-05-01,407604.25,16.0,,samuel.rukundo1068@company.com
+1069,Daniel Niyonsenga,,2013-09-27,Manager,Sales,2020-11-02,85388.32,30.0,,daniel.niyonsenga1069@company.com
+1070,Jeanne Nsengiyumva,Female,2024-03-27,Stock Clerk,,2023-06-27,497462.67,20.0,Huye,jeanne.nsengiyumva1070@company.com
+1071,Jeanne Uwayezu,Female,2015-07-03,Cashier,,2019-06-16,856506.19,26.0,Kigali,jeanne.uwayezu1071@company.com
+1072,Claude Bizimana,Male,2015-03-12,Cashier,Inventory,2018-08-29,659128.38,26.0,Musanze,claude.bizimana1072@company.com
+1073,Sandrine Niyonsenga,Female,2003-08-19,Security,Sales,2018-10-26,363579.34,29.0,Musanze,sandrine.niyonsenga1073@company.com
+1074,Emmanuel Rukundo,Male,2004-07-08,Sales,Admin,2021-03-17,277774.5,25.0,,emmanuel.rukundo1074@company.com
+1075,Sandrine Uwimana,Female,2023-11-24,Security,Sales,2021-10-10,931952.88,30.0,Huye,sandrine.uwimana1075@company.com
+1076,ange hakizimana,Female,2004-11-28,Manager,Sales,2020-03-24,490139.69,28.0,Kigali,ange.hakizimana1076@company.com
+1077,Emmanuel Nkurunziza,,2005-06-05,Cashier,,2020-08-22,703223.15,19.0,Kigali,emmanuel.nkurunziza1077@company.com
+1078,Ange Uwimana,Female,2014-03-12,Security,Sales,2019-09-05,1027062.46,25.0,Kigali,ange.uwimana1078@company.com
+1079,Jean Ndayisaba,Male,2004-12-25,Sales,Sales,2020-02-24,297503.33,30.0,Huye,jean.ndayisaba1079@company.com
+1080,Alex Rukundo,Male,2019-11-11,Stock Clerk,,2020-10-08,204405.42,19.0,Musanze,alex.rukundo1080@company.com
+1081,Daniel Nkurunziza,Male,2008-06-14,Manager,Admin,2018-04-04,133423.87,21.0,Musanze,daniel.nkurunziza1081@company.com
+1082,Sandrine Bizimana,,2022-11-15,Cashier,Inventory,2022-09-07,145946.93,19.0,Kigali,sandrine.bizimana1082@company.com
+1083,Claude Mukamana,,2013-11-05,Cashier,Admin,2019-04-26,370969.05,,Musanze,claude.mukamana1083@company.com
+1084,Claude Uwayezu,,2014-12-06,Cashier,Sales,2018-07-01,1103348.68,23.0,Musanze,claude.uwayezu1084@company.com
+1085,Theoneste Nsengiyumva,,1995-11-11,Stock Clerk,Sales,2020-10-10,568389.26,29.0,,theoneste.nsengiyumva1085@company.com
+1086,Samuel Ndayisaba,Male,2007-01-11,Sales,Admin,2018-04-12,612883.66,29.0,Kigali,samuel.ndayisaba1086@company.com
+1087,Alice Nkurunziza,Female,1999-10-28,Manager,Inventory,2021-04-25,748336.44,16.0,Musanze,alice.nkurunziza1087@company.com
+1088,Jeanne Uwimana,Female,1999-08-14,Sales,Admin,2020-06-07,566100.42,29.0,Musanze,jeanne.uwimana1088@company.com
+1089,Ange Niyonsenga,,2007-09-26,Manager,Sales,2019-04-20,43376.27,,Huye,ange.niyonsenga1089@company.com
+1090,Alice Uwimana,Female,2005-08-06,Manager,Sales,2020-12-17,979802.65,30.0,Huye,alice.uwimana1090@company.com
+1091,Aline Mukamana,Female,1994-12-31,Cashier,Admin,2019-07-15,1150957.81,20.0,Huye,aline.mukamana1091@company.com
+1092,Marie Rukundo,Female,2004-06-17,Security,Sales,2019-04-11,487386.19,26.0,,marie.rukundo1092@company.com
+1093,Samuel Nkurunziza,Male,2005-09-03,Stock Clerk,Sales,2022-08-02,352114.44,19.0,Huye,samuel.nkurunziza1093@company.com
+1094,Sandrine Bizimana,Female,1994-02-21,Sales,,2018-08-29,379089.17,15.0,Huye,sandrine.bizimana1094@company.com
+1095,Ange Nsengiyumva,Female,2011-04-12,Cashier,,2018-06-05,567755.51,,Kigali,ange.nsengiyumva1095company.com
+1096,Ange Nsengiyumva,Female,2024-01-05,Security,Admin,2019-09-29,687388.0,24.0,Musanze,ange.nsengiyumva1096@company.com
+1097,Marie Mukamana,,2002-05-12,Manager,,2020-10-16,1042153.6,19.0,Huye,marie.mukamana1097@company.com
+1098,Claude Ndayisaba,Male,2010-05-07,CASHIER,Admin,2022-07-25,1093438.23,31.0,,claude.ndayisaba1098@company.com
+1099,Theoneste Uwimana,Male,2010-10-23,Cashier,Admin,2019-06-22,881138.5,21.0,Musanze,theoneste.uwimana1099@company.com
+1100,Alex Bizimana,Male,2013-10-19,Stock Clerk,,2018-11-02,320396.76,22.0,Kigali,alex.bizimana1100@company.com
+1101,Theoneste Mukamana,Male,2012-12-04,Manager,Inventory,2018-07-27,49649.42,19.0,Kigali,theoneste.mukamana1101@company.com
+1102,Patrick Bizimana,,1995-02-27,Stock Clerk,,2023-09-04,597112.38,,,patrick.bizimana1102@company.com
+1103,Emmanuel Uwimana,,1999-06-30,Manager,Admin,2018-09-23,409862.28,17.0,Huye,emmanuel.uwimana1103@company.com
+1104,Emmanuel Mukamana,Male,1992-07-01,STOCK CLERK,,2022-12-20,406053.76,19.0,Kigali,emmanuel.mukamana1104@company.com
+1105,Alex Hakizimana,Male,1999-07-28,Stock Clerk,Inventory,2022-07-27,468062.21,22.0,Kigali,alex.hakizimana1105@company.com
+1106,Chantal Nkurunziza,Female,2021-11-18,Manager,Inventory,2019-01-03,84279.1,26.0,Huye,chantal.nkurunziza1106@company.com
+1107,Fabrice Rukundo,Male,2002-11-05,Stock Clerk,Sales,2023-04-16,781889.66,21.0,Musanze,fabrice.rukundo1107@company.com
+1108,Jeanne Nsengiyumva,,2000-08-10,Sales,Sales,2020-04-16,970301.54,24.0,Kigali,jeanne.nsengiyumva1108@company.com
+1109,Alice Mukamana,,1992-02-02,Cashier,,2019-12-21,427152.16,28.0,Huye,alice.mukamana1109company.com
+1110,Solange Ndayisaba,Female,2017-12-26,Cashier,Sales,2023-08-02,30034.71,15.0,Kigali,solange.ndayisaba1110@company.com
+1111,Theoneste Nsengiyumva,,2009-03-07,Manager,Inventory,2023-09-01,122555.94,16.0,Huye,theoneste.nsengiyumva1111@company.com
+1112,Alex Nkurunziza,,2020-04-03,Cashier,Admin,2021-05-10,734521.21,25.0,Musanze,alex.nkurunziza1112@company.com
+1113,Marie Mukamana,,2014-12-16,Security,,2021-03-12,730890.24,25.0,Huye,marie.mukamana1113@company.com
+1114,Ange Nkurunziza,,2016-09-29,Stock Clerk,Sales,2021-09-14,375029.37,22.0,Musanze,ange.nkurunziza1114@company.com
+1115,Claude Bizimana,Male,2007-04-16,Cashier,Sales,2018-06-02,662181.99,30.0,Musanze,claude.bizimana1115@company.com
+1116,Eric Ndayisaba,,1996-11-23,Security,,2020-09-06,965376.48,25.0,Kigali,eric.ndayisaba1116@company.com
+1117,Ange Uwimana,Female,1998-02-02,Sales,Admin,2018-04-12,45452.55,,,ange.uwimana1117@company.com
+1118,Samuel Hakizimana,Male,2006-12-15,Sales,Admin,2022-12-18,634867.62,20.0,Huye,samuel.hakizimana1118@company.com
+1119,Aline Uwimana,Female,2018-12-03,Stock Clerk,,2018-11-27,925851.56,24.0,,aline.uwimana1119@company.com
+1120,Josiane Niyonsenga,,2019-06-27,Security,Inventory,2021-05-25,858883.43,28.0,,josiane.niyonsenga1120@company.com
+1121,Patrick Ndayisaba,,2016-04-11,Stock Clerk,Admin,2019-10-17,471320.57,26.0,Musanze,patrick.ndayisaba1121@company.com
+1122,chantal nkurunziza,,1999-10-14,Cashier,,2018-05-22,571024.59,15.0,Musanze,chantal.nkurunziza1122@company.com
+1123,Claire Niyonsenga,Female,2015-08-14,Manager,Inventory,2020-08-17,301518.06,28.0,,claire.niyonsenga1123@company.com
+1124,Patrick Mukamana,Male,1994-07-20,Manager,Admin,2020-03-29,614620.12,26.0,Musanze,patrick.mukamana1124@company.com
+1125,Aline Mukamana,Female,2013-11-15,Sales,Inventory,2019-05-26,510417.72,23.0,Musanze,aline.mukamana1125@company.com
+1126,Josiane Bizimana,Female,2021-09-30,MANAGER,,2021-07-25,477670.34,29.0,Musanze,josiane.bizimana1126@company.com
+1127,Patrick Hakizimana,,2014-01-14,Security,,2021-05-22,978877.97,29.0,Huye,patrick.hakizimana1127@company.com
+1128,Marie Ndayisaba,Female,2012-04-06,Stock Clerk,,2018-08-29,915861.72,24.0,Musanze,marie.ndayisaba1128@company.com
+1129,Aline Nkurunziza,Female,2003-10-03,Stock Clerk,,2022-10-21,456815.71,29.0,Musanze,aline.nkurunziza1129@company.com
+1130,Solange Bizimana,Female,2002-09-25,Sales,Admin,2020-04-08,593498.59,19.0,Musanze,solange.bizimana1130@company.com
+1131,Solange Uwimana,Female,2006-03-31,Cashier,Admin,2019-10-23,434197.26,27.0,,solange.uwimana1131@company.com
+1132,Claire Uwayezu,Female,1998-09-06,Sales,Admin,2019-04-15,,27.0,Kigali,claire.uwayezu1132@company.com
+1133,Fabrice Ndayisaba,Male,1994-08-18,Manager,,2018-04-22,928828.58,25.0,Musanze,fabrice.ndayisaba1133@company.com
+1134,Fabrice Nsengiyumva,Male,2009-02-22,Manager,Sales,2019-08-23,864538.18,22.0,,fabrice.nsengiyumva1134@company.com
+1135,Daniel Hakizimana,Male,1993-09-01,Sales,Inventory,2020-11-21,1160542.43,22.0,Kigali,daniel.hakizimana1135@company.com
+1136,Marie Bizimana,Female,2001-05-10,Stock Clerk,Sales,2020-07-07,268266.92,17.0,Musanze,marie.bizimana1136@company.com
+1137,Daniel Uwimana,Male,2008-07-22,Manager,,2021-03-26,,25.0,Huye,daniel.uwimana1137@company.com
+1138,Jeanne Ndayisaba,,1996-06-19,Sales,Sales,2020-08-18,73424.79,30.0,Kigali,jeanne.ndayisaba1138@company.com
+1139,Aline Niyonsenga,,2009-10-23,Manager,Sales,2020-10-12,613443.49,25.0,Huye,aline.niyonsenga1139@company.com
+1140,Patrick Uwayezu,Male,2023-09-03,Security,Sales,2023-05-14,533840.0,30.0,,patrick.uwayezu1140@company.com
+1141,Jeanne Nkurunziza,Female,1994-03-18,Cashier,Inventory,2023-07-27,1118796.33,15.0,Kigali,jeanne.nkurunziza1141@company.com
+1142,Daniel Ndayisaba,Male,2020-12-09,Manager,Sales,2019-12-04,175921.65,23.0,,daniel.ndayisaba1142@company.com
+1143,Josiane Ndayisaba,,2003-08-01,Sales,,2020-11-11,733219.09,,Huye,josiane.ndayisaba1143@company.com
+1144,Eric Uwayezu,Male,2004-07-29,Security,Inventory,2020-08-30,807913.84,26.0,Huye,eric.uwayezu1144@company.com
+1145,Chantal Nsengiyumva,,1993-08-10,Cashier,Inventory,2022-04-08,261629.39,24.0,Kigali,chantal.nsengiyumva1145@company.com
+1146,Alex Ndayisaba,Male,2013-03-24,Sales,Inventory,2020-09-23,534780.61,19.0,,alex.ndayisaba1146@company.com
+1147,Josiane Bizimana,Female,2021-04-21,Cashier,Inventory,2018-12-13,755526.03,22.0,Musanze,josiane.bizimana1147@company.com
+1148,Claire Mukamana,,1993-11-03,Stock Clerk,,2022-01-10,854320.95,21.0,,claire.mukamana1148@company.com
+1149,Chantal Niyonsenga,Female,2016-01-21,Cashier,,2023-03-16,708105.45,17.0,Musanze,chantal.niyonsenga1149@company.com
+1150,Josiane Uwayezu,Female,2024-07-21,CASHIER,Sales,2018-03-28,252044.47,17.0,,josiane.uwayezu1150@company.com
+1151,Sandrine Hakizimana,Female,2015-11-25,Sales,,2019-10-15,578019.94,19.0,Huye,sandrine.hakizimana1151@company.com
+1152,Alice Uwimana,Female,1996-08-05,Stock Clerk,Admin,2020-10-14,841644.8,16.0,,alice.uwimana1152@company.com
+1153,Ange Uwimana,,1998-09-13,Sales,,2020-01-19,949434.46,27.0,Musanze,ange.uwimana1153@company.com
+1154,Alice Nkurunziza,Female,2008-10-13,Stock Clerk,Inventory,2022-09-27,510373.29,16.0,,alice.nkurunziza1154@company.com
+1155,Fabrice Rukundo,Male,2007-01-29,Manager,,2021-11-20,636687.23,19.0,Kigali,fabrice.rukundo1155@company.com
+1156,Eric Rukundo,,2006-06-27,Stock Clerk,Sales,2023-05-12,1144265.23,21.0,,eric.rukundo1156@company.com
+1157,Jean Nkurunziza,Male,1996-06-21,Cashier,Inventory,2023-03-20,1079363.31,21.0,Musanze,jean.nkurunziza1157company.com
+1158,Marie Rukundo,Female,2019-09-14,Manager,Sales,2023-03-26,718806.58,28.0,Musanze,marie.rukundo1158@company.com
+1159,Solange Niyonsenga,Female,2007-01-07,Stock Clerk,Inventory,2018-10-01,138201.45,19.0,Kigali,solange.niyonsenga1159@company.com
+1160,Fabrice Bizimana,,2005-12-30,Sales,,2018-07-08,829266.65,15.0,,fabrice.bizimana1160company.com
+1161,Fabrice Niyonsenga,Male,2019-10-13,Cashier,Inventory,2019-03-20,926748.45,31.0,Kigali,fabrice.niyonsenga1161@company.com
+1162,Eric Uwayezu,,1993-09-15,Stock Clerk,Inventory,2021-08-01,318276.44,15.0,,eric.uwayezu1162@company.com
+1163,Chantal Nsengiyumva,Female,1992-03-18,Stock Clerk,Sales,2019-12-01,,29.0,Musanze,chantal.nsengiyumva1163@company.com
+1164,Claude Uwimana,Male,2012-02-29,Stock Clerk,Sales,2022-09-02,1162503.96,18.0,Kigali,claude.uwimana1164@company.com
+1165,Daniel Uwayezu,,2020-01-03,Security,Inventory,2021-03-09,201533.75,15.0,Kigali,daniel.uwayezu1165@company.com
+1166,Aline Uwimana,,2021-10-18,Cashier,Inventory,2023-07-11,639859.64,24.0,,aline.uwimana1166@company.com
+1167,Eric Mukamana,Male,1997-02-19,Cashier,Inventory,2019-04-21,713507.07,19.0,Musanze,eric.mukamana1167@company.com
+1168,Emmanuel Ndayisaba,Male,2012-03-23,Stock Clerk,Inventory,2022-09-18,438672.38,19.0,Musanze,emmanuel.ndayisaba1168@company.com
+1169,Patrick Uwayezu,Male,2021-07-02,Manager,,2019-04-29,288822.84,31.0,Huye,patrick.uwayezu1169@company.com
+1170,Daniel Bizimana,Male,2019-04-20,Security,Sales,2019-07-10,523645.24,25.0,Huye,daniel.bizimana1170@company.com
+1171,Chantal Mukamana,Female,2015-04-19,Stock Clerk,Admin,2019-06-11,295137.44,22.0,Huye,chantal.mukamana1171@company.com
+1172,Patrick Bizimana,Male,2001-09-12,Security,,2020-03-15,753966.11,25.0,Huye,patrick.bizimana1172@company.com
+1173,Solange Ndayisaba,,2009-07-27,Manager,,2023-03-27,,26.0,Kigali,solange.ndayisaba1173@company.com
+1174,Solange Mukamana,Female,2001-01-16,Security,Sales,2019-06-28,275326.03,28.0,,solange.mukamana1174@company.com
+1175,Ange Uwimana,Female,1997-08-08,Sales,Inventory,2021-05-28,65022.5,,Huye,ange.uwimana1175@company.com
+1176,Patrick Ndayisaba,Male,2016-12-24,Sales,Admin,2019-03-13,587579.4,29.0,Huye,patrick.ndayisaba1176@company.com
+1177,Alex Nkurunziza,,2002-01-05,Stock Clerk,Admin,2019-02-28,541783.09,26.0,Huye,alex.nkurunziza1177@company.com
+1178,Claire Rukundo,Female,2011-02-01,Cashier,Admin,2020-06-20,344692.92,24.0,Huye,claire.rukundo1178@company.com
+1179,Samuel Bizimana,Male,1993-05-27,Cashier,Admin,2019-04-21,,19.0,,samuel.bizimana1179@company.com
+1180,Solange Nkurunziza,Female,1997-07-20,Stock Clerk,,2021-09-04,630476.26,26.0,,solange.nkurunziza1180@company.com
+1181,Claire Rukundo,Female,2020-12-26,Security,Sales,2018-06-11,177122.27,17.0,Musanze,claire.rukundo1181@company.com
+1182,Fabrice Bizimana,Male,2016-11-10,Stock Clerk,,2021-09-26,826370.99,30.0,Huye,fabrice.bizimana1182@company.com
+1183,Samuel Rukundo,Male,2008-11-24,Security,Admin,2019-04-27,1004895.08,27.0,,samuel.rukundo1183@company.com
+1184,Emmanuel Uwimana,Male,1994-12-15,Security,Inventory,2023-06-15,1145921.88,24.0,Musanze,emmanuel.uwimana1184@company.com
+1185,Theoneste Nkurunziza,Male,2013-01-03,Stock Clerk,,2020-02-18,440217.78,15.0,Kigali,theoneste.nkurunziza1185@company.com
+1186,Marie Mukamana,Female,2020-01-11,Manager,Sales,2021-02-20,1130768.75,15.0,Huye,marie.mukamana1186@company.com
+1187,Samuel Mukamana,Male,2013-06-25,Stock Clerk,,2021-01-05,933541.44,20.0,Kigali,samuel.mukamana1187@company.com
+1188,Josiane Nsengiyumva,,1999-06-26,Manager,Admin,2019-03-11,235147.01,19.0,,josiane.nsengiyumva1188@company.com
+1189,Claire Rukundo,Female,2008-09-16,Sales,Sales,2019-10-28,514979.74,19.0,,claire.rukundo1189@company.com
+1190,Jeanne Nsengiyumva,Female,2019-03-15,Cashier,,2019-09-14,1171748.2,25.0,Kigali,jeanne.nsengiyumva1190@company.com
+1191,Josiane Rukundo,Female,1993-04-21,Security,,2019-06-19,42753.32,18.0,,josiane.rukundo1191@company.com
+1192,Patrick Uwayezu,Male,1998-11-16,Security,Sales,2022-01-05,408942.48,21.0,Kigali,patrick.uwayezu1192@company.com
+1193,Alice Uwimana,Female,2019-04-14,Manager,Admin,2020-11-09,889113.63,16.0,,alice.uwimana1193@company.com
+1194,Claude Bizimana,Male,2019-08-05,Sales,Sales,2020-03-12,1171007.68,23.0,Huye,claude.bizimana1194@company.com
+1195,Daniel Rukundo,Male,2015-05-08,Cashier,Inventory,2023-01-20,813969.15,21.0,,daniel.rukundo1195@company.com
+1196,Aline Rukundo,Female,1996-06-16,MANAGER,Inventory,2021-12-06,389642.67,23.0,Musanze,aline.rukundo1196@company.com
+1197,Claude Nsengiyumva,Male,1993-02-13,Sales,Sales,2020-02-19,903546.0,16.0,Musanze,claude.nsengiyumva1197@company.com
+1198,Marie Nsengiyumva,Female,2022-12-07,Sales,Admin,2018-10-13,1185891.0,20.0,,marie.nsengiyumva1198@company.com
+1199,Marie Uwayezu,Female,2008-11-01,Manager,Admin,2020-08-23,308914.96,16.0,Huye,marie.uwayezu1199@company.com
+1200,Ange Nkurunziza,Female,2007-03-01,Security,Sales,2019-04-24,875100.09,15.0,Musanze,ange.nkurunziza1200@company.com
